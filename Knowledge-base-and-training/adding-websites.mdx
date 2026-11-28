@@ -6,10 +6,10 @@ Import pages from your website, blog, or docs to train the AI Double.
 
 ## **How to add a website**
 
-1. Open **Knowledge** and click **Website URL**
+1. Open **Knowledge**, click **All sources**, then choose **Website URL**
 2. Choose an import mode
 3. Paste your URL, sitemap, or list of URLs
-4. Review the discovered pages and select which ones to add
+4. Where the mode offers a page-selection step, review the discovered URLs and select which ones to add
 5. Start the import
 
 ## **Import modes**
@@ -17,17 +17,19 @@ Import pages from your website, blog, or docs to train the AI Double.
 | **Mode** | **What it does** |
 | --- | --- |
 | **Single URL** | Adds only the page you provide |
-| **Whole Website** | Follows internal links, up to the max URL limit you set (at most 10,000). You can also add a URL pattern to filter pages |
+| **Whole Website** | Discovers URLs on the website, up to the max URL limit you set (at most 10,000), then lets you select pages. A URL pattern can narrow the results |
 | **Sitemap** | Reads sitemap XML, sitemap indexes, and robots.txt. You can filter by URL pattern |
 | **CSV Import** | Paste URLs (one per line or comma-separated), or upload a CSV with URLs in any column. Only these exact URLs are imported |
 
 ## **What to know**
 
-- Only the visible text on each page is imported. Images and hidden content aren't captured
-- Duplicate URLs and previously crawled pages are excluded automatically
+- Website imports use extracted page content. Check the imported result; do not rely on the import as a complete copy of the page
+- Existing URLs can reuse a source already in your library. Check that source rather than expecting a separate copy
 - Paid articles aren't supported
 - Social media profiles aren't supported here. Use the social sources instead
-- To update a website, delete the source and add the updated URL
+- Check the existing source before removing it. Adding the same URL may reuse it rather than create a replacement. Review assignments and other Doubles using it before deleting anything
+- Imports use credits and training-word capacity. Available credits or plan limits can reduce how many pages are imported
+- If only some pages import, inspect the library before resubmitting missing URLs. See [Failed or incomplete imports](/Knowledge-base-and-training/managing-knowledge-sources#failed-or-incomplete-imports)
 
 ## **Best for**
 
@@ -39,5 +41,7 @@ Import pages from your website, blog, or docs to train the AI Double.
 
 **Next steps:**
 
-- Connecting Google Drive
-- Connecting LinkedIn
+- [Connecting Google Drive](/Knowledge-base-and-training/connecting-google-drive)
+- [Connecting LinkedIn](/Knowledge-base-and-training/connecting-linkedin)
+
+[Open Knowledge in the app](https://thedouble.ai/app/knowledge-base). Sign in if needed. All sources → Website URL → choose import mode.

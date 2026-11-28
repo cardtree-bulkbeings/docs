@@ -2,30 +2,35 @@
 title: "Automatic Replies in Google Chat"
 ---
 
-Let your Double reply in a conversation without waiting for your approval.
+Use an Assist routine to let your Double reply in a Google Chat conversation. The routine's enabled actions and permissions decide what may run without asking.
 
 ## **How to turn on automatic replies**
 
-1. Open the conversation's **Conversation settings**, or find it in **Google Chat settings**
-2. Turn on **Automatic replies**
-3. Confirm **Allow automatic replies?**
+1. Open [Channels](https://thedouble.ai/app/channels), choose your Double's **Google Chat**, then open **Settings**.
+2. Under **Replies via routine**, click **Create routine** or **New routine**.
+3. Choose a chat or space, then **Continue in Assist**.
+4. Finish the drafted request: explain what to reply to and what the Double should do. Choosing a chat does not send the request.
+5. Review the created routine's trigger, reply actions, and **Permissions**. If a reply action **Asks first**, it still waits for approval; a standing permission lets it act within its saved limits.
 
-## **Safeguards for each conversation**
+The old per-conversation automatic-reply toggle is no longer the setup path. In a conversation, **Conversation settings → Routines in Google Chat** opens the current settings.
+
+## **Safeguards for the routine**
 
 | **Setting** | **Options** |
 | --- | --- |
-| **Pause automatic replies** | Stops automatic replies while paused |
-| **Wait between replies** | No minimum wait, 5, 15, or 30 minutes |
-| **Quiet hours** | 10 PM–8 AM, 11 PM–7 AM, or 8 PM–8 AM |
+| **Pause** | Stops future routine runs |
+| **Reply cooldown** | No minimum wait, 5, 15, 30, or 60 minutes |
+| **Quiet hours** | Set the start, end, and timezone in the routine's reply controls |
 
 ## **What to know**
 
-- New messages are checked about once a minute
-- Messages during a pause, quiet hours, or a reply wait are skipped. Your Double doesn't send those replies later
-- Messages sent before the setting saves don't get an automatic reply
-- Automatic replies won't attach files
+- The background message sweep is scheduled about once a minute; this is not a guaranteed reply time.
+- Replies skipped by cooldown or quiet hours are not sent later in a burst.
+- Check the routine's latest result and **Needs you** for connection, limit, or approval issues.
+- Manual replies and file attachments still use **Review and send → Confirm and send** in the conversation.
 
 **Next steps:**
 
-- Sending Files in Google Chat
-- Managing Google Chat Conversations
+- [Routines](/command/routines)
+- [Sending Files in Google Chat](/channels/google-chat/sending-files)
+- [Managing Google Chat Conversations](/channels/google-chat/managing-conversations)

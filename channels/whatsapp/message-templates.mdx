@@ -8,29 +8,31 @@ Create reusable messages, check Meta's approval, and send approved templates to 
 
 ## **How to create a template**
 
-1. Go to WhatsApp **Settings → Templates**
+1. Open [Channels](https://thedouble.ai/app/channels) → your Double's **WhatsApp Business → Settings → Templates**
 2. Click **Create template**
 3. Fill in the template:
    - **Template name:** lowercase letters, numbers, and underscores only
    - **Language code:** such as `en_US`, `en`, `hi`, or `ar`
    - **Category:** **Utility** for updates about an existing request or order, or **Marketing** for offers, promotions, and engagement
    - **Header (optional):** text only, up to 60 characters, no variables
-   - **Message body:** use variables such as `Hi {{1}}, your order {{2}} is ready for pickup.`
-   - **Footer (optional)**
+   - **Message body:** up to 1,024 characters; use up to 10 consecutive variables starting at `{{1}}`, such as `Hi {{1}}, your order {{2}} is ready for pickup.`
+   - **Footer (optional):** single-line text, up to 60 characters, no variables
 4. Add example values, using sample data and not private customer information
 5. Click **Submit to Meta**
 
 ## **Sending a template**
 
-A template can't be sent until Meta approves it. Refresh to check its latest status, then click **Use template** to send it.
+A template can't be sent until Meta approves it. Refresh to check its latest status, then click **Use template**. Check the recipient, language, and variable values, confirm the contact has opted in, and review before sending. Meta approval does not guarantee delivery.
 
 ## **What to know**
 
 - Sending supports text headers, body variables, and footers
 - Media and buttons aren't supported yet
+- Authentication templates and named variables aren't supported by this editor
+- The Double Phone plan does not include starting new conversations or template creation/sending from this page; incoming customer replies are a separate capability
 - Meta messaging charges may apply
 
 **Next steps:**
 
-- The 24-Hour Window
-- Google Chat and WhatsApp Overview
+- [The 24-Hour Window](/channels/whatsapp/the-24-hour-window)
+- [Google Chat and WhatsApp Overview](/channels/google-chat-and-whatsapp-overview)

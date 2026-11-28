@@ -2,7 +2,7 @@
 title: "Skills: Sharing Assets & AI Skills"
 ---
 
-**Skills** give your Double abilities beyond chatting — role-playing a scenario, running an interview, sharing files and links, presenting a deck, or following your custom instructions with tools. Open **Skills** in the sidebar (all skills), or a Double's sidebar → **Skills** (that Double's skills).
+**Skills** give your Double abilities beyond chatting — role-playing a scenario, running an interview, sharing files and links, or presenting a deck. Open [Skills](https://thedouble.ai/app/skills) for the library, or a Double's **Configure → Skills** for that Double's skills.
 
 ## Skill types
 
@@ -11,8 +11,8 @@ title: "Skills: Sharing Assets & AI Skills"
 | Role play | Practice scenarios (e.g. mock interview, sales practice) with difficulty, voice, and questions |
 | Interview / Questionnaire | Structured question flows (e.g. lead intake, applications, feedback) |
 | Share assets | One skill for the files and links your Double sends when asked |
-| Presentation | Presents a deck to visitors (published decks work on all Doubles) |
-| Custom | Your own instructions + tool access, in Adaptive or Guided mode |
+| Presentation | Presents a ready published deck on the Doubles assigned to it |
+| Custom | Browser-local preview of instructions and tool choices; not an active visitor skill |
 
 Files, links, and social content live in **Knowledge**; Gmail and Calendar live in **Tools** — skills use them without configuring twice.
 
@@ -24,7 +24,7 @@ Start from **New skill**, a template (mock interview, lead intake, qualify leads
 - **When to use** — the situation that triggers it
 - **Behaviour** — scenario/difficulty/questions (role play), question builder (interview), or instructions + mode (custom)
 - **Tools** — tick what it may touch; read-access warnings shown per tool
-- **Test/Results** tabs to try it before saving (for saved skills)
+- **Test/Results** tabs after saving supported skill types
 
 Validation: name, at least one Double, a trigger, and (for interviews) at least one question. Statuses: **Active / Paused / Draft / Preview**. Custom skills save as Preview first while the new runtime finishes.
 
@@ -34,19 +34,19 @@ Validation: name, at least one Double, a trigger, and (for interviews) at least 
 
 - Add from your **Knowledge picker**, **upload** a PDF/image (**under 10 MB**), or paste a **raw URL** — up to **25 assets** with unique names
 - Delivery adapts automatically: PDF card, in-chat image, social embed, or link card
-- Key rule: **knowledge used for answers is not automatically shareable** — only assets added here can be sent
+- Key rule: **knowledge used for answers is not automatically shareable**. Review each source's sharing rules; other supported Knowledge-sharing paths can also hand over permitted files
 - Only ready (fully processed) knowledge items can be picked
 
 ## Onboarding & AI-created skills
 
-Choosing use cases at onboarding ("N skills · N behaviours") drafts starter skills automatically: coaching/practice become role plays, consultations/bookings/surveys become questionnaires, anything else custom (≤1,800 chars each). Skills needing a connected account, a deck, or shareable files stay in their normal setup flow and show **"needs setup after launch"** until done — they won't run before that.
+Choosing use cases at onboarding (shown as "N skills · N behaviours") drafts starter skills automatically: coaching/practice become role plays, consultations/bookings/surveys become questionnaires, anything else custom (prompt capped at 1,800 characters). Skills needing a connected account, a deck, or shareable files stay in their normal setup flow and are listed as **"need setup after launch"** until done — they won't run before that.
 
 ## Assigning, pausing, removing
 
 - **Assign to** (global Skills) puts a skill on chosen Doubles; inside a Double it applies there
 - **Pause/Activate** from the row menu; paused skills stay configured but never run
 - **Remove from this Double** keeps it in central Skills; **Delete** (global) removes it everywhere permanently
-- **Presentations**: needs a deck first (Needs deck / Processing / Failed states); publishing puts it on all Doubles
+- **Presentations**: needs a ready deck and at least one assigned Double; publishing does not assign it to every Double
 
 Note: skills can't be shared externally person-to-person — only **presentations** have a public link/embed snippet.
 
@@ -54,9 +54,9 @@ Note: skills can't be shared externally person-to-person — only **presentation
 
 **Why won't my skill run?** It's paused, unassigned from this Double, or waiting on setup (connected tool, deck, or shareable files). Check its status row.
 
-**Answers vs shareable files — what's the difference?** Knowledge answers questions automatically; only assets added to the Share-assets skill can be _sent_ to visitors.
+**Answers vs shareable files — what's the difference?** Knowledge can supply answers without handing over an original file. Sending requires eligible sharing settings and a supported delivery path, such as Share assets.
 
-**Can visitors trigger my custom skill?** Yes, if it's Active and assigned to that Double with its tools connected.
+**Can visitors trigger my custom skill?** No. The current editor saves a browser-local Preview, not an executable visitor skill.
 
 **I deleted a skill from my Double — is it gone?** No — removing only unassigns it; it stays in global Skills. Global Delete is the permanent one.
 

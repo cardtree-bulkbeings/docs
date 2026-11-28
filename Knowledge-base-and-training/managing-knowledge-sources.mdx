@@ -10,7 +10,7 @@ All your sources live in one table in **Knowledge**. Search for any source, or f
 
 ## **What you can do with a source**
 
-Open a source's menu to:
+Open a source's menu to see the actions available for that source:
 
 - **Assign** it to one or more Doubles
 - **Move** it to another folder
@@ -22,14 +22,44 @@ Open a source's menu to:
 ## **How to update sources**
 
 - **Text and LLM Knowledge:** Edit them directly
-- **Files and images:** Delete the old version and upload the new one
-- **Websites:** Delete the source and add the updated URL
-- **Social sources:** Use auto-refresh, or refresh by hand from the source's menu
+- **Files and images:** Upload the new version, assign it to the right Doubles, then remove the outdated version
+- **Websites:** Adding the same URL can reuse the existing source. Check its status and content before removing anything
+- **Social sources:** Use the refresh options offered for that source. YouTube and Substack do not have the scheduled social refresh controls
 - **Google Drive:** Use **Sync Now** or automatic updates
 
 ## **How to delete sources**
 
-Open the source's menu and click **Delete**. To delete several at once, select their rows first. Your Double stops using that information.
+Open the source's menu and click **Delete**, then read the confirmation before continuing:
+
+- **From the central Knowledge library:** **Delete permanently** removes the source from the library, including access for other Doubles using it
+- **From one Double's Knowledge:** choose **Remove from this Double** to keep the source in your library. If nothing else uses it, you can instead choose **Delete permanently**. For a shared source, **Delete everywhere** removes it for everyone using it
+- **Deleting several sources from a Double:** shared sources are removed from that Double; sources only used there are deleted permanently
+
+Removing an assignment does not free the source's training words. Permanent deletion does. If you only want to stop one Double using a source, use the remove-only option rather than **Delete everywhere**.
+
+Removing a folder from a Double also removes that Double's assignments to its subfolders and contained sources. A nested folder can move to the central library's top level. Check the central folder layout and other Doubles after removing a shared folder.
+
+## **Organizing folders and website groups**
+
+- Use **New folder** to create a folder, then **Move** sources into it
+- **Move** changes the existing source's location. Check the Double assignments after moving it into or out of an assigned folder
+- Moving a website group can move several pages. Check the affected pages afterward, especially if the operation reports an error
+- The current Knowledge menus do not offer a supported copy workflow. To reuse a source across Doubles, assign the existing source instead
+- When deleting a central folder, choose carefully between keeping its contents and deleting the folder with its sources. Keeping contents moves them to the folder's parent, or the top level if there is no parent. Deleting contents also affects subfolders and their sources
+
+## **Editing imported content**
+
+Use **Edit** where available, save your changes, and wait for processing before testing answers. Editing a shared source affects all Doubles assigned to it.
+
+If you see a version-conflict message, keep a copy of your changes, reload the latest content, and apply your edits again. A manual edit pauses that source's scheduled auto-refresh. Review the source menu before enabling refresh again, because future imports can change the content.
+
+## **Failed or incomplete imports**
+
+1. Read the source's status and error message
+2. Check the input, connection, training-word allowance, and available credits
+3. Use **Retry** where offered, then wait for processing and inspect the result
+
+For a partial website import, check which pages reached the library before submitting the missing URLs. Do not assume that every selected page succeeded. A website retry can require credits again; a failed import does not by itself establish that no credits were used. Check the import result and your usage before retrying repeatedly.
 
 ## **Best practices**
 
@@ -40,14 +70,16 @@ Open the source's menu and click **Delete**. To delete several at once, select t
 
 **Next steps:**
 
-- Uploading Documents and Images
-- Adding Custom Text
-- Adding Websites
-- Connecting Google Drive
-- Connecting X/Twitter
-- Connecting LinkedIn
-- Connecting YouTube
-- Connecting Instagram
-- Connecting TikTok
-- Connecting Substack
-- LLM Knowledge
+- [Uploading Documents and Images](/Knowledge-base-and-training/uploading-documents-and-images)
+- [Adding Custom Text](/Knowledge-base-and-training/adding-custom-text)
+- [Adding Websites](/Knowledge-base-and-training/adding-websites)
+- [Connecting Google Drive](/Knowledge-base-and-training/connecting-google-drive)
+- [Connecting X/Twitter](/Knowledge-base-and-training/connecting-x-or-twitter)
+- [Connecting LinkedIn](/Knowledge-base-and-training/connecting-linkedin)
+- [Connecting YouTube](/Knowledge-base-and-training/connecting-youtube)
+- [Connecting Instagram](/Knowledge-base-and-training/connecting-instagram)
+- [Connecting TikTok](/Knowledge-base-and-training/connecting-tiktok)
+- [Connecting Substack](/Knowledge-base-and-training/connecting-substack)
+- [LLM Knowledge](/Knowledge-base-and-training/context-instructions)
+
+[Open Knowledge in the app](https://thedouble.ai/app/knowledge-base). Sign in if needed. Library → source menu or select rows; Your Double → Knowledge for Double scope.

@@ -4,7 +4,7 @@ title: "Tools Overview"
 
 **Tools** are the apps your Double can act in — Gmail, Google Calendar, Google Sheets, Salesforce, Zoho CRM, Shopify, and any MCP server you connect. You connect an app once for your workspace, then decide which Doubles may use it and what it is allowed to do.
 
-**Where to find it:** **Library → Tools** for your whole workspace, or open a Double → **Configure → Tools** for that Double.
+**Where to find it:** [Library → Tools](https://thedouble.ai/app/actions/tools) for your whole workspace, or open a Double → **Configure → Tools** for that Double.
 
 ## How Tools work
 
@@ -13,7 +13,7 @@ title: "Tools Overview"
 - **An action** is one thing the Double can do, such as *Send email* or *Create event*.
 - **A permission** decides who can trigger an action and whether it needs your approval.
 
-Tools are connected once for the workspace. Each Double still needs access switched on before it can use them.
+Tools are connected once for the workspace. Review **Available to** before using one: a tool with no saved Double selection defaults to **All Doubles**. Action audience and provider permissions still apply.
 
 ## Connect a tool
 
@@ -73,10 +73,10 @@ Open **Manage** on a connected tool to see its accounts.
 
 - **Add account** connects another login — for example, a second Gmail mailbox.
 - **Rename** gives an account a clear label.
-- **Make default** sets the account your Double uses when a request doesn't name one.
+- **Make default** sets the fallback account for reads when no account is named. For changes, name the account you intend to use; Assist may ask you to choose.
 - You can connect up to **5 accounts per app**.
 
-**Action permissions are shared across accounts.** If you allow *Send email*, it applies to every connected account for that tool.
+**Check the selected account before changing permissions.** Gmail, Google Calendar, Google Sheets, and Shopify save action permissions per account. Salesforce and Zoho CRM use shared app-level rules. Click **Save changes** and wait for **Saved.** Zoho action changes save as you make them.
 
 **Note:** Your rules are enforced by Double whenever a tool action runs. The connected app still applies its own permissions on top.
 
@@ -89,23 +89,31 @@ MCP (Model Context Protocol) servers let you connect tools that aren't in the bu
 3. Choose the authentication method — **Sign-in**, **Bearer token**, or **API key**.
 4. Save.
 
-New MCP tools ask you before running until you review them. In the server's settings you can choose:
+New MCP tools require review or approval before use. Choose a review setting **for each tool**, not for the whole server:
 
 | Review option | What it means |
 | --- | --- |
 | **Not reviewed: ask first** | The default — every call needs approval |
-| **Only reads: run freely** | Read-only tools run without asking |
-| **Changes things: always ask** | Write actions always ask |
-| **Off** | The server is disabled |
+| **Only reads: run freely** | Mark this tool as read-only so it can run without asking |
+| **Changes things: always ask** | Treat this tool as a change requiring approval |
+| **Off** | Disable this tool |
+
+Only mark a tool read-only if you trust that it cannot change anything. A changed tool definition returns to **Not reviewed** after refresh. Assist's approval mode can also affect how change approvals are handled.
+
+This connects an external server to Double. Connecting another AI app **to Double** is a separate sign-in and consent flow at `/mcp/authorize`.
 
 ## Spreadsheet access (Google Sheets)
 
 For Google Sheets, choose how much your Double can reach:
 
-- **Selected spreadsheets only** — only spreadsheets you explicitly add to the allowlist.
-- **All spreadsheets** — any spreadsheet your connected Google account can open.
+- **Selected only** — add spreadsheet URLs or IDs to this account's allowed list.
+- **All spreadsheets** — use a spreadsheet by URL or ID if the connected Google account can open it; this does not automatically list all its files.
 
-**All spreadsheets** mode shows a warning. Use **Selected spreadsheets only** if you want tight control.
+Action permissions still apply in either mode, including any spreadsheet search action. Use **Selected only** if you want tight control, then **Save changes**.
+
+### Shopify products for visitors
+
+For a connected store, **Products for visitors** lets your Double show active, published products as cards with buy links. Stock counts, orders, and customer information stay private.
 
 ## Connections
 
@@ -117,7 +125,7 @@ The bottom of the Manage drawer shows what uses the tool:
 
 ## What to know
 
-- Connecting a tool does not automatically let every Double use it.
+- Check **Available to** after connecting. Do not assume the tool is restricted to one Double unless you have saved that selection.
 - A disconnected or expired account cannot run actions; reconnect it from **Manage accounts**.
 - If an action is not permitted, the Double cannot run it even if the tool is connected.
 - Destructive actions such as deleting email or cancelling events are locked by default.
@@ -134,9 +142,9 @@ The bottom of the Manage drawer shows what uses the tool:
 
 **I can't add another account.** Each app is limited to five accounts.
 
-**My spreadsheet isn't visible.** Switch to **Selected spreadsheets only** and add it to the allowlist, or use **All spreadsheets**.
+**My spreadsheet isn't available.** Check the selected Google account, its access to the file, the spreadsheet URL or ID, and the action permissions. In **Selected only**, add the spreadsheet and save.
 
 **Next steps:**
 
-- Action Permissions
-- Skills Overview
+- [Action Permissions](/actions/tools/action-permissions)
+- [Skills Overview](/actions/skills/skills-overview)

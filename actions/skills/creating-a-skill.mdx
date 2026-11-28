@@ -4,7 +4,7 @@ title: "Creating a Skill"
 
 A skill teaches your Double one thing it can do in a conversation — run a practice role play, collect answers to a set of questions, share files, present a deck, or follow your own instructions with tools.
 
-**Where to find it:** **Library → Skills** (`/app/skills`) for skills across all Doubles, or open a Double → **Configure → Skills** to work on that Double's skills.
+**Where to find it:** [Library → Skills](https://thedouble.ai/app/skills) for skills across all Doubles, or open a Double → **Configure → Skills** to work on that Double's skills.
 
 ## Start a skill
 
@@ -47,7 +47,7 @@ Every skill asks:
 | **When should Double use this?** | The situation that should trigger the skill, in plain language |
 | **What it does** | A short description of the outcome |
 
-You do not need exact keywords here — Double decides when the skill applies. For a guaranteed start, add exact start phrases under **Settings**.
+You do not need exact keywords here — Double decides when the skill applies. Exact start phrases help matching, but do not bypass assignment, active status, consent, or other runtime rules.
 
 ### Behaviour
 
@@ -64,24 +64,24 @@ What appears here depends on the kind of skill.
 | **Adaptive** | Double decides the approach and tools each time |
 | **Guided** | Double stays inside your rules and order |
 
-Custom skills save as a **Preview** first; they start answering visitors when the new agent runtime is available.
+Custom skills save as a browser-local **Preview** in the current editor. They do not run for visitors; saving one does not promise automatic future activation.
 
 ### Tools (custom skills)
 
 Pick the tools the skill may use. Each tool shows whether it is connected, whether read access is on, and a link to **Manage tools**.
 
-**Permissions are set once per tool** — the skill only chooses which tools it can reach.
+The skill's tool choices do not grant access or override [Tool permissions](/actions/tools/action-permissions). Some app permissions are saved per connected account, not once for every account.
 
 ### Reference knowledge (role play)
 
-Add files Double can read during the session, such as a job description or a scoring rubric. Visitors never receive these files.
+Add files Double can read during the session, such as a job description or a scoring rubric. Selecting a reference does not itself hand over the file. Its content may be used in answers; review Knowledge sharing separately rather than treating a reference as confidential.
 
 ### Files Double hands over
 
 Choose shareable files that Double can give to the participant when they ask.
 
 - Only items marked **Shareable** in Knowledge can be chosen.
-- Turn on **Also hand these over when the flow ends** to guarantee delivery when the session or survey finishes.
+- Turn on **Also hand these over when the flow ends** to request an end-of-flow hand-off. Current sharing rules and channel delivery still apply; delivery is not guaranteed.
 
 ### Settings
 
@@ -100,7 +100,7 @@ The summary line shows the key settings at a glance — for example, *"5 questio
 - **Allow restart**
 - **Allow repeating a question**
 
-**Also start when someone says** — optional exact phrases, for a guaranteed start. For example, `practise for my interview`.
+**Also start when someone says** — optional exact phrases to help match a request. For example, `practise for my interview`.
 
 **Conversational pacing** — how often Double may suggest the skill:
 
@@ -172,6 +172,6 @@ Validation messages appear above the form:
 
 **Next steps:**
 
-- Role Play Skills
-- Interview Skills
-- Results and Testing
+- [Role Play Skills](/actions/skills/roleplay)
+- [Interview Skills](/actions/skills/interview)
+- [Results and Testing](/actions/skills/skill-results-and-testing)

@@ -1,71 +1,103 @@
 ---
-title: "Billing and Credits"
+title: "How Double AI Credits work"
+description: "Understand what uses credits, see examples, and find your usage and top-up options."
 ---
 
-Double runs on **Double AI Credits** — one universal balance that pays for everything your Double does: answering chats, voice calls, running tool actions, and importing knowledge.
+Double AI Credits are a shared balance for the things your Double does: answering messages, talking, joining meetings, using tools, and adding knowledge. Your plan may include credits, and you can buy additional credits when you need them.
 
-## Where to see your balance & usage
+**The amount you spend depends on what happens.** A short text reply uses different resources from a voice conversation or an imported PDF. The model, voice, length, source and features used can all affect the total.
 
-- **Avatar menu** — the meter shows credits used vs included this month, plus any top-up credits. It warns you at 80% used and at 100% shows Upgrade. Click it to open full details.
-- **Settings → Limits & usage** — your **Current plan**, a **Double AI Credits** card (Monthly Credits, Top-up Credits, Doubles, Voice clones), a **Buy credits** button, and your Knowledge Base word usage.
-- **Credit spend breakdown** — a chart splitting Total Spent by chat, voice, tool actions, and knowledge imports.
-- **Recent credit activity** — a turn-by-turn ledger: date, activity, amount (−used / +added), balance after, and status (Completed, Stopped by user, Waived if our side errored — errors are never charged).
-- **Usage alerts** — turn on in Notification settings to be warned when your balance drops below 20%.
+## Where to find your balance and rates
 
-Monthly credits reset each billing cycle. **Top-up credits never expire** and are used after monthly credits.
+- Open **Settings → Limits & usage** to see your balance and recent credit activity.
+- Open **Settings → Billing** to see your plan and buy a credit top-up. The checkout shows the price before you pay.
+- Visit the [pricing page](https://thedouble.ai/pricing) for plan details and usage estimates.
 
-## Plans
+Purchased top-up credits do not expire. Check your plan and billing page for your current allowance and renewal details.
 
-| Plan | Price | Credits / month | Includes |
-| --- | --- | --- | --- |
-| Free | \$0 | 500 (+3,000 welcome bonus, limited offer) | 2 Doubles, 4 voice clones, 100K knowledge words |
-| Lite | \$9/mo | 12,000 | 3 Doubles, 5 clones, 250K words, 10% off top-ups, 2-month rollover |
-| Pro (popular) | \$29/mo | 45,000 | 10 Doubles, 10 clones, 1M words, 20% off top-ups, custom domain, premium voices |
-| Power | \$79/mo | 175,000 | Unlimited Doubles, 20 clones, 5M words, 25% off top-ups |
-| Enterprise | Custom | Negotiated volume | Annual contract |
+Monthly allowances and purchased top-ups are different. Eligible monthly credits can roll over with an expiry date; check any rollover balance and dates in **Limits & usage**. Do not assume that every plan rolls over or that all balances are shared between workspaces.
 
-Yearly billing discounts apply. Higher plans also raise capacity: concurrent calls and knowledge words. (Older plans measure voice minutes and message replies instead of credits.)
+Visitor purchases on a monetized Double are separate from your workspace's Double AI Credits. A visitor paywall can mean that visitor needs replies or voice credits; buying a workspace top-up does not refill the visitor's balance. See [Earnings Overview](/earnings/earnings-overview).
 
-## What uses credits
+## How usage adds up
 
-- **Chat answers** — each reply, based on the AI model used
-- **Voice** — calls and meetings, per second/minute
-- **Tool actions** — e.g. booking, emails, CRM updates your Double performs
-- **Knowledge imports** — adding websites, files, YouTube, LinkedIn, or social sources
-- **Visitors** — when someone chats or calls your Double, it spends _your_ credits; if they run out mid-conversation, the visitor sees a paywall and you get a prompt to top up
+Think of an activity as one or more building blocks. A conversation can use speech-to-text to hear a person, an AI model to prepare a reply, and text-to-speech to speak it. Each applicable part contributes to the final usage.
 
-## Buying credits (top-ups)
+| Activity | What determines usage |
+| --- | --- |
+| Text conversation | The AI model and the amount of text processed and generated. |
+| Voice conversation | Speech recognition, AI replies and the selected voice. Longer conversations generally use more credits. |
+| Google Meet | The meeting bot's time, plus any speech and AI usage. |
+| Phone call | Voice and AI usage, plus the applicable phone carrier charge. |
+| Tool action | The action performed and any associated AI usage. |
+| Knowledge import | The type and quantity of content, such as pages, posts or profiles. |
 
-1. Go to **Settings → Billing** (or click **Buy credits** on the Limits & usage page).
-2. Pick a pack (e.g. from \$10 = 10,000 credits — top-ups start around 10,000 credits and **never expire**).
-3. Complete payment in the secure checkout (card, UPI, and other local methods via Dodo Payments).
+Estimates show what a balance might buy under typical conditions; they are not a fixed price for every conversation. Your usage history shows the credits actually recorded for your activity.
 
-Credits land in your wallet immediately after successful payment. Teams: only owners/admins can buy organisation top-ups. The Double team can also configure a **custom plan** for you, which you review and purchase the same way.
+### Google Meet example
 
-## Managing your subscription
+If the bot rate shown for your account is **0.2 credits per minute**, 30 minutes of bot time uses **6 credits**. This is the bot component only: speech recognition, AI replies and voice generation can add credits depending on the meeting. The example is not a quote for the total meeting.
 
-**Settings → Billing** shows your current plan, billing cycle, price, next billing date, and payment method (card/UPI, masked). From here you can:
+### Voice examples
 
-- **Upgrade plan** — opens the pricing page
-- **Add top-ups** / view **Top-up history** (with CSV export)
-- **Update payment method** — via the payment portal
-- **Invoices** — the Billing/Invoice tab lists every charge with date, plan, status (Paid/Failed/Refunded), and a full receipt drawer
-- **Cancel subscription** — cancels renewals; your plan stays valid till the end date shown, and you can restore before data is removed. Failed payments show a **Pay Invoice** option during the grace period
+For illustration, a Soniox speech-to-text rate of **0.25 credits per minute** adds **2.5 credits** for ten minutes of input audio. Example text-to-speech rates are **0.4 credits per minute** for Kokoro Lite, **1.2** for VoxCPM HQ or Gemini UHQ, and **2** for Inworld UHQ. These are worked-example rates, not guaranteed current prices. Check the rate and any promotion end date shown for your account. AI replies are additional; rounding and the voice engine actually used can affect usage.
 
-Questions about a charge: write to `hello@thedouble.ai`.
+## Adding knowledge
 
-## When credits run out
+Knowledge imports are charged by the source's unit. For example, **if your displayed rate is 0.61 credits per PDF page**, a 10-page PDF uses **6.1 credits** for the PDF component. At **6 credits per LinkedIn profile**, one profile import uses **6 credits**.
 
-Your Double pauses paid actions and you'll see prompts like **Buy Credits** (chats) or a voice-limit notice. Top up to resume instantly — monthly credits refill automatically on your next billing date.
+The table below supplies example rates for understanding the units. **Use the current import estimate for the amount that applies to your account.** Social imports can be priced per post or per provider batch; do not multiply a per-batch price by the number of posts. A zero in this example table does not promise that the source is free on your account, and a listed source may not be available on your plan.
 
-## FAQ
+| Source | Example credits | Example unit |
+| --- | ---: | --- |
+| Website page | 0.51 | Page |
+| PDF | 0.61 | Page |
+| Image | 0.61 | Page |
+| Document, CSV or text file | 0.3 | Upload |
+| LinkedIn profile | 6 | Profile import |
+| LinkedIn posts | 0.65 | Post |
+| X / Twitter | 0.33 | Post |
+| Instagram | 0.55 | Post |
+| TikTok | 0.65 | Post |
+| Other social sources | 0.65 | Post |
+| YouTube | 1.8 | Video |
+| Social video transcription | 0.25 | Started audio minute |
+| Substack | 0 | Article |
+| Pasted text or AI-generated source | 0 | Source |
 
-**Do unused monthly credits roll over?** Lite rolls over up to 2 months. Top-up credits never expire on any plan.
+Some sources may require additional processing, such as audio transcription. Rates and supported source types can change; check the current pricing and your activity details for the charge that applies to your import.
 
-**Why did a visitor see a paywall on my Double?** Their session spends your credits. Top up (or upgrade for a bigger monthly allowance) to keep visitor conversations running.
+## Buying additional credits
 
-**I was charged for an error — what now?** System-side failures are automatically marked Waived (0 charge) in your activity ledger. If something looks wrong, contact `hello@thedouble.ai`.
+1. Go to **Settings → Billing** and find **Add-ons & Top-ups**.
+2. Select or enter the number of credits you want. The displayed quote includes any applicable volume discount.
+3. Review the final price and complete checkout. Taxes, if applicable, are shown at checkout.
 
-**Can I get a refund on a top-up?** Refunds show in Top-up history as Partially/Refunded with amounts. Contact support for refund requests.
+Top-up credits are a one-time purchase and do not expire. The price, minimum available purchase and any discount are shown in Billing and may vary with the payment provider. Check the active workspace before paying; its plan and balance can be separate from your other workspaces. Organization purchases can require an owner or account-admin role.
 
-**How do I stop monthly billing but keep my data?** Cancel; everything works till the access date shown. Re-subscribe within the valid period to restore without data loss.
+After checkout, wait for payment confirmation and refresh your balance. Returning from checkout does not by itself prove the payment has been verified or credits added. If payment succeeded but credits are missing, keep the payment reference and contact support before buying again.
+
+## Managing your plan and payments
+
+In **Settings → Billing**, review your current plan, renewal or access date, and payment records. Available controls depend on the plan and billing scope:
+
+- Use **Top-up history** for credit purchases and the **Invoice** tab for plan payment records where those sections are shown
+- Use the cancellation control for the subscription you intend to stop, then confirm the resulting renewal/access date. Canceling renewal is separate from requesting a refund
+- If **Custom plan** offers or promotional/referral credits are shown, review that offer's price, billing cycle, allowances and eligibility before accepting or redeeming it. Availability is account-specific; check the resulting plan or credit activity afterward
+- For an unexpected charge or refund request, contact support with the payment reference. Do not assume that an error, canceled renewal or unused balance automatically produces a refund
+
+## Questions
+
+**Why can two conversations use different amounts?**
+
+Their length, AI model, voice and the actions performed can differ. Voice and meetings can also include several kinds of usage.
+
+**What happens when I run out?**
+
+Activities that need credits may stop until credits are available. Check **Limits & usage** or add credits in **Billing**.
+
+**Where can I ask about a charge?**
+
+Review your recent credit activity, then contact [hello@thedouble.ai](mailto:hello@thedouble.ai) if you need help.
+
+[Open Billing in the app](https://thedouble.ai/app/settings?setting=billing) or [open Limits & usage](https://thedouble.ai/app/settings?setting=limits-usage). Sign in and select the intended workspace.

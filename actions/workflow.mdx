@@ -9,13 +9,13 @@ Coordinate multi-step tasks and connect different apps into one smooth automatio
 - Chain multiple apps together (Double → Gmail → Sheets → Router → multiple branches)
 - Add conditional logic (if/then branches, routing rules)
 - Build multi-step sequences with delays, wait conditions, and custom code
-- Automate complex processes without manual intervention
+- Run configured sequences, with connections, permissions, and any approval or reply steps still applying
 
 **Tools available in Workflows**
 
 - **Apps** — Calendly, Gmail, Google Sheets, Google Calendar, Salesforce, Zoho CRM, and more
 - **Logic & Control** — Condition (branch based on conditions), Router (route through named branches), Delay (pause for a set time), Wait For (pause until user responds)
-- **Custom** — Code (run custom JavaScript), HTTP Request (call any API)
+- **Custom** — Code (run custom JavaScript), HTTP Request (call a configured endpoint)
 
 **Best for**
 
@@ -26,23 +26,28 @@ Coordinate multi-step tasks and connect different apps into one smooth automatio
 
 **How Workflows work**
 
-1. Go to Actions → Workflows
-2. Click Create Workflow
-3. Start with a trigger (On Chat Start, or other conditions)
+1. Open [Workflows](https://thedouble.ai/app/actions/workflow).
+2. Click **New workflow** (**Create Workflow** in a Double's workflow list).
+3. Configure the trigger and the Double or Doubles that should use it.
 4. Add steps by connecting apps and tools
 5. Set up branches and conditions as needed
-6. Test your workflow and publish when ready
+6. **Save** your draft. Check the graph and required settings, then use the run/test controls with safe test data. A run can call real connected apps; do not assume it is a sandbox.
+7. Review the results, then **Publish** when ready. **Pause** stops the published workflow from starting automatically.
 
 **What to know**
 
 - Workflows run automatically based on triggers you set
 - Each workflow can branch into multiple paths
 - Multiple tools and apps can be chained in one flow
+- Reconnect expired accounts and check the selected account's permissions if an app step fails.
+- Reconnect detached steps and complete required branch connections before testing or publishing.
+- **Wait for** can pause a run for a reply. An active workflow is not a guarantee that every run completes without help.
 
 **Next steps:**
 
-- Workflow Builder
-- Skills vs Workflows — When to use each
+- [Tools and connections](/actions/tools/tools-overview)
+- [Skills](/actions/skills/skills-overview)
+- [Routines](/command/routines)
 
 ## **Quick Comparison**
 
@@ -52,7 +57,6 @@ Coordinate multi-step tasks and connect different apps into one smooth automatio
 | **Complexity** | Single task (present) | Single task (action) | Multi-step sequences |
 | **Triggers** | Visitor intent (what they ask) | Conversation trigger (keywords, intent) | Multiple triggers & conditions |
 | **Typical use** | Demo, pitch, training | Send email, show image, fill form | Multi-app automation, routing |
-| **Setup time** | ~5 minutes | ~5 minutes | ~15-30 minutes |
 
 ---
 

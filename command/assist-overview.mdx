@@ -4,7 +4,7 @@ title: "Assist Overview"
 
 **Assist** is your workspace-wide control surface. It is a conversation with your Double (or Doubles) that can look things up, take action, and tell you what needs your attention — across every Double you own.
 
-**Where to find it:** **Assist** at the top of the sidebar (`/app/assist`). Older links use `/app/command` and still work.
+**Where to find it:** [Assist](https://thedouble.ai/app/assist) at the top of the sidebar. Older `/app/command` links redirect to Assist.
 
 ## What Assist can do
 
@@ -37,7 +37,14 @@ Below the shortcuts, up to two current prompts appear — an open question from 
 Type in **What do you want done?** and press Enter. If no chat is open, Assist starts a new one.
 
 - **Reply to Assist** is the placeholder once a conversation is open.
-- **Nothing risky runs without your OK** — actions that change something ask for approval first.
+- Check the **Ask first / Auto-approve** control before requesting changes.
+
+### Approval modes
+
+- **Ask first** — changes that require approval wait for your review.
+- **Auto-approve** — some setup and private-data changes happen immediately. Calls, messages, and some other actions show a short countdown so you can stop them before they run. Destructive, financial, access-changing, public, bulk, or uncertain changes still ask.
+
+The mode is saved for Assist. Connected AI apps have a separate approval preference; do not assume changing Assist's mode changes theirs. A countdown is a chance to stop an action **before** it happens, not a way to unsend it afterward. Tool access and action restrictions still apply.
 
 ### Add context with @
 
@@ -57,7 +64,7 @@ If a tool is not connected yet, choosing it starts the connection flow instead o
 ### Attach files and dictate
 
 - Click **+ → Attach a file**, paste, or drag a file into the composer.
-- Audio files become a **Voice sample** chip; other files are added to knowledge.
+- Audio files appear as a **Voice sample** chip. Attachments are uploaded to the conversation when you send; tell Assist whether to use a file as knowledge, a profile photo, or something else. Attaching a file does not itself add it to your Double's knowledge.
 - Click the mic to speak. Assist transcribes it with **Speak your message → Turning that into text… → Done speaking**.
 - Attaching a file requires at least one Double.
 
@@ -76,7 +83,7 @@ Assist can reply with more than text:
 | **Create a Double** | Start a new Double without leaving Assist |
 | **Artifact** | A document, web page, graphic, or diagram with a version number |
 
-Approvals are one-time. Once you approve or cancel, the card shows **Approved** or **Cancelled** and cannot be reused.
+Approval cards are one-time. Review the proposed action before approving it. In Auto-approve mode, watch for a countdown or an already-completed result instead of assuming every change waits on a card.
 
 ## Chats
 
@@ -109,7 +116,7 @@ If you use an AI app connected over MCP, it can send you to **Finish in Double**
 
 1. Open the link from your AI app.
 2. Click the provider button and finish sign-in in the pop-up.
-3. Return to Assist; the page confirms the channel or integration is connected.
+3. Return to the handoff page and check that it confirms the connection.
 4. Go back to your AI app and continue.
 
 If the link belongs to another workspace, you'll be offered **Switch workspace**.
@@ -118,8 +125,8 @@ If the link belongs to another workspace, you'll be offered **Switch workspace**
 
 - Assist works across Doubles; use a Double's own sidebar for settings that belong to one Double.
 - Assist can only use channels that are connected and allowed to send.
-- Actions that change something ask first; read-only work runs without a prompt.
-- Assist shows in-app updates only — there are no email or push notifications.
+- Approval behavior depends on the mode, the action, and any routine permissions.
+- Check Assist for in-app updates; do not rely on an email or push alert for each item.
 - Work that Assist sets up appears in **Routines**, and what it does appears in **Activity**.
 
 ## FAQ
@@ -130,11 +137,11 @@ If the link belongs to another workspace, you'll be offered **Switch workspace**
 
 **Why did Assist ask which Double to use?** Your request could apply to more than one. Pick one in the **Choose a Double** card.
 
-**Can Assist delete or send things without asking?** Not by default. Risky actions require approval, and routine permissions control what can run without asking.
+**Can Assist send things without asking?** Auto-approve can send after a short countdown. Routines may also have limited permission to act on their own. Destructive and other high-risk changes still require review.
 
 **Where did my chat go?** Open **Chats** and search for it. Chats are grouped by date.
 
 **Next steps:**
 
-- Routines
-- Needs You and Activity
+- [Routines](/command/routines)
+- [Needs You and Activity](/command/needs-you-and-activity)

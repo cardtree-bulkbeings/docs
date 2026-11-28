@@ -4,9 +4,9 @@ title: "Routines"
 
 Routines are jobs Assist runs for you on a schedule or when something happens — for example, *"every Friday, email me the top questions"* or *"when a new lead arrives, qualify them."*
 
-You create them by describing them in chat. There is no routine form; Assist sets it up and asks before it goes live.
+You create them by describing them in chat. Assist sets them up using your approval mode; in **Auto-approve**, some routines can be created without a separate confirmation. Review the trigger, tools, and permissions before relying on one.
 
-**Where to find it:** **Assist → Routines** (`/app/assist/routines`), or the **Routines** tab in the Assist panel.
+**Where to find it:** [Assist → Routines](https://thedouble.ai/app/assist/routines), or the **Routines** tab in the Assist panel.
 
 ## Create a routine
 
@@ -14,7 +14,7 @@ You create them by describing them in chat. There is no routine form; Assist set
 2. Click **New routine** (or **Describe a routine** if you have none yet).
 3. Assist opens with the composer pre-filled: `Set up a routine that `.
 4. Finish the sentence — what should happen, who it is for, and when.
-5. Send it. Assist builds the routine and asks for confirmation before it starts running.
+5. Send it. Review the routine and complete any approval or connection steps Assist shows.
 
 **New routine** does not send anything on its own; it only puts the opening words in the composer.
 
@@ -40,35 +40,24 @@ Use the filters to narrow the list:
 - **Scheduled**
 - **One-time**
 
-Each filter shows a count. **Search routines** matches the name, Double, status, and tool names.
+Each filter shows a count. **Search routines** matches names, instructions, Doubles, tools, and status. Results are grouped under **Needs attention**, **Running**, **Paused**, and **Done**. **Running** groups enabled routines; it does not mean every row is executing right now.
 
-| Column | What it shows |
-| --- | --- |
-| **Name** | The routine, with its kind: **Automation**, **Scheduled task**, or **One-time task** |
-| **Doubles & resources** | The Double and tools it uses |
-| **Runs** | How often it runs |
-| **Last run** | When it last ran, or **Never** |
-| **Next run** | When it runs next, **Paused**, or **—** |
-| **Status** | **Active**, **Paused**, **Completed**, or **Needs attention** |
-
-A blue dot labelled **New run result** means there is a fresh result to read. The row action is **Fix in chat** when the routine needs you, and **Open in chat** otherwise.
+Each row shows the routine, its Double, app, timing, and status. Select it to see the result or resolve a setup issue.
 
 ## Open a routine
 
 Click a row to open its detail panel. It shows:
 
 - The latest result and a link to any artifact it produced.
-- **Open chat** and **Change in chat** — both prefill the composer so you can adjust it by describing the change.
-- A plain-language **when / do / then** summary.
-- **Trigger**, **Filters**, **Double**, **Last run**, and **Next run**.
-- **How this works** — the prompt, the skill used, and the tools it needs.
-- **Steps** — the ordered actions, with tags such as `writes` or `sends`.
-- **Recent runs** — the last few results, marked **Ran** or **Failed**.
-- **Action permissions**, **Follow-ups**, and **Memory**.
+- **Pause / Turn on** and **Run now**, where available.
+- **History** — recent results, waiting approvals, and links to output.
+- **Permissions** — what it may read and which changes **Ask first** or run **On its own**.
+- **Instructions** — what it should do, with **Edit** for the prompt and schedule and **Change it in chat** for other changes.
+- **Memory** and any follow-up. Google Chat routines can also show reply controls.
 
 ### Edit the prompt or schedule
 
-Click **Edit prompt and schedule** (or the pencil) to open the editor:
+Open **Instructions** and click **Edit** to change the prompt or schedule:
 
 - **Prompt** — what the routine should do.
 - **Repeat** — **Hourly**, **Daily**, **Weekly**, or **Monthly**.
@@ -96,14 +85,14 @@ To change how a routine starts (for example, an event trigger), describe the cha
 
 Some routines can make changes without asking. For each action you can choose:
 
-- **Ask first** — the routine waits for your approval.
-- **Allow without asking** — the routine can act on its own within limits.
+- **Asks first** — the routine waits for your approval; **Let it run on its own** grants limited permission.
+- **On its own** — the routine has a standing permission; **Ask me first** takes it back.
 
-Limits are shown per action: at most **1 allowed action per run**, **5 per day**, and at least **60 seconds apart**.
+Granting permission from this panel uses **1 action per run**, **5 per day**, and at least **60 seconds apart**. Other routine grants can have different limits. Read the saved permission summary rather than assuming these numbers apply to every routine.
 
 ### Memory
 
-Routines can remember useful context between runs — for example, who was already emailed. Memory is capped at five entries in the panel; use **Show all** to see them, **Forget** an entry, or **Forget everything**.
+Routines can remember useful context between runs — for example, who was already emailed. The panel previews five entries; this is not a five-entry storage limit. Use **Show all**, **Forget** an entry, or **Forget everything**.
 
 ### Follow-ups
 
@@ -111,7 +100,7 @@ A routine can schedule a follow-up with an instruction and a time. The detail pa
 
 ### Google Chat replies
 
-If a routine uses Google Chat, the panel shows whether replies are enabled. Click **Enable Google Chat reply** if it is off; sending still asks first.
+If a routine uses Google Chat, review **Replies**, its enabled actions, and its standing permissions. Enabling a reply action is not proof that every send will ask first. **Reply cooldown** and **Quiet hours** can limit replies; skipped replies are not sent later when the wait ends.
 
 ## What to know
 
@@ -123,15 +112,15 @@ If a routine uses Google Chat, the panel shows whether replies are enabled. Clic
 
 ## Troubleshooting
 
-**My routine didn't run.** Check its status — **Paused** and **Needs attention** routines do not run. Open it and use **Fix in chat** if it needs attention.
+**My routine didn't run.** Check its status, trigger, connections, and latest result. Open it and use **Fix**, **Open settings**, or **Change it in chat**, as offered, if it needs attention.
 
 **Run now is greyed out.** The routine is already running, needs attention, or has a blocking reason shown under the buttons.
 
-**I need a different schedule.** Use **Edit prompt and schedule**. For event or app triggers, ask Assist in chat.
+**I need a different schedule.** Open **Instructions → Edit**. For event or app triggers, ask Assist in chat.
 
 **I deleted a routine — can I get it back?** No. Deleting removes the routine, its schedule, memory, and follow-ups. Its past runs remain in Activity.
 
 **Next steps:**
 
-- Needs You and Activity
-- Assist Overview
+- [Needs You and Activity](/command/needs-you-and-activity)
+- [Assist Overview](/command/assist-overview)

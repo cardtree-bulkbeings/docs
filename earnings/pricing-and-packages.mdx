@@ -14,7 +14,7 @@ At the top of **Earnings** there is a **Monetization** switch with **On** and **
 2. Set up your package and save it.
 3. Turn on individual Doubles in **Your Doubles**.
 
-Both switches matter: the account switch turns monetization on for your workspace, and each Double has its own switch.
+Both switches matter: the account switch controls account-wide monetization, and each Double has its own switch.
 
 **Note:** The account switch does not check payout status by itself. You still cannot enable a Double until your payout account is ready.
 
@@ -36,7 +36,7 @@ Click **Save changes** to apply the package to all your Doubles.
 
 - The price must be greater than **0**.
 - Prices are entered in whole rupees — no decimals.
-- Currency is **INR (₹)**. International payments in USD are coming soon.
+- The current package editor supports **INR (₹)**.
 - At least one of voice minutes or chat replies must be greater than 0.
 - Visitors see the price per package and the total for the quantity they choose.
 
@@ -57,7 +57,7 @@ Turn on **Multi-package discounts** to reward visitors who buy more than one pac
 
 Under the package settings, the **Payment methods** card shows how you get paid.
 
-- **UPI via Razorpay** — UPI, credit and debit cards, and net banking. Shows **Accepting payments: Active** when the account is set up, and **Receive earnings: Connected (•••• 1234)** or **Not connected**.
+- **UPI via Razorpay** — shows the payment/payout connection state. The visitor's available methods depend on the Razorpay checkout. A connected account is not necessarily ready to receive settlements; check payout readiness too.
 - **PayPal** — international payments. Coming soon and disabled.
 
 If payouts are not connected, click **Connect payout account** to open the payout setup flow.
@@ -87,6 +87,12 @@ Turning a Double on requires a ready payout account. If it isn't ready, you'll s
 - Changing the price never changes credits visitors already bought.
 - Visitors can buy 1, 2, or 3 packages per checkout.
 
+## Customize the visitor checkout
+
+In **Earnings → Checkout**, click **Customize** for the selected Double. Set the display name, logo and theme color, then save. Leave a field empty to use the Double's profile default. These appearance settings are per Double; the credit package price and quantities remain account-wide.
+
+Review the checkout preview before sharing the Double. Changing checkout appearance does not activate payouts or enable monetization.
+
 ## Troubleshooting
 
 **"Please enter a valid package price greater than 0."** Enter a whole number above zero.
@@ -101,5 +107,7 @@ Turning a Double on requires a ready payout account. If it isn't ready, you'll s
 
 **Next steps:**
 
-- Earnings and Payment History
-- Setting Up Payouts
+- [Earnings and Payment History](/earnings/earnings-and-payment-history)
+- [Setting Up Payouts](/earnings/setting-up-payouts)
+
+[Open Earnings in the app](https://thedouble.ai/app/earnings). Enable the account switch, select a Double, then find **Account package** or **Checkout**.

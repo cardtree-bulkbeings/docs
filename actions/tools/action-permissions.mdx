@@ -4,18 +4,18 @@ title: "Action Permissions"
 
 Every tool action has its own rule: **who can use it** and **whether Double asks you first**. This is where you decide what your Double may do on its own, what needs your approval, and what it may do for visitors.
 
-**Where to find it:** **Library → Tools → Manage** on a connected tool, then open **What your Double can do**.
+**Where to find it:** [Library → Tools](https://thedouble.ai/app/actions/tools) → **Manage** on a connected tool, then open **What your Double can do**. For Gmail, Calendar, Sheets, and Shopify, select the account you want to configure.
 
 ## Two audiences
 
 At the top of the permission panel, switch between:
 
-| View | What it controls |
+| View | What it shows |
 | --- | --- |
-| **When you ask** | What your Double may do when you ask it directly |
-| **When a visitor asks** | What your Double may do for people using your public Double |
+| **When you ask** | Edit who may use each action and whether it asks first |
+| **When a visitor asks** | Read-only preview of what the same rules allow for visitors |
 
-You can allow an action for yourself but not for visitors — useful for anything that touches internal data.
+You can allow an action for yourself but not for visitors — useful for anything that touches internal data. The visitor tab is not a second set of permissions.
 
 ## Set everything at once
 
@@ -83,24 +83,22 @@ Bulk changes still respect locked destructive actions.
 
 ## Save
 
-Click **Save permissions**. The panel shows **Saving…** and then **Permissions saved**.
+Click **Save changes** in the Manage drawer and wait for **Saved.** Zoho action changes save as you make them; check for an error before leaving.
 
-If you switch accounts with unsaved changes, Double asks:
-
-> Switch accounts and discard the unsaved permission changes?
+If you switch accounts or close the drawer with unsaved changes, Double asks whether to discard them.
 
 ## How the rules combine
 
 - **Tool access** — the tool must be connected and available to that Double.
 - **Action permission** — the action must be allowed for the audience.
-- **Confirmation** — if set to ask first, the run waits for you even when the action is allowed.
+- **Confirmation** — controls whether an allowed action needs approval. In Assist, also check your [approval mode](/command/assist-overview#approval-modes); routines can have their own limited standing permissions.
 - **Provider permissions** — the connected account's own access still applies.
 
 All four must allow the action for it to run.
 
 ## What to know
 
-- Permissions are shared across all accounts connected to the same tool.
+- Gmail, Google Calendar, Google Sheets, and Shopify save action permissions **per connected account**. Salesforce and Zoho CRM use shared app-level rules.
 - **Nobody** blocks the action for you and for visitors.
 - **Only me** keeps the action internal to you.
 - **Me and visitors** exposes it to people using your public Double.
@@ -110,13 +108,13 @@ All four must allow the action for it to run.
 ## Examples
 
 **Let your Double draft emails but never send them:**
-Set *Send email* to **Only me** with **Ask me first**, and leave visitors at **Not permitted**.
+Allow the draft action and set *Send email* to **Nobody**. **Ask me first** is an approval requirement, not a permanent sending block.
 
 **Let visitors book meetings, but only within your calendar rules:**
 Set *Check availability* to **Me and visitors** with **Run without asking**, and keep *Cancel event* locked.
 
-**Keep CRM writes internal:**
-Set *Create lead* to **Only me** with **Ask me first**; set *Read CRM records* to **Me and visitors**.
+**Keep CRM data internal:**
+Set CRM reads and writes to **Only me**. Allowing visitors to read CRM records may expose private information.
 
 ## FAQ
 
@@ -124,7 +122,7 @@ Set *Create lead* to **Only me** with **Ask me first**; set *Read CRM records* t
 
 **A visitor was asked for approval — what do I do?** Open **Assist → Needs you**, review the request, and approve or cancel it.
 
-**Can I allow an action for visitors but not for myself?** Yes. The two views are independent.
+**Can I allow an action for visitors but not for myself?** No. Choose **Me and visitors** to include visitors; the visitor tab previews that rule.
 
 **Do permissions apply to routines too?** Yes. Routines also show their own action permissions, with per-run and daily limits.
 
@@ -132,5 +130,5 @@ Set *Create lead* to **Only me** with **Ask me first**; set *Read CRM records* t
 
 **Next steps:**
 
-- Tools Overview
-- Skills Overview
+- [Tools Overview](/actions/tools/tools-overview)
+- [Skills Overview](/actions/skills/skills-overview)

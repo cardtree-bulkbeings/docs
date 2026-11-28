@@ -22,13 +22,15 @@ Click **All sources** to browse every source by category, or search for one. The
 | Social | **LinkedIn** | Profile, company page, or posts |
 | Social | **X / Twitter** | User timeline posts and replies |
 | Social | **Instagram** | Posts authored by the account |
-| Social | **TikTok** | Videos, captions, and spoken content |
+| Social | **TikTok** (Soon) | Videos, captions, and spoken content |
 | Social | **YouTube** | Videos transcribed and ingested |
 | Apps | **Google Drive** | Docs, Sheets, and files from your Drive |
 | Apps | **Notion** (Soon) | Pages and databases from a workspace |
 | AI | **LLM Knowledge** | Add background context for your AI |
 
-Every source form lets you choose which Doubles get it (**Assign to**) and which folder it is saved in (**Save to**).
+Use **Assign to** to choose Doubles and **Save to** to choose a folder where those controls are available. LLM Knowledge lets you choose Doubles; its form does not include the same folder control.
+
+Available sources depend on your plan. A source marked **Soon** cannot be added yet.
 
 ### **Knowledge Library**
 
@@ -45,10 +47,16 @@ All your uploaded data sources live here. Use it to manage, organize, and assign
 #### **What to know**
 
 - A source doesn't reach a Double until it is assigned. Assign it from the library, or use the **Assign to** option when you add it
+- Assignments reuse the same source; they do not create separate copies for each Double
+- Assigning a folder includes sources in that folder and its subfolders. New sources added there can also become available to the assigned Double after processing
+- For example, assign a **Product FAQs** folder to your sales Double to keep related sources together. To give it just one file, assign that source individually instead
+- Moving a source into or out of an assigned folder can change which Doubles can use it. Check the affected Doubles after reorganizing folders
 - To see what's currently training a specific Double, go to **Your Double → Knowledge**. Use **Add from Library** there to pick folders or files
-- While a file is processing, the library shows how far along it is
+- Wait for processing to finish before testing answers. If a source fails, open its menu and choose **Retry** where available
 
 **Next steps:**
 
-- Managing Knowledge Sources
-- Uploading Documents and Images
+- [Managing Knowledge Sources](/Knowledge-base-and-training/managing-knowledge-sources)
+- [Uploading Documents and Images](/Knowledge-base-and-training/uploading-documents-and-images)
+
+[Open Knowledge in the app](https://thedouble.ai/app/knowledge-base). Sign in if needed. Knowledge → library; Your Double → Knowledge → Add from Library.

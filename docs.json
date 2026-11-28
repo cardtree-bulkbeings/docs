@@ -163,9 +163,12 @@
           {
             "group": "Account & Billing",
             "pages": [
-              "untitled-page-2"
-            ],
-            "hidden": true
+              "untitled-page-2",
+              "account-and-billing/credit-unit-costs",
+              "account-and-billing/workspace-plans",
+              "account-and-billing/double-phone-plans",
+              "account-and-billing/managing-double-phone-subscription"
+            ]
           },
           {
             "group": "Channels",

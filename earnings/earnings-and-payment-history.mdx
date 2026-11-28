@@ -13,7 +13,7 @@ At the top of the page:
 | Card | What it shows |
 | --- | --- |
 | **Total earnings** | Revenue from all paid purchases |
-| **Paid sessions** | Number of completed purchases |
+| **Paid sessions** | Paid purchase/session records included in the report; not a count of chat messages |
 | **Monetized Doubles** | Doubles with monetization turned on |
 | **Total Doubles** | All Doubles on your account |
 
@@ -28,7 +28,7 @@ The **Your Doubles** table gives you a per-Double view:
 | **Voice rate** | The effective rate per voice minute |
 | **Paid sessions** | Completed purchases on that Double |
 | **Total earned** | Revenue from that Double |
-| **Action** | **Manage** opens the Double's settings |
+| **Action** | **Manage** opens the Double's lead-capture settings; use Earnings to check its payment history |
 
 You can turn monetization on or off for each Double here. Turning it on requires a verified payout account.
 
@@ -43,6 +43,7 @@ Below the table, **Payment history** lists every completed purchase and payment 
 | **Package** | Number of packages, plus the replies and voice time included |
 | **Amount** | What the visitor paid |
 | **Status** | **Successful**, **Pending**, **Failed**, or **Expired** |
+| **Payout** | Transfer/settlement progress, separately from payment status |
 | **Date** | When the purchase was made |
 | **Details** | Opens the payment IDs |
 
@@ -50,47 +51,49 @@ Click **Refresh** to reload the list. Newest purchases appear first.
 
 Open **Details** to see:
 
-- **Razorpay Order ID**
-- **Razorpay Payment ID**
-- **Fulfillment** status
-- **Purchase ID**
+- Amount paid, Razorpay fee and **You receive**
+- Payout status and its explanatory note
+- **Credits** status: Added, Pending or Not added
+- **Razorpay payment ID**, when available
 
 These IDs are useful when contacting support or matching a payment in Razorpay.
 
 ## How money reaches you
 
 - Payments are collected by Razorpay.
-- Your share is transferred automatically to your verified settlement account.
+- A transfer of your share is attempted after payment is captured and credits are fulfilled; failures or holds can delay it.
 - Payouts are settled to your bank by Razorpay.
-- Double takes **no commission**; the full payment amount is transferred to you.
+- Double takes no separate commission in this flow. Your transfer is the purchase amount minus Razorpay's recorded payment fee.
 
 The payout card at the top of Earnings shows the account status (**Ready**, **Under review**, **Action required**) and whether settlements are enabled. Use **Refresh status** to pull the latest state.
 
-**Note:** Earnings shows account readiness and per-purchase records. Bank settlement statements are provided by Razorpay, not by the Earnings page.
+**Note:** Earnings shows provider-reported payout progress as well as account readiness and purchases. Use Razorpay's settlement records to reconcile bank deposits.
 
 ## What to know
 
 - Totals are gross purchase amounts; Razorpay's own processing fees are handled by Razorpay.
 - **Pending** purchases are checkouts that have not been confirmed yet.
-- **Failed** purchases were not charged successfully.
+- **Failed** records indicate a failed payment attempt; a retry or delayed confirmation can change the state. If the visitor reports a bank debit, check the payment reference rather than assuming no money moved.
 - **Expired** purchases were started but not completed in time.
 - A purchase shows **Successful** when the payment is confirmed, even if the owner transfer is still being processed.
-- Payment history only appears for a Double you have selected. Open that Double's **Earnings** page to see its sales.
+- Payment history is for the selected Double. The general Earnings page can select a Double automatically, so check which one you are viewing.
 - Credits are added to the visitor only after payment is verified.
 
 ## FAQ
 
-**Why is my total lower than what visitors paid?** Totals are per currency and exclude nothing from your side, but Razorpay may deduct its processing fee before settling to your bank. Check your Razorpay settlement statement for the exact amount.
+**Why is the bank amount lower than Total earnings?** Total earnings reports gross paid amounts. The transfer subtracts Razorpay's recorded payment fee, and some transfers may still be pending or held. Check **Details → Razorpay fee / You receive** and the settlement records.
 
 **Why do I see a payment with no customer name?** The visitor checked out as a guest and skipped the optional email step.
 
-**Can I export payments?** Not from the Earnings page today. Use the Razorpay dashboard for accounting exports.
+**Can I export payments?** The reviewed Earnings page has no export control. Use the provider's available settlement/accounting records and keep the payment references needed for reconciliation.
 
 **A payment says Failed but the visitor was charged.** Contact support with the Razorpay Payment ID from **Details**.
 
-**Why is a paid purchase not in my bank yet?** Transfers can take a little time after capture. Check the payout account status and the transfer in Razorpay.
+**Why is a paid purchase not in my bank yet?** Check the separate **Payout** status: **Processing**, **On the way**, **On hold**, **Needs attention**, **Reversed**, **Not sent**, or **In your bank**. A successful payment is not proof of completed settlement. Contact support if the account is ready but the transfer still needs attention.
 
 **Next steps:**
 
-- Pricing and Packages
-- Setting Up Payouts
+- [Pricing and Packages](/earnings/pricing-and-packages)
+- [Setting Up Payouts](/earnings/setting-up-payouts)
+
+[Open Earnings in the app](https://thedouble.ai/app/earnings). Enable the account switch to reveal the sections and check the selected Double before reading **Payment history**.

@@ -2,11 +2,11 @@
 title: "Connecting Google Drive"
 ---
 
-Sync files from your Google Drive. You choose exactly which files to sync, so you stay within your training words.
+Sync selected files from your Google Drive into Knowledge. Check your available training words before starting a large sync.
 
 ## **How to connect Google Drive**
 
-1. Open **Knowledge** and click **Google Drive**
+1. Open **Knowledge**, click **All sources**, then choose **Google Drive**
 2. Connect your Google account in the popup
 3. Browse or search your files, and filter by file type
 4. Select the files you want and sync them
@@ -18,11 +18,25 @@ Sync files from your Google Drive. You choose exactly which files to sync, so yo
 
 ## **Keeping files up to date**
 
-- Use **Sync Now** for an instant sync
-- Turn on automatic updates to pull in changes
-- Use **Remove from KB** to take a synced file out of your Knowledge
+- Select and sync specific files before using **Sync Now** to update them. If the account has no saved file selection, **Sync Now** can import a batch of other files from that Drive
+- Turn on **Keep updated** for the selected account to pull in changes. Keep a saved file selection if you want updates restricted to those files; with no selection, other changed files can be imported. Check the sync result; connection or allowance problems can prevent updates
+- Use **Remove from KB** to remove selected synced sources from Knowledge. This affects Doubles using those sources; it does not delete the original files in Google Drive
+
+## **Switching or reconnecting accounts**
+
+Open the account menu in the Drive dialog to switch accounts or choose **Connect Another Account**. Check the selected email before syncing or removing files.
+
+If connecting fails, allow the connection popup and try again. If access has expired, reconnect the appropriate Google account and check its file selections and sync status. Disconnecting is not a harmless refresh step.
+
+## **Disconnecting Google Drive**
+
+The account menu includes a disconnect control beside each email. Read the confirmation: disconnecting removes that account's synced source entries from Knowledge in the current workspace and affects Doubles using them. Check the affected Doubles afterward. The original Drive files are kept.
+
+If you connect the account again, select and sync the files you need and check their Double assignments. Turning off **Keep updated** is the option for stopping automatic updates while keeping the current imported sources.
 
 **Next steps:**
 
-- Connecting LinkedIn
-- Managing Knowledge Sources
+- [Connecting LinkedIn](/Knowledge-base-and-training/connecting-linkedin)
+- [Managing Knowledge Sources](/Knowledge-base-and-training/managing-knowledge-sources)
+
+[Open Knowledge in the app](https://thedouble.ai/app/knowledge-base). Sign in if needed. All sources → Google Drive.

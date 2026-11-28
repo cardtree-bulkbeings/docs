@@ -4,7 +4,7 @@ title: "Earnings Overview"
 
 Earnings is where you charge visitors to talk to your Double. You set one credit package — a price, a number of **voice minutes**, and a number of **chat replies** — and visitors buy it before they continue a conversation.
 
-Everything you earn goes to your own bank account through Razorpay. Double does not take a commission.
+Visitor payments use Razorpay when it is configured for monetization. Double does not deduct a separate commission in this flow, but the amount transferred to your payout account is reduced by Razorpay's recorded payment fee. Bank settlement happens separately from payment confirmation.
 
 **Where to find it:** go to **Results → Earnings** in the sidebar (`/app/earnings`), or open a Double and choose **Results → Earnings** to see its sales.
 
@@ -16,7 +16,7 @@ Everything you earn goes to your own bank account through Razorpay. Double does 
 | **Monetization switch** | A master switch for your account, plus an on/off switch for each Double |
 | **Visitor purchase** | Visitors buy 1, 2, or 3 packages in a single checkout |
 | **Credits** | Chat replies and voice minutes are tracked separately, and belong to that Double |
-| **Payouts** | Each payment is transferred to your verified Razorpay settlement account |
+| **Payouts** | Confirmed payments are processed for transfer to your payout account, subject to its readiness and provider status |
 
 ### Credits
 
@@ -29,12 +29,12 @@ Everything you earn goes to your own bank account through Razorpay. Double does 
 
 ## Before you can turn it on
 
-1. **Set up payouts.** You need a verified Razorpay settlement account with payouts enabled. See **Setting Up Payouts**.
-2. **Create your account package.** Set a price and at least one voice minute or chat reply.
-3. **Publish the Double.** Only published Doubles can take payments.
-4. **Turn on monetization** for your account, then for each Double.
+1. Open **Earnings** and turn on the account's **Enable Monetization** switch to reveal the setup sections. This alone does not enable a Double or charge visitors
+2. **Set up payouts.** You need a ready payout account before enabling a Double. See [Setting Up Payouts](/earnings/setting-up-payouts)
+3. **Create your account package.** Set a positive price and at least one voice minute or chat reply, then save it
+4. **Publish the Double** and turn on its switch in **Your Doubles**
 
-Until payouts are ready, you can't turn monetization on for a Double; you'll be prompted to finish payout setup.
+Until payouts are ready, you can't newly enable monetization for a Double. If payouts become unavailable later, check the account status and pause monetization while resolving the problem; visitor payment and your payout are separate states.
 
 **Note:** Monetization is separate from **Double AI Credits**, which pay for your own workspace usage (chats, voice, tool actions, knowledge imports). Monetization is money coming *in* from visitors; Double AI Credits are what your workspace spends.
 
@@ -44,17 +44,19 @@ Until payouts are ready, you can't turn monetization on for a Double; you'll be 
 - A paywall when they try to send a message or start a call without credits.
 - A package picker with **1x**, **2x**, and **3x** quantity options, including any multi-package discount.
 - An optional **Save your credits** step so guests can recover credits on another device.
-- A payment screen powered by Razorpay (UPI, cards, and net banking).
-- A success screen with their new balances.
+- A Razorpay payment screen, with methods offered for that checkout.
+- Payment and credit-fulfillment results. A confirmed payment can still need recovery if credits have not been added yet.
 
 Visitors can also recover previously purchased credits with their verified email.
+
+Guests should complete **Save your credits** with an email they can verify before switching devices. Recovery needs the email associated with the purchased balance; an unrelated email does not identify that wallet.
 
 ## What you can see
 
 **Earnings** shows:
 
 - **Total earnings** — from all paid purchases
-- **Paid sessions** — completed purchases
+- **Paid sessions** — paid purchase/session records, including older session purchases where present
 - **Monetized Doubles** — Doubles with monetization on
 - **Total Doubles** — all Doubles on your account
 
@@ -62,7 +64,7 @@ Below that, **Your Doubles** shows each Double's monetization status, voice rate
 
 ## What to know
 
-- Prices are charged in **INR**. International payments in USD are coming soon.
+- The current package editor supports **INR**. Do not treat a future currency as available until the app offers it.
 - PayPal is not available yet.
 - The same package applies to all your Doubles; you choose which Doubles are monetized.
 - A Double must be published before visitors can buy credits on it.
@@ -78,16 +80,18 @@ Below that, **Your Doubles** shows each Double's monetization status, voice rate
 
 **Can a visitor use credits on a different Double?** No. Credits are tied to the Double they were bought on.
 
-**What happens if a reply fails?** The chat credit is returned automatically, so the visitor is not charged for an error.
+**What happens if a reply fails?** The chat flow attempts to return its reserved reply credit when generation fails. Check the visitor balance afterward; contact support if it was not restored. This is separate from a refund of the visitor's payment.
 
 **Where do refunds appear?** There is no self-serve refund flow. Contact support if a payment needs to be reviewed.
 
 **Can I change the price after someone bought credits?** Yes. Existing balances are unaffected; the new price applies to future purchases.
 
-**Do I need a separate Razorpay account?** No. Double creates and verifies your payout account with Razorpay for you.
+**Do I need a separate Razorpay account?** Follow the payout flow offered in Earnings. It can create a Route payout account from your details or use a connected Razorpay account; authorization alone is not payout readiness.
 
 **Next steps:**
 
-- Setting Up Payouts
-- Pricing and Packages
-- Earnings and Payment History
+- [Setting Up Payouts](/earnings/setting-up-payouts)
+- [Pricing and Packages](/earnings/pricing-and-packages)
+- [Earnings and Payment History](/earnings/earnings-and-payment-history)
+
+[Open Earnings in the app](https://thedouble.ai/app/earnings). Turn on the account switch to reveal setup; choose the intended Double when checking payment history.
