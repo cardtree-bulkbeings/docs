@@ -1,0 +1,4 @@
+/* Match TheDoubleLogo's 32px page size using the existing 4px spacing token. */
+.nav-logo {
+  height: calc(var(--spacing) * 8);
+}

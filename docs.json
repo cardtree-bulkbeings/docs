@@ -3,10 +3,10 @@
   "name": "The Double Help Center",
   "theme": "willow",
   "logo": {
-    "light": "https://media.brand.dev/86091eec-4219-4e51-8f12-a6aebd7e218f.svg",
-    "dark": "/images/DoublelogowhiteVector.png"
+    "light": "/images/the-double-lockup-ink.svg",
+    "dark": "/images/the-double-lockup-white.svg"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "/images/the-double-mark-ink.svg",
   "colors": {
     "primary": "#1c1c1c",
     "light": "#4342ff",
@@ -37,6 +37,14 @@
               "signup",
               "setting-up-your-first-double",
               "a-real-person-vs-an-ai-employee",
+              {
+                "group": "Onboarding shortcuts",
+                "pages": [
+                  "onboarding/linkedin-import",
+                  "onboarding/resume-import",
+                  "onboarding/fictional-character"
+                ]
+              },
               "agent-page-vs-card-page",
               "card-page",
               {
