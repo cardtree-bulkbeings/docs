@@ -4,7 +4,9 @@ title: "Writing Custom Instructions & Prompt for Your Double"
 
 Custom Instructions help your Double understand how it should speak, what it should focus on, and how it should behave in different conversations.
 
-Your Double already has a default identity, knowledge, and safety rules. You do not need to write technical instructions about accuracy, privacy, or hallucinations. Use Custom Instructions only for preferences that are specific to you, your audience, or your use case.
+Your Double already has core behavior and safety rules. Use Custom Instructions for the role, audience, communication preferences and handover rules specific to your use case. Add the factual material it should answer from to Knowledge rather than relying on a long prompt as its only source.
+
+Instructions are not permissions. They cannot connect an app, activate a skill, grant access to private knowledge or guarantee that every answer is correct. Set access and approval rules in the relevant tools and channels, then test the result.
 
 ## What you can customize
 
@@ -75,7 +77,7 @@ For example:
 
 ## Guide Skills and resources
 
-Your Double already knows which Skills and resources are available. Custom Instructions tell it when to offer them.
+Custom Instructions tell your Double when to offer the skills and resources you have actually configured. A skill must be active, assigned and ready; files must have the appropriate sharing settings. Naming a skill, file or booking action in a prompt does not create it or grant tool access.
 
 For example:
 
@@ -88,6 +90,8 @@ For example:
 > Do not suggest booking a meeting unless the visitor asks to speak with someone.
 
 Focus on the situation in which the resource should be offered. You do not need to define exact trigger words.
+
+Use [Skills](/actions/skills/skills-overview) for jobs during a conversation and [Routines](/command/routines) for scheduled or triggered work beyond it. Custom skills marked **Preview** do not run for visitors. [Assist](/command/assist-overview) can help prepare the setup; review what is actually active before relying on it.
 
 ## Add topics and boundaries
 

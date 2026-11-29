@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "name": "The Double AI",
+  "name": "The Double Help Center",
   "theme": "willow",
   "logo": {
     "light": "https://media.brand.dev/86091eec-4219-4e51-8f12-a6aebd7e218f.svg",
@@ -22,11 +22,12 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Documentation",
+        "tab": "Help Center",
         "groups": [
           {
             "group": "Get Started",
             "pages": [
+              "index",
               "what-is-ai-double"
             ]
           },
