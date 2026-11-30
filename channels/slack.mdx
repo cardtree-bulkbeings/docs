@@ -1,0 +1,29 @@
+---
+title: Connect Slack and manage replies
+description: Connect a Slack account, review drafts and control automatic
+  replies per conversation.
+---
+
+Open **Channels → your Double → Slack**. Slack messaging is separate from adding a Slack tool for Assist. Check the selected Double and Slack workspace before sending a message.
+
+## Connect and check incoming messages
+
+Choose **Connect Slack** and finish provider sign-in. Allow the sign-in pop-up if prompted. If several Slack workspaces are connected, select the intended one. For shared account assignments, use **Settings → Connections** to choose which Double receives and which Doubles may send.
+
+Keep Slack enabled for the Double in Channels. A connected account is not proof that incoming events are arriving. In Slack settings, review connection health, incoming-message warnings and the latest event information. **Incoming-message setup is incomplete** needs administrator attention; repeatedly reconnecting does not supply missing server configuration.
+
+## Review and send a reply
+
+Search the conversation list, choose a conversation and read the latest messages. Eligible incoming messages can prepare drafts. Edit the draft, **Regenerate** it or **Discard** it, then choose **Send as Slack user** when ready. This sends from the connected Slack user's account; do not expect an additional review-confirmation step like the one in Google Chat.
+
+Use the new-conversation control to select a recipient or conversation where offered. Confirm its target before sending. If the app says Slack may have received a reply, refresh and inspect the conversation before retrying so you do not send a duplicate.
+
+## Automatic replies
+
+Open **Settings**, or a conversation's **Conversation settings**, and enable **Automatic replies** for the conversation. Review the confirmation and wait for the setting to save. Changes save automatically.
+
+Automatic replies apply to one-to-one DMs and explicit mentions in channels; the Double ignores bots and its own messages. They are not a promise to answer every channel message. They also require a healthy connection, enabled channel and working incoming-message setup.
+
+Where automatic replies are enabled, use **Pause automatic replies**, **Wait between replies** and **Quiet hours** to limit when they send. Check the displayed timezone. Messages skipped during those safeguards are not queued to send later.
+
+If conversations are missing, clear the search/reply-mode filters, use **Refresh chats**, and check the connected user's Slack permissions. Reconnect only when the app reports an account or permission issue that requires it.

@@ -1,0 +1,32 @@
+---
+title: Create and manage workspaces
+description: Switch data and billing scopes, rename a workspace and understand deletion.
+---
+
+Open **Settings → Workspaces**. A workspace separates application data, plan, credits and usage within the account. It is not the same as adding someone through Access Control or assigning an organization team role.
+
+## Create a workspace
+
+1. Choose **Create workspace**.
+2. Enter a **Workspace name**, up to 80 characters, and confirm.
+3. Review the new row, then choose **Switch** when you want to work there.
+
+Names are private to the account. Use a distinct name; a conflicting name is rejected. **Individual** is reserved for the permanent personal workspace and cannot be renamed or deleted.
+
+New workspaces start with Free-plan feature limits and **zero monthly Double AI Credits**. They do not inherit Individual's credit balance or paid plan. A workspace can purchase its own plan; credit-consuming work requires credits in that workspace. Use the selected workspace's Billing and Limits & usage views to inspect its actual state.
+
+## Switch or rename
+
+**Current** marks the active workspace. Choose **Switch** beside another row; the app reloads into that scope. Switching changes where you are working, not where existing records are stored. It does not copy or merge Doubles, Knowledge or credits.
+
+**Ready** means application-data access is enabled. **Setup pending** is not a guarantee that the workspace is usable yet; switching may return you to Workspaces rather than Home. If setup stays pending, ask support to investigate instead of recreating data elsewhere.
+
+For a non-Individual workspace, choose **Rename**, change its name and choose **Save name**. Renaming does not migrate its data to another scope.
+
+## Delete a workspace
+
+Choose **Delete**, read **Delete workspace?**, then confirm only if you intend to deactivate that workspace. Its data does not move to Individual or another workspace. Deletion is not a merge or an export, and the UI does not offer a self-service restore promise.
+
+The server rejects deletion while the workspace has an active, past-due or canceling subscription. Resolve its billing state first; merely scheduling cancellation may still leave it ineligible until the subscription has ended. Do not delete a workspace as a substitute for canceling a subscription.
+
+If the active workspace is deleted successfully, the app switches back to Individual. If loading, switching or saving fails, review the error and refresh before repeating the action. Check the workspace identity again before any purchase or destructive change.

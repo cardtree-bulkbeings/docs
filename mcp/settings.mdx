@@ -1,0 +1,32 @@
+---
+title: Connect an AI app through MCP
+description: Use your MCP URL, manage connected apps and create scoped personal
+  access tokens.
+---
+
+Open **Settings → MCP**. This is how another AI app works with your Double. Adding a remote MCP server in **Tools** gives Double external tools and is a separate connection direction.
+
+## Connect using the URL
+
+1. Under **Your MCP URL**, check that the connection is **Available**, then choose **Copy URL**.
+2. Add that URL as a connector in an AI app that supports this sign-in flow.
+3. Sign in to Double and review the workspace, Double selection and requested access before authorizing.
+4. Ask for a simple read-only task first. Review proposed changes before approving them.
+
+Use the URL supplied by the screen. A separately shown local address is for clients on that machine; it is not the address to paste into a remote AI app. **Not available** or **MCP URL unavailable** needs account/configuration or loading recovery before connection can be relied on.
+
+## Approvals and connected apps
+
+**Connected apps** shows the app, its access target, status and available usage dates. **Approve in this app** lets that client approve or decline changes from its own interface. When it is off, changes requiring approval wait in Double. This preference is separate from Assist's approval mode and is stored per client for the account; changing it can affect multiple entries for the same app.
+
+Read the access description instead of assuming that a starting Double is the only reachable one. A workspace-wide grant can cover all accessible Doubles there. Be especially careful when enabling approvals for an app marked unverified.
+
+**Disconnect** ends the selected connection's access and pauses routines it created in that scope. Inactive entries remain listed. Reconnecting does not mean those paused routines have been deliberately resumed; review them in Routines. Use **Previous** and **Next** if the list spans several pages.
+
+## Personal access tokens
+
+For a script or client that needs header-based authentication, choose **Create token**. Select a name, **Read only** or **Full access**, the target Double or **All Doubles** in the displayed workspace, and an offered expiry. All Doubles includes future Doubles in that workspace. Create a Double first if the form reports none.
+
+The current form's **Full access** token can change things and approve its own changes. Read-only tokens cannot change or send things. Review the target and access carefully; a full token is not equivalent to a read-only connection awaiting every approval.
+
+Copy the token or generated client configuration when it is shown. Send it as the bearer token using the supplied endpoint. Store it securely; it is shown only once. If lost, revoke it and create another. **Revoke** opens a confirmation and stops clients using that token; routines it created are paused. Expiry and revocation are separate from signing out of the browser.

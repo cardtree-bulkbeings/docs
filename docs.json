@@ -42,7 +42,8 @@
                 "pages": [
                   "onboarding/linkedin-import",
                   "onboarding/resume-import",
-                  "onboarding/fictional-character"
+                  "onboarding/fictional-character",
+                  "onboarding/get-started-checklist"
                 ]
               },
               "agent-page-vs-card-page",
@@ -51,7 +52,9 @@
                 "group": "Customization",
                 "pages": [
                   "customization/double-builder",
-                  "customization/appearance-skins-brand-customization"
+                  "customization/appearance-skins-brand-customization",
+                  "customization/double-widget",
+                  "customization/double-chat-settings"
                 ]
               },
               "double-page"
@@ -63,6 +66,13 @@
               "command/assist-overview",
               "command/routines",
               "command/needs-you-and-activity"
+            ]
+          },
+          {
+            "group": "Inbox & Analytics",
+            "pages": [
+              "inbox",
+              "analytics"
             ]
           },
           {
@@ -115,7 +125,9 @@
               "persona",
               "persona/custom-instructions-prompt",
               "identity",
-              "persona-overview"
+              "persona-overview",
+              "persona/rules",
+              "persona/memory"
             ]
           },
           {
@@ -176,12 +188,21 @@
               "account-and-billing/credit-unit-costs",
               "account-and-billing/workspace-plans",
               "account-and-billing/double-phone-plans",
-              "account-and-billing/managing-double-phone-subscription"
+              "account-and-billing/managing-double-phone-subscription",
+              "account-and-billing/limits-and-usage",
+              "account-and-billing/account-settings",
+              "account-and-billing/notifications",
+              "account-and-billing/access-control",
+              "account-and-billing/workspaces"
             ]
           },
           {
             "group": "Channels",
             "pages": [
+              "channels/channel-connections",
+              "channels/website-agent",
+              "channels/slack",
+              "channels/instagram-messaging",
               "gmail-drafts",
               "channels/google-chat-and-whatsapp-overview",
               {
@@ -232,6 +253,13 @@
             "group": "Double Phone",
             "pages": [
               "double-phone-app"
+            ]
+          },
+          {
+            "group": "Connected AI & Developer API",
+            "pages": [
+              "mcp/settings",
+              "developer-api/console"
             ]
           }
         ]

@@ -1,0 +1,40 @@
+---
+title: Manage the Developer API
+description: Set up your platform account, API keys, Doubles, webhooks and developer access.
+---
+
+Open **Settings → Developer API**. This console is for a platform integrating Doubles into its own product. It is separate from an AI app connecting to Double through MCP.
+
+## Turn it on and check the account
+
+If the API is off, enter your **Platform name** and choose **Turn on the Developer API**. When the dashboard loads, **Overview** shows the developer account's state, API base, credit information and usage. Use the displayed API base and generated quickstart rather than guessing endpoints.
+
+Test and Live are separate modes. Any free test-message allowance is shown by the console; eligibility also requires a funded wallet in the current implementation. After that allowance, test messages can use credits too. Do not assume test mode is unlimited or always free. A suspended developer account needs resolution before its keys and sessions can be used.
+
+## API keys
+
+Under **API keys**, create a named **Test** key first, or choose Live deliberately when ready. Review the permission checkboxes and optional **Allowed IP addresses**. The initial selection includes all available permissions; narrow it when full access is unnecessary.
+
+Copy the secret when shown: it cannot be revealed again. Keep it on your server, not in browser code or a public repository. The generated quickstart performs actions such as creating a Double and starting a session; read it before running it.
+
+**Edit key** changes its name and allowed IP addresses. Mode and permissions cannot be edited; create a replacement key for those changes. **Revoke** requires confirmation and stops requests using that key. Update clients using an old key as part of a deliberate replacement.
+
+## Doubles
+
+Use **Doubles** to search and filter by mode, open a Double and review its external user ID, profile, Persona, Knowledge, consent and available activity. Use the creation/editing controls where your role permits them. Keep the platform's external identity mapping consistent; a Test object and a Live object are not interchangeable.
+
+Review consent and the information supplied before using a person's profile or knowledge. Deleting a Double is a confirmed destructive action; it is not the same as hiding it from a list.
+
+## Webhooks and activity
+
+Under **Webhooks**, configure the offered live/test destination URLs, select events, turn on **Send events** and choose **Save webhook**. Copy any signing secret when revealed and configure your receiver to verify signatures. Rotating it requires updating the receiver too.
+
+**Send test event** sends an actual request to the configured receiver. Recent deliveries can be filtered as **All**, **Failed**, **Retrying** or **Delivered**. Open an event to inspect its attempts; resending repeats a delivery, so the receiver should handle duplicates safely. Use **Activity** to inspect the console's recorded audit trail. An empty list after a loading failure is not proof that nothing happened.
+
+## Account and team
+
+**Account** holds platform defaults, chat presentation, allowed iframe origins and the low-credit warning threshold. Choose **Save settings** or **Discard changes**. An empty allowed-origin list allows any website; this control is not a general API-key permission or a block on app WebViews.
+
+The owner manages the developer team. Admins can make permitted changes but cannot manage the team or close the account; viewers can inspect without editing. These roles are distinct from account Access Control and organization membership.
+
+**Close developer account** is owner-only and requires the platform name as confirmation. It disables the developer keys and removes its Doubles and their knowledge; the underlying Double account and its credits remain. Read the warning before continuing. If an action fails, use the displayed error and verify the selected developer account and role before retrying.
