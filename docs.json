@@ -98,7 +98,6 @@
               "Knowledge-base-and-training/connecting-linkedin",
               "Knowledge-base-and-training/connecting-youtube",
               "Knowledge-base-and-training/connecting-instagram",
-              "Knowledge-base-and-training/connecting-tiktok",
               "Knowledge-base-and-training/connecting-substack",
               "Knowledge-base-and-training/context-instructions",
               "Knowledge-base-and-training/does-social-media-auto-update",
@@ -152,12 +151,6 @@
                 "pages": [
                   "actions/tools/tools-overview",
                   "actions/tools/action-permissions"
-                ]
-              },
-              {
-                "group": "Workflow",
-                "pages": [
-                  "actions/workflow"
                 ]
               },
               {
