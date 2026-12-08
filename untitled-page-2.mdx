@@ -25,10 +25,10 @@ Think of an activity as one or more building blocks. A conversation can use spee
 
 | Activity | What determines usage |
 | --- | --- |
-| Text conversation | The AI model and the amount of text processed and generated. |
-| Voice conversation | Speech recognition, AI replies and the selected voice. Longer conversations generally use more credits. |
+| Text conversation | The AI model and the input and output tokens it uses. Cached input can have its own rate. There is no separate per-message fee. |
+| Voice conversation | Speech recognition, AI replies and the selected voice. Web and website widget calls can also use credits for connected voice time when that rate applies. |
 | Google Meet | The meeting bot's time, plus any speech and AI usage. |
-| Phone call | Voice and AI usage, plus the applicable phone carrier charge. |
+| Phone call | Credit-funded calls can include voice, AI usage and a carrier charge. If your Phone subscription covers the call, it uses your plan's included minutes. |
 | Tool action | The action performed and any associated AI usage. |
 | Knowledge import | The type and quantity of content, such as pages, posts or profiles. |
 
@@ -40,7 +40,13 @@ If the bot rate shown for your account is **0.2 credits per minute**, 30 minutes
 
 ### Voice examples
 
-For illustration, a Soniox speech-to-text rate of **0.25 credits per minute** adds **2.5 credits** for ten minutes of input audio. Example text-to-speech rates are **0.4 credits per minute** for Kokoro Lite, **1.2** for VoxCPM HQ or Gemini UHQ, and **2** for Inworld UHQ. These are worked-example rates, not guaranteed current prices. Check the rate and any promotion end date shown for your account. AI replies are additional; rounding and the voice engine actually used can affect usage.
+Speech-to-text is measured over the audio stream. Text-to-speech is measured separately using the rate for your voice engine. Ten minutes at **0.25 credits per minute** uses **2.5 credits** for speech-to-text. If your rate changes to **0.50 credits per minute**, the same usage takes **5 credits**. Voice generation has its own rate. Example rates per minute of generated speech are **0.4 credits** for Kokoro Lite, **1.2** for VoxCPM HQ or Gemini UHQ, and **2** for Inworld UHQ. Check the rate that applies to your account and use **Limits & usage** for the amount charged.
+
+When a web voice connection fee applies, the same rate covers calls started on the web or through the website widget. The fee is prorated by connected time, including silence while connected. At **0.20 credits per connected minute**, a 90-second connection adds **0.30 credits**. Opening the widget without starting a voice call does not incur this fee. Speech and AI usage are separate components.
+
+### Text and cached input
+
+AI usage depends on the model. Input and output have separate rates. When a model reports cached input, those tokens use the applicable cached-input rate and are counted once. Compare your activity details with the credit estimate using the same model and usage.
 
 ## Adding knowledge
 
