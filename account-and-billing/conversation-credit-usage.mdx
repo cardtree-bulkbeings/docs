@@ -1,0 +1,41 @@
+---
+title: "Conversation credit usage"
+description: "Calculate credit usage for text replies, voice, web connections, meetings and phone calls."
+feature_id: earnings-billing
+---
+
+## AI replies: model tokens
+
+AI usage depends on the model and the input and output it processes. Input includes more than the visitor's latest sentence: instructions, conversation context, retrieved knowledge and tool results can contribute. A token is a piece of text, not necessarily a whole word.
+
+Where the displayed rate is per million tokens:
+
+**Credits = (uncached input tokens × input rate + eligible cached input tokens × cached-input rate + output tokens × output rate) ÷ 1,000,000.**
+
+Do not count cached tokens again as uncached input. Only use a separate cached rate where the model and usage record support it. One visible reply can involve more than one model call; a fixed "credits per message" estimate is not a universal charge.
+
+AI token charges can round to two decimal places and have a 0.1-credit minimum per rated turn. Check the receipt for the applied amount.
+
+## Speech and web voice
+
+Chargeable speech-to-text and voice generation use separate rates. When a rate is per minute, multiply the measured seconds by that rate and divide by 60. Voice generation can also use a character-based rate, depending on the selected voice.
+
+| Voice generation only | Example credits per generated minute |
+| --- | ---: |
+| Double Lite | 0.40 |
+| Double HQ | 1.20 |
+| Soniox | 1.52 |
+| Gemini | 1.20 |
+| Inworld | 2.00 |
+
+These examples describe voice generation. Check [Pricing](https://thedouble.ai/pricing) or your receipt for the rate that applies to your session.
+
+If the speech-to-text rate is **0.25 credits/minute**, ten minutes uses **2.5 credits**. At **0.50 credits/minute**, the same duration uses **5 credits**. If a web voice connection fee applies, web and widget calls use the same rate for connected time. At **0.20 credits per connected minute**, 90 seconds adds **0.30 credits**. Opening the widget without connecting a voice call does not incur this fee.
+
+## Meetings and phone calls
+
+A meeting may add a bot charge. At **0.20 credits per bot minute**, a 30-minute meeting uses **6 credits** for the bot component. Speech and AI charges can also apply.
+
+Workspace-funded phone calls may add a carrier component to speech and AI usage. For calls covered by a [Double Phone plan](/account-and-billing/double-phone-plans), check the included minutes for that subscription. Use the phone or meeting estimate once for the same session.
+
+For totals, open [Pricing](https://thedouble.ai/pricing) to estimate usage and [Limits & usage](https://thedouble.ai/app/settings?setting=limits-usage) for the amount recorded.

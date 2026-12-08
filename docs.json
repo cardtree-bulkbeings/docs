@@ -177,8 +177,16 @@
           {
             "group": "Account & Billing",
             "pages": [
-              "untitled-page-2",
-              "account-and-billing/credit-unit-costs",
+              "account-and-billing/how-double-ai-credits-work",
+              {
+                "group": "Credit rates and calculations",
+                "pages": [
+                  "account-and-billing/credit-unit-costs",
+                  "account-and-billing/buying-ai-credits",
+                  "account-and-billing/conversation-credit-usage",
+                  "account-and-billing/tool-and-knowledge-credit-usage"
+                ]
+              },
               "account-and-billing/workspace-plans",
               "account-and-billing/double-phone-plans",
               "account-and-billing/managing-double-phone-subscription",
@@ -272,5 +280,15 @@
     "gtm": {
       "tagId": "GTM-KFG7ZK6R"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/untitled-page-2",
+      "destination": "/account-and-billing/how-double-ai-credits-work"
+    },
+    {
+      "source": "/untitled-page-2.md",
+      "destination": "/account-and-billing/how-double-ai-credits-work.md"
+    }
+  ]
 }

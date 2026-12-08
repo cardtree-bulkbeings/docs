@@ -1,139 +1,22 @@
 ---
-title: Credit unit costs and usage calculations
-description: A detailed reference for credit purchase prices, usage units,
-  rounding, and multi-part charges.
+title: "Credit unit costs and usage calculations"
+description: "Find rates by activity and compare an estimate with a credit receipt."
 feature_id: earnings-billing
 ---
 
-There are two different prices to understand: **what you pay to obtain credits**, and **how many credits an activity uses**. They are not the same exchange rate.
+Start with the question you're trying to answer:
 
-For a shorter introduction, see [How Double AI Credits work](https://help.thedouble.ai/untitled-page-2).
+| Question | Guide |
+| --- | --- |
+| What does a credit cost? | [Buying AI credits](/account-and-billing/buying-ai-credits) |
+| How many credits does a reply or call use? | [Conversation credit usage](/account-and-billing/conversation-credit-usage) |
+| How are tools and imports counted? | [Tool and knowledge credit usage](/account-and-billing/tool-and-knowledge-credit-usage) |
 
-## What does one credit cost?
+## Compare an estimate with a charge
 
-For a one-time top-up, divide the quoted credit price by the number of credits:
+1. Open [Limits & usage](https://thedouble.ai/app/settings?setting=limits-usage) in the workspace that ran the activity.
+2. Check the recorded model, duration or quantity, and charge components. Multiply each quantity by its applicable rate in the same unit.
+3. Compare the total with the recorded charge. Estimates assume a typical amount of usage. Model choice, cached input, billable duration, rounding and plan coverage can affect the receipt.
+4. For a purchase, open [Billing](https://thedouble.ai/app/settings?setting=billing) and compare the paid quote with the credits added to your balance.
 
-**Price per credit = top-up price before tax ÷ credits purchased.**
-
-**Price per 1,000 credits = price per credit × 1,000.**
-
-The production top-up policy checked on **29 November 2026** has a base price of **$10 per 1,000 credits**, or **$0.01 per credit before tax**. Its current custom-purchase range is **200 to 1,000,000 credits**; the minimum starts at **$2 before tax**. Confirm the live quote before paying.
-
-A volume discount changes your purchase price, not the meaning of a credit. The checked custom-purchase ladder is:
-
-- Below 2,500 credits: base price; **1,000 credits = $10**.
-- From 2,500: **5% off**; **2,500 = $23.75**.
-- From 5,000: **10% off**; **5,000 = $45**.
-- From 10,000: **18% off**; **10,000 = $82**.
-- From 25,000: **22% off**; **25,000 = $195**.
-- From 50,000: **25% off**; **50,000 = $375**.
-
-All examples are before tax and use the highest applicable threshold, not stacked discounts. The final price is rounded to the payment currency's smallest unit. These are custom-purchase examples, not a claim that separate fixed-size pack cards exist: the checked production contract has no active fixed packs.
-
-At the base price, 6 credits represent $0.06 of purchase value; at a discounted purchase price, their effective cost is lower. Credits are not redeemable cash, and no fixed rupee/USD conversion is implied.
-
-## How do included plan credits compare?
-
-To compare plans, divide the monthly plan price by its monthly included credits. For annual billing, use **the annual total divided by 12**, then divide by the monthly allowance. An annual payment and a monthly credit allowance are different things; do not assume an annual payment grants every month's credits immediately.
-
-This is a comparison of subscription value, not a cash redemption price: your plan also includes product features and limits. Free/welcome/promotional credits have no implied cash value. Check eligibility, expiry and rollover separately.
-
-**Eligible unused monthly credits roll over for one additional month**, then expire. Purchased top-up credits do not expire. Do not apply monthly rollover automatically to Free, annual, welcome or promotional grants; their eligibility and terms can differ.
-
-## Published rates: components versus estimates
-
-The following values were read from the production pricing service on **29 November 2026**. They can change; check current estimates and activity receipts. A component rate is not the full price of a conversation.
-
-### Published component rates
-
-- **Speech synthesis only:** Double Lite/Kokoro **0.40 credits/minute**; Double HQ/VoxCPM **1.20**; Soniox **1.52**; Gemini **1.20**; Inworld **2.00**. Listening and AI replies are additional. These are the published selected-voice rates, not a promise that every tier/provider combination has that rate.
-- **Self-hosted meeting bot only:** **0.20 credits/minute**. Speech and AI usage can be additional; do not reuse this for every meeting provider.
-- **Outbound carrier only:** **0.798 credits/minute**, displayed rounded as 0.80. Speech, AI and other applicable call charges are separate.
-- **Tool-call reference rate:** **0.25 credits/call**. Multi-step tasks and AI usage can add charges; this is not a blanket price for every external provider action.
-- **Website pages:** **0.51 credits/page**.
-- **PDF and image processing:** **0.61 credits/page** for each listed source type.
-- **Document, CSV and text-file uploads:** **0.30 credits/upload** for each listed source type.
-- **LinkedIn profiles:** **6 credits/profile**. The LinkedIn post lens shows **65 credits/100 posts**, or 0.65/post at that quantity; do not treat 65 as the price of each post or as proof of an unconditional minimum bundle charge.
-- **Social posts:** X **0.33 credits/post**; Instagram **0.55**; TikTok **0.65**; other social **0.65**.
-- **YouTube imports:** **1.80 credits/video**, with any additional applicable transcription separate.
-- **Social audio transcription:** **0.25 credits/audio minute**; the reviewed local import path counts started minutes.
-- **Substack articles, pasted-text sources and AI-generated sources:** the checked published source rate is **0 credits**. This does not remove source limits or promise that all related AI/import work is free forever.
-
-### Typical total-use estimates — not fixed charges
-
-The production service explicitly labels these as estimates:
-
-- Text reply: **about 0.50 credits**.
-- Web voice minute: **about 1.45 credits**; voice-specific examples are Lite **0.89**, HQ **1.45**, Soniox **1.67**, Gemini **1.45**, and Inworld **2.01**.
-- Workspace-funded inbound phone minute: **about 1.75 credits**; outbound: **about 2.25**.
-- Meeting minute: **about 0.81 credits listening** or **1.65 speaking**.
-- Agent action: **about 0.25 credits**.
-
-These totals already assume typical combinations of speech, AI and relevant carrier/bot usage. Do not add every component above to a total estimate again, or count one phone/meeting minute a second time as web voice. Actual duration, model calls and engine selection determine the recorded charge.
-
-## Detailed metering units
-
-### AI replies: model tokens
-
-AI usage depends on the model and the input and output it processes. Input includes more than the visitor's latest sentence: instructions, conversation context, retrieved knowledge and tool results can contribute. A token is a piece of text, not necessarily a whole word.
-
-Where the displayed rate is per million tokens:
-
-**Credits = (uncached input tokens × input rate + eligible cached input tokens × cached-input rate + output tokens × output rate) ÷ 1,000,000.**
-
-Do not count cached tokens again as uncached input. Only use a separate cached rate where the model and usage record support it. One visible reply can involve more than one model call; a fixed "credits per message" estimate is not a universal charge.
-
-The reviewed local rating path totals applicable model calls and rounds the turn's AI component to two decimal places, with a 0.1-credit minimum when tokens were used. Other billing paths can have different minimums; check the recorded activity rather than applying that minimum to every component.
-
-### Voice: listening, AI and speaking
-
-Voice can contain three separately rated components:
-
-- **Speech recognition:** input audio, measured in the configured seconds or minutes.
-- **AI replies:** model usage as described above.
-- **Voice generation:** output audio duration or generated characters, depending on the engine's configured unit.
-
-For a minute-based component, multiply its measured seconds by the per-minute rate and divide by 60. For a character-based component, multiply the recorded characters by the rate for the stated character quantity. Do not interpret a character rate as a minute rate.
-
-Listening time, generated speaking time and time spent with a widget open are not interchangeable. Different voices and models can produce different totals for conversations of the same apparent length.
-
-### Meetings and phone calls
-
-Google Meet can add a meeting-bot time charge to speech and AI usage. A workspace-funded phone call can add a carrier charge to voice and AI usage. A quoted bot or carrier rate alone is not the total conversation price.
-
-Personal calls covered by an active Double Phone subscription use that subscription's applicable minute allowances instead of the normal workspace call-credit path. Team/workspace calls and uncovered activity can follow different billing rules. A Phone subscription is not a general-purpose AI-credit top-up.
-
-### Tools and multi-step work
-
-A tool action can involve AI reasoning, a tool-invocation charge and a separate integration/provider execution charge. Several steps can therefore produce several components. A connected app does not make its actions free, and a failed overall task does not by itself prove that no billable work occurred.
-
-### Knowledge imports
-
-Read the unit on the import estimate before multiplying:
-
-- **Websites:** selected/imported pages, not simply the number of domains entered.
-- **PDFs and images:** the configured page/image processing unit.
-- **Documents, CSV and text uploads:** the configured upload/source unit; do not infer a per-row charge for a CSV.
-- **Social sources:** posts, profiles or provider batches, according to the active source rate. Never multiply a batch price by its post count again.
-- **Videos:** the video import and any separately applicable audio transcription.
-- **Substack or pasted/generated text:** the active source rate, which may be zero; an old example does not establish that an import is currently free.
-
-For example, **if** an import estimate quotes 0.61 credits per page, ten pages use 6.1 credits for that component. If it quotes 20 credits per batch of 20 posts, one batch is 20 credits—not 400. These examples explain units, not current prices.
-
-Word/storage limits and processing charges are different. Deleting a source does not automatically refund work already performed; importing it again can create new usage. A Phone plan may include eligible knowledge processing without workspace-credit charges, subject to its configured access and limits.
-
-## Why does my final usage differ from an estimate?
-
-Estimates use assumptions about length, models, providers and completed work. Actual activity can include additional context, multiple steps, transcription, provider fallback or partial processing. Components may be rounded or have minimum charges. Do not round every line up to one whole credit unless that source explicitly uses that unit.
-
-The money-to-credit purchase quote and the activity-to-credit rate are configured separately. A supplier's dollar cost or an internal costing-sheet conversion is not the retail price you pay for credits. Do not convert old and new credit denominations yourself.
-
-## Check or question a charge
-
-1. Open [Settings → Limits & usage](https://thedouble.ai/app/settings?setting=limits-usage) in the intended workspace.
-2. Find the activity, time, model/source and quantity, where available.
-3. Compare it with the applicable unit and the quote you accepted. Include a promotion's dates if relevant.
-4. For a purchase, check [Billing](https://thedouble.ai/app/settings?setting=billing) for the payment confirmation and balance afterward.
-5. If something does not match, contact [hello@thedouble.ai](mailto:hello@thedouble.ai) with the payment/activity reference and expected calculation. Do not include passwords or private conversation content unnecessarily.
-
-Workspace AI credits, visitor purchases on monetized Doubles, and Double Phone subscription minutes are separate balances. Check which one the activity used before buying more.
+If the amounts still differ, email [Support](mailto:hello@thedouble.ai) with the activity or payment reference and your calculation.
