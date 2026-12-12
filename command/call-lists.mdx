@@ -1,0 +1,54 @@
+---
+title: "Call a list of people"
+description: "Ask Assist to phone everyone on a list with the same question and record each answer, one by one or as a call campaign."
+---
+
+Your Double can phone a list of people for you, ask each of them the same question, and record what they answered. You start it from an [Assist](/command/assist-overview) chat and approve it once.
+
+Use it for things like confirming attendance, checking interest in an offer, or collecting a quick answer from your contacts. It is not a cold-calling tool: the people should expect to hear from you.
+
+## Before you start
+
+- **A personal Double with phone calling.** Call lists run from your Double's phone line.
+- **Indian mobile numbers.** Each number must be a 10-digit Indian mobile number (a `+91` prefix is fine). Numbers that aren't valid are skipped and listed back to you; they are never "corrected".
+- **Google Sheets connected**, if you want each answer written into a sheet. A CSV or Excel file attached in the chat also works as the list.
+
+## Start a call list
+
+1. Open [Assist](https://thedouble.ai/app/assist).
+2. Say who to call and what to ask. For example:
+   > Call everyone in rows 2 to 40 of the "Workshop" tab and ask if they can attend on Saturday. Put their answer in column D and Yes or No in column E.
+3. Assist shows what it is about to do: who will be called, how, the question, and where answers go. Check it and **approve** it. One approval runs the whole list.
+4. Follow the progress on the **call list card** in the chat, or open the call list's own page from it.
+5. When every call has ended, Assist posts a summary in the chat: how many people were reached and what they said.
+
+To stop, tell Assist to stop the calls. Nobody else is called; a call already in progress finishes and its answer is kept.
+
+## One by one, or as a campaign
+
+- **One by one** (the default): people are called in turn.
+- **A few at a time**: say, for example, "call 3 at a time".
+- **As a call campaign**: say "run it as a call campaign" and the list is rung in parallel.
+
+## Limits
+
+Every call in a list counts toward your plan's calling limits, the same as any other outbound call. On the Phone-only plans these are **Standard** (Phone) and **Relaxed** (Phone Plus); see [Double Phone plans](/account-and-billing/double-phone-plans).
+
+Calling is new, so we don't promise fixed numbers for these limits. We watch how calling is used and set the limits so that most people's calls go through without running into them.
+
+- **As a call campaign**, the whole list must fit in what your plan has left for the day. If it doesn't, the campaign is refused before anyone is called, and Assist tells you.
+- **One by one or a few at a time**, calls go out until a limit is reached. The remaining people are marked **not reached** with the reason. The list does not continue the next day by itself; start a new list for them.
+- If your Double is already on as many calls as it can take at once, the next person waits until a call ends.
+- Long lists work best from a Google Sheet or an attached CSV or Excel file rather than typed into the chat.
+
+## Answers and results
+
+- Each person's answer is summarised in a few words, in their own language.
+- With a verdict column, you also get **Yes**, **No**, **Maybe** or **Unclear** for your question.
+- For short lists the summary in the chat lists every answer. Longer lists show a count per verdict, and every answer is on the call list page.
+
+## Good to know
+
+- Starting the same list again in the same chat while it is still running does nothing; once it has finished, asking again calls everyone again.
+- Your Double introduces itself as calling on your behalf and sticks to the question you gave it.
+- Only call people who expect to hear from you, and follow the rules that apply to calling in your country.

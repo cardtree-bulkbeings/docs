@@ -1,6 +1,6 @@
 ---
 title: Manage your Double's memory
-description: Control visitor learning and review memories used in your Assist chats.
+description: How your Double remembers you and the people it talks to, and how to review or correct it.
 ---
 
 Open your Double's **Persona → Memory** tab. It contains two different controls: learning about signed-in visitors and what the Double has learned about you through Assist.
@@ -21,5 +21,41 @@ To add useful context, tell Assist what to remember, such as “remember that I 
 - Choose **Forget memory**, review the confirmation and choose **Forget** to remove that entry.
 
 Some memory types do not offer editing; forgetting is a separate action. Removing a memory does not claim to delete its original conversation or redact uploaded Knowledge. Manage those records separately if needed.
+
+Assist only changes your own memory. What you tell Assist about yourself is remembered for you; if you ask Assist to remember something about a contact, it is saved to that contact.
+
+## What your Double remembers about people
+
+Your Double keeps **one memory per person**. What it learns about a contact from chats and calls is shown on that contact's **Memory** tab, and the same memory is used on every channel.
+
+- **Languages:** up to 3, in order. The Double starts in the first and switches when the person does.
+- **Names:** the name they like to be called, plus up to 2 other names they go by. If someone says "call me Bob", Bob is used from then on and the old name is kept so the Double still recognises them.
+- **Ways to reach them:** up to 3, most preferred first, and the best time to reach them.
+- **Your edits win.** Anything you set or correct on a contact's Memory tab is kept over what a conversation suggests.
+
+### Callers
+
+When someone calls again, the Double knows their name, their languages and what you talked about last time, and carries on from there. Because caller ID can be faked, it won't read private details back to a caller until they show they already know them.
+
+### When a contact signs in
+
+If a contact later signs in with a **verified email that exactly matches** the contact's email, the contact and their account become one person and what the Double knew moves over. A matching phone number or a typed email never joins two people.
+
+## How memory stays tidy
+
+- Each memory has a size limit: **300 items** for you and **150** for each contact.
+- Near the limit, the Double merges related small facts into one, such as "Uses Gmail" and "Uses Google Calendar" into "Works in Google Workspace: Gmail and Calendar". The originals are kept as history.
+- The same fact is not saved twice.
+- Items you added or corrected by hand are never changed or dropped.
+- Facts don't expire with age. Short-lived notes about recent conversations do.
+- When replying, the Double looks at the newest **3** earlier conversations with that person, in short form.
+
+## Common questions
+
+**My Double forgot something.** Check the person's Memory tab. Items you added or corrected are kept; when a memory reaches its limit, the oldest automatic notes make room.
+
+**Two contacts are the same person.** They are joined automatically only through a verified sign-in with exactly the same email.
+
+**How do I stop the Double remembering people?** Turn off **Remember people automatically** above. Deleting a contact deletes what was remembered about them.
 
 If the list cannot load, use **Try again**. If a correction or forget request fails, keep the entry open, retry and check the refreshed list. An empty list may mean there is nothing recorded or memory is unavailable; it is not proof that all past conversation data has been erased.
