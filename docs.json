@@ -65,6 +65,7 @@
             "pages": [
               "command/assist-overview",
               "command/routines",
+              "command/call-lists",
               "command/needs-you-and-activity"
             ]
           },
