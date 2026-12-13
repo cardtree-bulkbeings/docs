@@ -64,7 +64,7 @@
             "group": "Assist (Command)",
             "pages": [
               "command/assist-overview",
-              "command/routines",
+              "command/agents",
               "command/call-lists",
               "command/needs-you-and-activity"
             ]
@@ -283,6 +283,10 @@
     }
   },
   "redirects": [
+    {
+      "source": "/command/routines",
+      "destination": "/command/agents"
+    },
     {
       "source": "/untitled-page-2",
       "destination": "/account-and-billing/how-double-ai-credits-work"
