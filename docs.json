@@ -63,10 +63,10 @@
           {
             "group": "Double HQ",
             "pages": [
-              "command/assist-overview",
-              "command/agents",
-              "command/call-lists",
-              "command/needs-you-and-activity"
+              "hq/overview",
+              "hq/agents",
+              "hq/call-lists",
+              "hq/needs-you-and-activity"
             ]
           },
           {
@@ -285,7 +285,23 @@
   "redirects": [
     {
       "source": "/command/routines",
-      "destination": "/command/agents"
+      "destination": "/hq/agents"
+    },
+    {
+      "source": "/command/assist-overview",
+      "destination": "/hq/overview"
+    },
+    {
+      "source": "/command/agents",
+      "destination": "/hq/agents"
+    },
+    {
+      "source": "/command/call-lists",
+      "destination": "/hq/call-lists"
+    },
+    {
+      "source": "/command/needs-you-and-activity",
+      "destination": "/hq/needs-you-and-activity"
     },
     {
       "source": "/untitled-page-2",
