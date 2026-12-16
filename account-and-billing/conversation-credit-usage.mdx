@@ -16,6 +16,26 @@ Do not count cached tokens again as uncached input. Only use a separate cached r
 
 AI token charges can round to two decimal places and have a 0.1-credit minimum per rated turn. Check the receipt for the applied amount.
 
+### Current model-rate reference
+
+The configured rates below were checked on **17 December 2026**. All three columns are **credits per one million tokens**. Use the model recorded on your receipt; an available rate does not mean every reply uses that model.
+
+| Model | Uncached input | Cached input | Output |
+| --- | ---: | ---: | ---: |
+| DeepSeek Reasoner | 123.75 | 123.75 | 492.75 |
+| DeepSeek V4 Flash | 88.125 | 1.41 | 423 |
+| Gemini 3.5 Flash Lite | 45 | 4.5 | 375 |
+| Gemini 3.6 Flash | 112.5 | 11.25 | 562.5 |
+| Gemini 3.8 Flash | 112.5 | 11.25 | 562.5 |
+| Llama 3.1 8B Instant | 7.5 | 7.5 | 12 |
+| Llama 3.3 70B Versatile | 88.5 | 88.5 | 118.5 |
+| Together DeepSeek V4.1 Flash | 56.25 | 0.9 | 270 |
+| Sarvam DeepSeek V4.1 Flash Standard | 27.9375 | 0.405 | 131.625 |
+| Sarvam DeepSeek V4.1 Flash Interactive | 49.875 | 0.795 | 251.325 |
+| Default model fallback | 75 | 75 | 150 |
+
+Cached input is charged at its listed rate only where the model and usage record support it. With 10,000 uncached input tokens, 2,000 cached input tokens and 1,000 output tokens, the Sarvam Standard components total **0.41181 credits before receipt rounding or minimums**. Cached tokens are not counted again as uncached input.
+
 ## Speech and web voice
 
 Chargeable speech-to-text and voice generation use separate rates. When a rate is per minute, multiply the measured seconds by that rate and divide by 60. Voice generation can also use a character-based rate, depending on the selected voice.
@@ -24,18 +44,22 @@ Chargeable speech-to-text and voice generation use separate rates. When a rate i
 | --- | ---: |
 | Double Lite | 0.40 |
 | Double HD | 1.20 |
-| Soniox | 1.52 |
+| Soniox | Approximately 1.517 |
 | Gemini | 1.20 |
-| Inworld | 2.00 |
+| Inworld, where selected | 2.00 |
 
-These examples describe voice generation. Check [Pricing](https://thedouble.ai/pricing) or your receipt for the rate that applies to your session.
+These configured examples describe **voice generation only**, checked on 17 December 2026. Generated speech duration is separate from listening time and total call duration. Some displayed rates are rounded; use the applied rate on your receipt for an exact reconciliation. Check [Pricing](https://thedouble.ai/pricing) or your receipt for the selection that applies to your session.
 
-If the speech-to-text rate is **0.25 credits/minute**, ten minutes uses **2.5 credits**. At **0.50 credits/minute**, the same duration uses **5 credits**. If a web voice connection fee applies, web and widget calls use the same rate for connected time. At **0.20 credits per connected minute**, 90 seconds adds **0.30 credits**. Opening the widget without connecting a voice call does not incur this fee.
+**Speech-to-text:** the current configured Soniox conversation rate is **0.50 credits per measured audio minute**. Ten measured minutes use **5 credits** for speech recognition before applicable receipt rounding or minimums. Other engines and fallback paths can differ; the configured default STT fallback is **2.184 credits/minute**.
+
+Knowledge-import audio transcription is a separate meter at **0.25 credits per started minute**. Do not use the conversation STT rate for that import component.
+
+**Web and widget connection fee:** this fee is **currently disabled** in the configuration checked on 17 December 2026. Speech recognition, voice generation and AI usage can still consume credits. Opening the widget does not create a connection charge.
 
 ## Meetings and phone calls
 
-A meeting may add a bot charge. At **0.20 credits per bot minute**, a 30-minute meeting uses **6 credits** for the bot component. Speech and AI charges can also apply.
+Meeting infrastructure is a separate component. A **self-hosted meeting bot** is configured at **0.20 credits per bot minute**, so 30 minutes adds **6 credits** for that component. **Recall** is a separate per-second meter, displayed at approximately **0.02778 credits per second**. Do not apply the self-hosted rate to a Recall receipt. Speech and AI charges can also apply.
 
-Workspace-funded phone calls may add a carrier component to speech and AI usage. For calls covered by a [Double Phone plan](/account-and-billing/double-phone-plans), check the included minutes for that subscription. Use the phone or meeting estimate once for the same session.
+Workspace-funded phone calls may add a carrier component to speech and AI usage. The checked carrier components are **0.30 credits per inbound minute** and **0.798 per outbound minute**. These are carrier components, not complete call prices; failed-call charges and receipt billing increments can differ. For calls covered by a [Double Phone plan](/account-and-billing/double-phone-plans), check the included minutes for that subscription. Use the phone or meeting estimate once for the same session.
 
 For totals, open [Pricing](https://thedouble.ai/pricing) to estimate usage and [Limits & usage](https://thedouble.ai/app/settings?setting=limits-usage) for the amount recorded.
