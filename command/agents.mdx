@@ -9,13 +9,9 @@ Your **Double** is your main assistant, like a chief of staff. **Agents** are th
 **Agents used to be called Routines.** Everything you set up as a routine is now an agent. Old Routines links open the same agent in Double HQ.
 </Note>
 
-[Skills](/actions/skills/skills-overview) do jobs during a conversation. Agents handle ongoing work beyond it, using their trigger, tools and permissions. They don't get open access to your accounts.
+[Skills](/actions/skills/skills-overview) do jobs during a conversation. Agents handle ongoing work beyond it, using their trigger, tools, and permissions. They don't get open access to your accounts.
 
-<Tip>
-**Pair Agents with live Artifacts:** An agent can classify every incoming conversation (for example, *Sales Demo*, *Support Help*, *Bug Report*, or *Human Needed*) and automatically log rows into a live [Artifact dashboard](/command/artifacts-monitoring-and-crm) while routing items to your CRM, Google Chat, or project board.
-</Tip>
-
-**Where to find it:** open [Double HQ](https://thedouble.ai/app/hq). Your agents are listed in the panel on the right.
+**Where to find them:** open [Double HQ](https://thedouble.ai/app/hq). Your agents are listed in the panel on the right.
 
 ## Create an agent
 
@@ -26,13 +22,11 @@ Your **Double** is your main assistant, like a chief of staff. **Agents** are th
 
 **New agent** doesn't send anything on its own. It only starts the message for you. A new Double with no agents also shows ideas to **Start your first agent**.
 
+**Pair agents with live Artifacts:** an agent can classify every incoming conversation (for example, *Sales Demo*, *Support Help*, *Bug Report*, or *Human Needed*) and automatically log rows into a live [Artifact dashboard](/command/artifacts-monitoring-and-crm) while routing items to your CRM, Google Chat, or project board.
+
 ## Your agents list
 
-Each agent in the Double HQ panel shows:
-
-- a dot for its status,
-- icons for the apps it uses,
-- one plain line about what's next, such as a waiting follow-up, an approval, or its next run.
+Each agent in the Double HQ panel shows a dot for its status, icons for the apps it uses, and one plain line about what's next, such as a waiting follow-up, an approval, or its next run.
 
 Click an agent to open its **Agent Room**, or use its **⋯** menu (or right-click on desktop) to **Pause**, **Resume**, or **Delete** it right from the panel.
 
@@ -46,49 +40,53 @@ At the top is a picture of how the agent works: what starts it, what it does, wh
 
 - Drag to move around, and use **−** / **+** to zoom.
 - Click anywhere along the **Flow** header bar to collapse it to a compact row of app icons or expand it again.
-- Click any step to open the compact **Step Inspector** strip with **Change in chat**, **×** to close, and an inline **Last run** summary + **Runs** shortcut once the agent has run.
+- Click any step to open the compact **Step Inspector** strip with **Change in chat**, **×** to close, and an inline **Last run** summary and **Runs** shortcut once the agent has run.
 
-The flow is for looking only. To change the agent, use **Chat** (below) or **Tell your Double what to change**. The flow updates by itself when the agent changes.
+The flow is for looking only. To change the agent, use **Chat** below or **Tell your Double what to change**. The flow updates by itself when the agent changes.
 
 ### Chat and Runs
 
 - **Chat**: talk to Double HQ about this agent. Changes you agree on here update the agent and its flow.
-- **Runs**: every time the agent ran, marked **Done**, **Failed**, **Skipped**, **Waiting** or **Running**. Click a run to see what went in and what came out. Use **Rerun** to try again, or **Reply** where offered.
+- **Runs**: every time the agent ran, marked **Done**, **Failed**, **Skipped**, **Waiting**, or **Running**. Click a run to see what went in and what came out. Use **Rerun** to try again, or **Reply** where offered.
 
 ### Needs attention and Needs your OK
 
 If the agent has a setup problem, a **Needs attention** bar shows at the top with **Fix setup**. If it is waiting for your approval, **Needs your OK** shows those items so you can review them there.
 
-### Artifacts
+### Artifacts and Details
 
-**Artifacts** in the Agent Room header opens the call lists, campaigns and files this agent made. The number shows how many there are.
-
-### Details
+**Artifacts** in the Agent Room header opens the call lists, campaigns, and files this agent made. The number shows how many there are.
 
 **Details** opens everything else about the agent:
 
-- **Pause** stops future runs; **Turn on** starts them again. **Run now** runs it straight away.
-- **Instructions**: what it should do, and its schedule. Use **Edit** to change the prompt or schedule.
-- **Permissions**: which actions **Ask first** and which can run **On its own**.
-- **Memory**: what it remembers between runs, such as who was already emailed. Use **Forget** for one entry or **Forget everything**.
-- **Follow-ups**: anything it has scheduled to do later. You can cancel them.
-- Delete the agent from here. Its past runs stay in Activity.
+| Setting | What you can do |
+| --- | --- |
+| **Pause / Turn on / Run now** | **Pause** stops future runs, **Turn on** starts them again, and **Run now** runs it straight away |
+| **Instructions** | Shows what it should do and its schedule. Use **Edit** to change the prompt or schedule |
+| **Permissions** | Shows which actions **Ask first** and which can run **On its own** |
+| **Memory** | Shows what it remembers between runs, such as who was already emailed. Use **Forget** for one entry or **Forget everything** |
+| **Follow-ups** | Shows anything it has scheduled to do later; you can cancel them |
+| Delete | Removes the agent from here. Its past runs stay in Activity |
 
 ## Team map
 
 Click the map icon next to **Agents** in the Double HQ panel for a bird's-eye view of your whole team on a spatial canvas:
 
-- **HQ Core (top):** Shows your managing Double with live counts for active agents, total runs, handled events, and a clickable **Needs OK** filter.
-- **Team folders & standalone agents:** Agents are auto-grouped by domain (such as *Meetings & Calendar*, *Sales & CRM*, or *Messaging & Support*). Click **New team** to create custom folders (like *Sales*, *Support*, or *HR*), drag folders anywhere on the canvas by their grip handle, double-click a team name to rename it inline, or collapse a folder to a summary bar. Drag any agent between folders — or drop it onto the open canvas to keep it **Standalone**.
-- **2D / 2.5D, zoom & bridges:** Scroll to zoom, drag the background to pan, click **Fit to view** to reset, switch between **2D** and **2.5D** on desktop, and toggle **Bridges** to see animated lines between agents that share connected apps.
-- **Inspector dock:** Click any agent card to inspect its runs, success rate, handled events, latest run, and connected peers — or **Pause / Resume**, move it to another team, or click **Open Agent Room** without losing your bird's-eye view.
+| Area | What it shows |
+| --- | --- |
+| **HQ Core (top)** | Your managing Double with live counts for active agents, total runs, and handled events, plus a clickable **Needs OK** filter |
+| **Team folders and standalone agents** | Agents auto-grouped by domain, such as *Meetings & Calendar*, *Sales & CRM*, or *Messaging & Support*. Click **New team** to create custom folders (like *Sales*, *Support*, or *HR*), drag folders anywhere by their grip handle, double-click a team name to rename it inline, or collapse a folder to a summary bar. Drag any agent between folders, or drop it onto the open canvas to keep it **Standalone** |
+| **2D / 2.5D, zoom, and bridges** | Scroll to zoom, drag the background to pan, click **Fit to view** to reset, switch between **2D** and **2.5D** on desktop, and toggle **Bridges** to see animated lines between agents that share connected apps |
+| **Inspector dock** | Click any agent card to inspect its runs, success rate, handled events, latest run, and connected peers, or **Pause / Resume**, move it to another team, or click **Open Agent Room** without losing your bird's-eye view |
 
 ## Permissions
 
 Some agents can act without asking. For each action you choose:
 
-- **Asks first**: the agent waits for your approval. **Let it run on its own** gives it limited permission.
-- **On its own**: the agent may act without asking. **Ask me first** takes that back.
+| Choice | What it does |
+| --- | --- |
+| **Asks first** | The agent waits for your approval. **Let it run on its own** gives it limited permission |
+| **On its own** | The agent may act without asking. **Ask me first** takes that back |
 
 Permissions given this way are limited per run and per day. Read the permission summary on the agent rather than assuming it can act without limits.
 
@@ -100,15 +98,15 @@ Permissions given this way are limited per run and per day. Read the permission 
 
 ## Troubleshooting
 
-**My agent didn't run.** Open it and check **Runs** and any **Needs attention** bar. Use **Fix setup**, or tell Double HQ what's wrong.
+| Problem | Fix |
+| --- | --- |
+| My agent didn't run | Open it and check **Runs** and any **Needs attention** bar. Use **Fix setup**, or tell Double HQ what's wrong |
+| **Run now** is greyed out | The agent is already running, needs attention, or has another reason shown under the button |
+| I need a different schedule | Open **Details → Instructions → Edit**. For other triggers, such as a new email, ask Double HQ in the agent's **Chat** |
+| I deleted an agent. Can I get it back? | No. Deleting removes the agent, its schedule, memory, and follow-ups. Its past runs stay in Activity |
 
-**Run now is greyed out.** The agent is already running, needs attention, or has another reason shown under the button.
+## Next steps
 
-**I need a different schedule.** Open **Details → Instructions → Edit**. For other triggers, such as a new email, ask Double HQ in the agent's **Chat**.
-
-**I deleted an agent. Can I get it back?** No. Deleting removes the agent, its schedule, memory and follow-ups. Its past runs stay in Activity.
-
-**Next steps:**
-
-- [Double HQ Overview](/command/assist-overview)
-- [Needs You and Activity](/command/needs-you-and-activity)
+- [Double HQ overview](/command/assist-overview)
+- [Needs you and Activity](/command/needs-you-and-activity)
+- [Artifacts](/command/artifacts)

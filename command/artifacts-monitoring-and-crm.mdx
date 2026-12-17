@@ -1,50 +1,59 @@
 ---
-title: "Monitoring Conversations & Building Mini-CRMs"
+title: "Monitor conversations and build mini-CRMs"
+description: "Use Artifacts and agents in Double HQ to monitor conversations, review calls, and build lightweight CRMs and team boards."
 ---
 
-Instead of locking you into one rigid analytics dashboard, Double HQ lets you build **custom monitoring boards and lightweight team tools** tailored to your exact workflow—and keep refining them in plain English.
+Double HQ lets you build **custom monitoring boards and lightweight team tools** tailored to your workflow, and keep refining them in plain English.
 
-## 1. Custom AI Governance & Conversation Monitoring
+## Monitor conversations and route the important ones
 
-Use an **Artifact + Agent** pair when you want to monitor every conversation your Double has and automatically route the important ones.
-
-**Example prompt to try in Double HQ:**
+Use an **Artifact + Agent** pair to monitor every conversation your Double has and automatically route the important ones. Try this prompt in Double HQ:
 
 > *"Monitor my Double Support conversations and classify each one into Support Help, Sales Demo, Bug Report, or Human Needed. Create a live dashboard showing counts for each category and a table where I can play call recordings, open transcripts, and click a button to create a deal in Twenty CRM or post product feedback to our Engineering Google Chat."*
 
-### What Double HQ sets up for you
-1. **A live Governance Dashboard** with KPI tiles, category counts, and a filterable table (including **Play call** and **Transcript** buttons).
-2. **A background Agent** that classifies new conversations automatically, logs each one into your dashboard's table, and can optionally route:
-   - **Sales Demo** requests → Twenty CRM (via your connected MCP tool)
-   - **Product Feedback / Bugs** → Google Chat (built-in channel) and your project board (via MCP)
-3. **One-click manual action buttons** on rows so you can trigger CRM or chat actions yourself anytime—always with a 1-click **Confirm & run** check.
+Double HQ sets up three pieces:
 
-<Tip>
-Want to track an extra detail on every future conversation (like *Budget* or *Plan tier*) without setting up a workflow? Just tell Double HQ: *"Track whether people mention a budget on every conversation and add a Budget column to my dashboard."*
-</Tip>
+| Piece | What it does |
+| --- | --- |
+| **Live Governance Dashboard** | KPI tiles, category counts, and a filterable table with **Play call** and **Transcript** buttons |
+| **Background Agent** | Classifies new conversations automatically and logs each one into your dashboard's table |
+| **Manual action buttons** | One-click buttons on rows so you can trigger CRM or chat actions yourself, always with a **Confirm & run** check |
 
-## 2. Call QA & Recording Review Tables
+The background agent can also route items automatically:
 
-If your Double handles phone or voice calls, you can build a dedicated call review board:
+| Category | Where it goes |
+| --- | --- |
+| **Sales Demo** requests | Twenty CRM (via your connected MCP tool) |
+| **Product Feedback / Bugs** | Google Chat (built-in channel) and your project board (via MCP) |
+
+To track an extra detail on every future conversation, such as *Budget* or *Plan tier*, tell Double HQ: *"Track whether people mention a budget on every conversation and add a Budget column to my dashboard."*
+
+## Call QA and recording review tables
+
+If your Double handles phone or voice calls, ask for a dedicated call review board:
 
 > *"Show me a live table of all phone calls from the last 14 days with contact, sentiment, outcome, a Play call button, and a Transcript button."*
 
-Click **Play call** or **Transcript** on any row to listen to the recording and read the full transcript without leaving your board.
+Click **Play call** or **Transcript** on any row to listen to the recording and read the full transcript without leaving the board.
 
-## 3. Simple Mini-CRMs & Team Boards
+## Simple mini-CRMs and team boards
 
-You can spin up a lightweight CRM, bug queue, or follow-up board directly inside an artifact and keep prompting it as your needs grow.
-
-**Example prompt:**
+You can spin up a lightweight CRM, bug queue, or follow-up board directly inside an artifact and keep prompting it as your needs grow:
 
 > *"Create a simple lead CRM Kanban board with stages New, Qualified, Demo Booked, and Won. Let me move leads across stages, add tags, and assign teammates."*
 
-- **Move cards across stages:** Click **Move to [Next Stage] →** on any card; changes save automatically.
-- **Assign teammates & tag items:** Assign workspace members or type a teammate's name/email. As your team grows on The Double, your full team roster appears automatically.
-- **Iterate anytime:** Use the **"Ask Double to change this app…"** bar at the bottom to add new columns, filters, charts, or action buttons without starting over.
+| Action | How it works |
+| --- | --- |
+| Move cards across stages | Click **Move to [Next Stage] →** on any card; changes save automatically |
+| Assign teammates and tag items | Assign workspace members or type a teammate's name or email. As your team grows on The Double, your full team roster appears automatically |
+| Iterate anytime | Use the **"Ask Double to change this app…"** bar at the bottom to add new columns, filters, charts, or action buttons without starting over |
 
-## 4. Custom Interactive Pages (No Limits)
+## Custom interactive pages
 
-Need something that doesn't fit a standard table or Kanban board—like an interactive ROI calculator, a custom visual tracker, or a branded customer summary?
+Need something that doesn't fit a standard table or Kanban board, like an interactive ROI calculator, a custom visual tracker, or a branded customer summary? Ask for it in Double HQ. Double uses its secure custom-page sandbox for bespoke interactive apps while still letting them save data, open transcripts, and trigger confirmed actions.
 
-Just ask for it in Double HQ. Double automatically uses its secure custom-page sandbox for bespoke interactive apps while still letting them save data, open transcripts, and trigger confirmed actions.
+## Related guides
+
+- [Artifacts: live dashboards, mini-apps, and documents](/command/artifacts)
+- [AI Governance dashboard](/command/ai-governance)
+- [Share artifacts and use them in ChatGPT or Claude](/command/sharing-artifacts-and-mcp)
