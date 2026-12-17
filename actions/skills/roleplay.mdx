@@ -1,12 +1,22 @@
 ---
-title: "Role Play Skills"
+title: "Role play skills"
+description: "Turn your Double into a character so visitors can practice a conversation and get a scored report."
 ---
 
-A role play skill turns your Double into a character for a practice conversation — a hiring manager, a sceptical buyer, an investor, a coach, or a new colleague. The visitor practises, your Double stays in character, and you get a scored report at the end.
+A role play skill turns your Double into a character for a practice conversation: a hiring manager, a skeptical buyer, an investor, a coach, or a new colleague. The visitor practices, your Double stays in character, and you get a scored report at the end.
 
 **Where to find it:** [Library → Skills](https://thedouble.ai/app/skills) → **Role play**, or open a Double → **Configure → Skills**.
 
-## Choose a scenario
+## Set up a role play
+
+1. Open **Library → Skills** and click **Role play**, or click **New skill** and describe the job in Double HQ.
+2. Choose a scenario.
+3. Fill in the **Role** and **Difficulty**, and pick a persona if you do not want the Double's own.
+4. Adjust **Suggested questions** and add anything else Double should know.
+5. Set **When the session ends**, **During the session**, and start phrases.
+6. Assign at least one Double, save the skill, and click **Test** to run a real session yourself before sharing the Double.
+
+## Scenarios
 
 | Scenario | Your Double plays | You provide |
 | --- | --- | --- |
@@ -15,15 +25,15 @@ A role play skill turns your Double into a character for a practice conversation
 | **Investor Pitch** | An investor | Stage or round; what the company does |
 | **Coaching** | A coach | What the visitor wants to work on; coaching approach |
 | **Onboarding** | A new colleague being onboarded | What they are being onboarded to; what new joiners usually get wrong |
-| **Custom** | A role you describe | The situation; what the visitor is practising; how the Double should behave |
+| **Custom** | A role you describe | The situation; what the visitor is practicing; how the Double should behave |
 
-Each scenario comes with its own behaviour rules and a scoring rubric. For example, a sales call is scored on discovery, listening, objection handling, and closing on a next step.
+Each scenario comes with its own behavior rules and a scoring rubric. For example, a sales call is scored on discovery, listening, objection handling, and closing on a next step.
 
 ## Configure the session
 
 ### Role
 
-The **Role** field label changes with the scenario — for example, *"Who should the Double interview the user as?"*. Write who your Double is playing, including tone and seniority if it matters.
+The **Role** field label changes with the scenario, for example *"Who should the Double interview the user as?"*. Write who your Double is playing, including tone and seniority if it matters.
 
 ### Difficulty
 
@@ -37,64 +47,43 @@ Difficulty also changes the grading standard: harder levels ask for stronger per
 
 ### Voice and persona
 
-Choose:
-
-- **Double's own persona** — the role play uses your Double's personality.
-- **Custom role persona** — set a **Persona style** (Neutral, Friendly, Challenging, Supportive, Strict) and optional **Additional persona directions** (up to 500 characters) for this role only.
+| Choice | What it does |
+| --- | --- |
+| **Double's own persona** | The role play uses your Double's personality |
+| **Custom role persona** | Set a **Persona style** (Neutral, Friendly, Challenging, Supportive, Strict) and optional **Additional persona directions** (up to 500 characters) for this role only |
 
 This controls the character, not the audio voice. Voice calls use the Double's normal voice.
 
-### Suggested questions
+### Suggested questions and context
 
-Add the questions you want covered, reorder them, or click **Use scenario defaults**.
+| Field | What to know |
+| --- | --- |
+| **Suggested questions** | Add the questions you want covered, reorder them, or click **Use scenario defaults**. Double asks them in order but can follow up naturally and adapt them to the conversation. Adding or removing suggested questions does not change the session length setting. |
+| **Anything else Double should know** | Add background, context, or focus areas, up to 2,000 characters. For example: *"Focus on product sense and prioritization. The company sells to mid-market finance teams."* |
 
-> Double can adapt these to the conversation.
+### Session settings
 
-The Double asks them in order but can follow up naturally. Adding or removing suggested questions does not change the session length setting.
-
-### Anything else Double should know
-
-Add background, context, or focus areas — up to 2,000 characters. For example:
-
-> Focus on product sense and prioritisation. The company sells to mid-market finance teams.
-
-### When the session ends
-
-- **After a set number of questions** — 1 to 30
-- **After a time limit** — 1 to 120 minutes
-- **When Double has covered everything**
-
-### During the session
-
-- **Give feedback at the end**
-- **Allow pause and resume**
-- **Allow restart**
-- **Allow repeating a question**
-
-### Start phrases
-
-Add optional exact phrases, such as `practise for my interview`, to help matching. Active status, assignment, and runtime/consent rules still apply.
-
-### Conversational pacing
-
-Control how often Double suggests the skill:
-
-- **Cooldown turns** — how many turns to wait before suggesting it again
-- **Max suggested attempts** — how many times it may promote the skill
-- **Drop or defer immediately if visitor expresses hesitation or pushback**
+| Setting | Options |
+| --- | --- |
+| **When the session ends** | **After a set number of questions** (1 to 30), **After a time limit** (1 to 120 minutes), or **When Double has covered everything** |
+| **During the session** | **Give feedback at the end**, **Allow pause and resume**, **Allow restart**, **Allow repeating a question** |
+| **Start phrases** | Optional exact phrases, such as `practise for my interview`, to help matching. Active status, assignment, and runtime/consent rules still apply. |
+| **Conversational pacing** | **Cooldown turns** (turns to wait before suggesting it again), **Max suggested attempts** (how many times it may promote the skill), and **Drop or defer immediately if visitor expresses hesitation or pushback** |
 
 ## Reference files and hand-offs
 
-- **Reference knowledge** — files Double can use during the session, such as a job description or rubric. This does not itself hand over the original, but content can inform answers; review sharing/privacy separately.
-- **Files Double hands over** — shareable files the participant can receive when they ask, or automatically at the end.
+| Option | What it does |
+| --- | --- |
+| **Reference knowledge** | Files Double can use during the session, such as a job description or rubric. This does not itself hand over the original, but content can inform answers; review sharing and privacy separately. |
+| **Files Double hands over** | Shareable files the participant can receive when they ask, or automatically at the end. |
 
 ## What the visitor experiences
 
 1. The visitor says something that matches the skill, or Double offers it.
 2. Your Double opens in character with a greeting and the first question.
-3. Each reply is one turn in character — usually one question at a time.
+3. Each reply is one turn in character, usually one question at a time.
 4. The session ends at the configured limit, or when the visitor says **stop**, **end**, **exit**, **quit**, **cancel**, or **finish**.
-5. The Double closes in character — often *"That's everything from me. Thanks for your time."*
+5. The Double closes in character, often *"That's everything from me. Thanks for your time."*
 
 Visitors do **not** see a scorecard or rubric. The report is for you.
 
@@ -123,11 +112,9 @@ Each session stores:
 
 AI feedback is guided by the scenario rubric and selected difficulty. Treat it as coaching, not an objective certification or guaranteed assessment. Feedback can be absent if generation fails.
 
-Use **Test** to run a real session yourself before sharing the Double.
-
 ## Tips
 
-- Give the role enough detail to be believable — seniority, company stage, and what they care about.
+- Give the role enough detail to be believable: seniority, company stage, and what they care about.
 - Use **Hard** for realistic pressure and **Easy** when someone is learning the basics.
 - Add reference files when the scenario depends on a specific document.
 - Keep suggested questions to the few things that must be covered; the Double adapts the rest.
@@ -143,19 +130,15 @@ Use **Test** to run a real session yourself before sharing the Double.
 
 ## FAQ
 
-**Why didn't the role play start?** Check that the skill is **Active**, assigned to the Double, and that the visitor's message matches a start phrase or clearly asks to practise.
+| Question | Answer |
+| --- | --- |
+| Why didn't the role play start? | Check that the skill is **Active**, assigned to the Double, and that the visitor's message matches a start phrase or clearly asks to practice. |
+| Can the visitor pause, restart, or stop early? | Pause and restart controls are part of your session settings, but visitors mainly interact by chatting. They can always end the session by asking to stop. You can also end an owner test session with **End Session**. |
+| Why is the score low? | Scores reflect the selected difficulty and the scenario rubric. Review the strengths and improvement notes for specifics. |
+| Does it work on voice calls? | Yes. The session continues on voice with speech-to-text and spoken replies. |
+| Can I see who practiced? | Results are pooled under your account and do not identify individual visitors. |
 
-**Can the visitor pause or restart?** Those controls are part of your session settings, but visitors mainly interact by chatting. They can always end the session by asking to stop.
+## Next steps
 
-**Why is the score low?** Scores reflect the selected difficulty and the scenario rubric. Review the strengths and improvement notes for specifics.
-
-**Does it work on voice calls?** Yes. The session continues on voice with speech-to-text and spoken replies.
-
-**Can I see who practised?** Results are pooled under your account and do not identify individual visitors.
-
-**How do I stop a session early?** The visitor can say stop, end, exit, quit, cancel, or finish. You can also end an owner test session with **End Session**.
-
-**Next steps:**
-
-- [Interview Skills](/actions/skills/interview)
-- [Results and Testing](/actions/skills/skill-results-and-testing)
+- [Interview skills](/actions/skills/interview)
+- [Skill results and testing](/actions/skills/skill-results-and-testing)

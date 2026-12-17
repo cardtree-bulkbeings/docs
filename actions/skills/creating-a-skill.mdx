@@ -1,28 +1,32 @@
 ---
-title: "Creating a Skill"
+title: "Create a skill"
+description: "Set up a skill from a starting point or template, fill in its setup, and assign it to Doubles."
 ---
 
-A skill teaches your Double one thing it can do in a conversation — run a practice role play, collect answers to a set of questions, share files, or present a deck. Custom skill drafts are previews, not executable visitor skills.
+A skill teaches your Double one thing it can do in a conversation: run a practice role play, collect answers to a set of questions, share files, or present a deck. Custom skill drafts are previews, not executable visitor skills.
 
 **Where to find it:** [Library → Skills](https://thedouble.ai/app/skills) for skills across all Doubles, or open a Double → **Configure → Skills** to work on that Double's skills.
 
-## Start a skill
+## Create a skill
 
-The Skills page starts with **Start with a purpose-built skill**:
+1. Open **Library → Skills** and pick a starting point under **Start with a purpose-built skill**, or click **New skill** and describe what you want in Double HQ. Double HQ drafts the skill and asks for anything missing.
+2. Choose a template, or click **More starting points** to see everything. Each template opens pre-filled, and you can change every setting.
+3. Fill in the **Setup** tab: when Double should use the skill, what it does, and the behavior for its kind.
+4. Set session, pacing, and connection options under **Settings** and **Connections**.
+5. Assign the skill with **Assign to**, then click **Create skill** and confirm **Review what will be created**.
+6. Open **Test** to try the saved skill the way a visitor would.
+
+## Starting points
 
 | Starting point | What it does |
 | --- | --- |
 | **Presentation** | Presents a slide deck and answers questions about it |
-| **Role play** | Lets people practise a conversation with your Double |
+| **Role play** | Lets people practice a conversation with your Double |
 | **Interview** | Asks set questions and collects the answers |
 | **Share assets** | Hands files and links to visitors when they ask |
-| **Build your own** | Draft a browser-local custom preview; it does not run for visitors |
+| **Build your own** | Drafts a browser-local custom preview; it does not run for visitors |
 
-Click a starting point to choose a template, or pick **More starting points** to see everything.
-
-Templates include **Mock interview**, **Sales call practice**, **Investor pitch practice**, **Lead intake**, **Founder application**, **Customer feedback**, **Qualify leads**, and **Book meetings**. Each opens pre-filled, and you can change every setting.
-
-You can also click **New skill** and describe what you want in Double HQ; Double HQ drafts the skill and asks for anything missing.
+Templates include **Mock interview**, **Sales call practice**, **Investor pitch practice**, **Lead intake**, **Founder application**, **Customer feedback**, **Qualify leads**, and **Book meetings**.
 
 ## The skill editor
 
@@ -30,41 +34,39 @@ The editor has a header, a **Setup** tab, and a right-hand preview. Once a skill
 
 ### Header
 
-- **Skill name** — click to rename.
-- A kind badge — **Role play**, **Questionnaire**, or **Custom**.
-- A status — **Draft**, **Preview**, **Active**, or **Paused**.
-- **Assign to** — choose one or more Doubles. Inside a Double's Skills page this is fixed to that Double.
-- **Cancel**, and the primary action: **Create skill**, **Save changes**, or **Save preview**.
-
-## Setup tab
+| Element | What it does |
+| --- | --- |
+| **Skill name** | Click to rename |
+| Kind badge | **Role play**, **Questionnaire**, or **Custom** |
+| Status | **Draft**, **Preview**, **Active**, or **Paused** |
+| **Assign to** | Choose one or more Doubles; inside a Double's Skills page this is fixed to that Double |
+| **Cancel** and primary action | **Create skill**, **Save changes**, or **Save preview** |
 
 ### Overview
-
-Every skill asks:
 
 | Field | What to write |
 | --- | --- |
 | **When should Double use this?** | The situation that should trigger the skill, in plain language |
 | **What it does** | A short description of the outcome |
 
-You do not need exact keywords here — Double decides when the skill applies. Exact start phrases help matching, but do not bypass assignment, active status, consent, or other runtime rules.
+You do not need exact keywords here. Double decides when the skill applies. Exact start phrases help matching, but do not bypass assignment, active status, consent, or other runtime rules.
 
 ### Behaviour
 
 What appears here depends on the kind of skill.
 
-**Role play** — choose a scenario, then fill in who your Double plays and the details for that scenario. Set **Difficulty**, choose **Double's own persona** or a **Custom role persona**, edit **Suggested questions**, and add anything else Double should know. See **Role Play Skills**.
+| Kind | What you configure |
+| --- | --- |
+| **Role play** | Choose a scenario, then fill in who your Double plays and the details for that scenario. Set **Difficulty**, choose **Double's own persona** or a **Custom role persona**, edit **Suggested questions**, and add anything else Double should know. See [Role play skills](/actions/skills/roleplay). |
+| **Interview** | Write the questions Double asks, set which are scored, mark them required, and add a closing reply. See [Interview skills](/actions/skills/interview). |
+| **Custom** | Write the instructions and choose how closely Double follows them. Custom skills save as a browser-local **Preview** in the current editor; they do not run for visitors, and saving one does not promise automatic future activation. |
 
-**Interview** — write the questions Double asks, set which are scored, mark them required, and add a closing reply. See **Interview Skills**.
-
-**Custom** — write the instructions and choose how closely Double follows them:
+Custom modes:
 
 | Mode | Meaning |
 | --- | --- |
 | **Adaptive** | Double decides the approach and tools each time |
 | **Guided** | Double stays inside your rules and order |
-
-Custom skills save as a browser-local **Preview** in the current editor. They do not run for visitors; saving one does not promise automatic future activation.
 
 ### Tools (custom skills)
 
@@ -85,28 +87,14 @@ Choose shareable files that Double can give to the participant when they ask.
 
 ### Settings
 
-The summary line shows the key settings at a glance — for example, *"5 questions · feedback on · 2 start phrases · 5 turns cooldown"*.
+The summary line shows the key settings at a glance, for example *"5 questions · feedback on · 2 start phrases · 5 turns cooldown"*.
 
-**When the session ends** (role play):
-
-- **After a set number of questions** — 1–30
-- **After a time limit** — 1–120 minutes
-- **When Double has covered everything**
-
-**During the session** (role play):
-
-- **Give feedback at the end**
-- **Allow pause and resume**
-- **Allow restart**
-- **Allow repeating a question**
-
-**Also start when someone says** — optional exact phrases to help match a request. For example, `practise for my interview`.
-
-**Conversational pacing** — how often Double may suggest the skill:
-
-- **Cooldown turns** — how many turns to wait before suggesting it again
-- **Max suggested attempts** — how many times it can promote the skill in a session
-- **Drop or defer immediately if visitor expresses hesitation or pushback**
+| Setting | Options |
+| --- | --- |
+| **When the session ends** (role play) | **After a set number of questions** (1–30), **After a time limit** (1–120 minutes), or **When Double has covered everything** |
+| **During the session** (role play) | **Give feedback at the end**, **Allow pause and resume**, **Allow restart**, **Allow repeating a question** |
+| **Also start when someone says** | Optional exact phrases to help match a request, for example `practise for my interview` |
+| **Conversational pacing** | **Cooldown turns** (turns to wait before suggesting it again), **Max suggested attempts** (how many times it can promote the skill in a session), **Drop or defer immediately if visitor expresses hesitation or pushback** |
 
 ### Connections
 
@@ -114,9 +102,7 @@ Shows the tools the skill uses and the channels where the assigned Double is liv
 
 ## Preview and refine
 
-The right panel shows an **Example opening** — how the skill might start in chat, plus its difficulty, length, feedback, and files.
-
-The example is generated from your settings, not a live AI response. Use **Test** after saving to try the real thing.
+The right panel shows an **Example opening**: how the skill might start in chat, plus its difficulty, length, feedback, and files. The example is generated from your settings, not a live AI response. Use **Test** after saving to try the real thing.
 
 At the bottom of Setup, the **Refine** bar lets you describe a change:
 
@@ -126,9 +112,11 @@ Double HQ updates the matching settings and highlights what changed. You can als
 
 ## Save and assign
 
-- **Create skill** opens **Review what will be created**, where you can check the kind, name, purpose, role, length, and responses before confirming.
-- **Save changes** updates an existing skill.
-- **Save preview** stores a custom skill as a preview.
+| Action | What it does |
+| --- | --- |
+| **Create skill** | Opens **Review what will be created**, where you check the kind, name, purpose, role, length, and responses before confirming |
+| **Save changes** | Updates an existing skill |
+| **Save preview** | Stores a custom skill as a preview |
 
 Validation messages appear above the form:
 
@@ -143,35 +131,35 @@ Validation messages appear above the form:
 
 **Your skills** lists everything with **Name**, **Type**, **Assigned**, **Updated**, and **Status**.
 
-- Search with **Find anything**, or filter by type or Double.
-- **Pause** stops a skill running without deleting it; **Activate** turns it back on.
-- **Edit details** reopens the editor.
-- **Assign to** changes which Doubles have the skill.
-- **Remove from this Double** unassigns it but keeps it in your library.
-- **Delete** removes it from every Double permanently.
+| Action | What it does |
+| --- | --- |
+| **Find anything** or filters | Search, or filter by type or Double |
+| **Pause** | Stops a skill from running without deleting it |
+| **Activate** | Turns a paused skill back on |
+| **Edit details** | Reopens the editor |
+| **Assign to** | Changes which Doubles have the skill |
+| **Remove from this Double** | Unassigns the skill but keeps it in your library |
+| **Delete** | Removes the skill from every Double permanently |
 
 ## What to know
 
-- A skill must be **Active** and assigned to a Double before it can run.
-- Pausing keeps the configuration but stops the skill from triggering.
+- A skill must be **Active** and assigned to a Double before it can run; pausing stops it from triggering.
 - Skills can be reused across Doubles; per-Double pages only show that Double's skills.
 - Exact start phrases are the most reliable trigger; the plain-language fields guide Double's judgment.
 - A skill that needs a connected tool, a deck, or shareable files shows as needing setup until that piece is ready.
 
 ## FAQ
 
-**Why won't my skill run?** Check its status, that it is assigned to the Double, and that any tools or files it needs are ready.
+| Question | Answer |
+| --- | --- |
+| Why won't my skill run? | Check its status, that it is assigned to the Double, and that any tools or files it needs are ready. |
+| Should I use a template or start from scratch? | Templates are faster and fully editable. Start from scratch if you already know the scenario or questions. |
+| Can I change the kind after creating it? | No. Create a new skill with the right starting point. |
+| Can two Doubles share one skill? | Yes. Use **Assign to** from the global Skills page. |
+| Does deleting remove it from every Double? | Yes. **Remove from this Double** only unassigns it. |
 
-**Should I use a template or start from scratch?** Templates are faster and fully editable. Start from scratch if you already know the scenario or questions.
+## Next steps
 
-**Can I change the kind after creating it?** No. Create a new skill with the right starting point.
-
-**Can two Doubles share one skill?** Yes. Use **Assign to** from the global Skills page.
-
-**Does deleting remove it from every Double?** Yes. **Remove from this Double** only unassigns it.
-
-**Next steps:**
-
-- [Role Play Skills](/actions/skills/roleplay)
-- [Interview Skills](/actions/skills/interview)
-- [Results and Testing](/actions/skills/skill-results-and-testing)
+- [Role play skills](/actions/skills/roleplay)
+- [Interview skills](/actions/skills/interview)
+- [Skill results and testing](/actions/skills/skill-results-and-testing)
