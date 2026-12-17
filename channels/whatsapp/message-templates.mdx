@@ -1,38 +1,58 @@
 ---
-title: "Message Templates"
+title: "Message templates"
+description: "Create a WhatsApp Business message template, submit it to Meta for approval, and send approved templates to opted-in contacts."
 ---
 
-WhatsApp Business is live. Connect your business account in [Channels](https://thedouble.ai/app/channels) to get started.
+Create reusable WhatsApp Business messages, check Meta's approval, and send approved templates to opted-in contacts.
 
-Create reusable messages, check Meta's approval, and send approved templates to opted-in contacts.
+## Create a template
 
-## **How to create a template**
+1. Open [Channels](https://thedouble.ai/app/channels) → your Double's **WhatsApp Business → Settings → Templates**.
+2. Click **Create template**.
+3. Fill in the template fields below.
+4. Add example values, using sample data and not private customer information.
+5. Click **Submit to Meta**.
 
-1. Open [Channels](https://thedouble.ai/app/channels) → your Double's **WhatsApp Business → Settings → Templates**
-2. Click **Create template**
-3. Fill in the template:
-   - **Template name:** lowercase letters, numbers, and underscores only
-   - **Language code:** such as `en_US`, `en`, `hi`, or `ar`
-   - **Category:** **Utility** for updates about an existing request or order, or **Marketing** for offers, promotions, and engagement
-   - **Header (optional):** text only, up to 60 characters, no variables
-   - **Message body:** up to 1,024 characters; use up to 10 consecutive variables starting at `{{1}}`, such as `Hi {{1}}, your order {{2}} is ready for pickup.`
-   - **Footer (optional):** single-line text, up to 60 characters, no variables
-4. Add example values, using sample data and not private customer information
-5. Click **Submit to Meta**
+### Template fields
 
-## **Sending a template**
+| Field | Rules |
+| --- | --- |
+| **Template name** | Lowercase letters, numbers, and underscores only |
+| **Language code** | Such as `en_US`, `en`, `hi`, or `ar` |
+| **Category** | **Utility** or **Marketing** (see below) |
+| **Header (optional)** | Text only, up to 60 characters, no variables |
+| **Message body** | Up to 1,024 characters. Use up to 10 consecutive variables starting at `{{1}}`, such as `Hi {{1}}, your order {{2}} is ready for pickup.` |
+| **Footer (optional)** | Single-line text, up to 60 characters, no variables |
 
-A template can't be sent until Meta approves it. Refresh to check its latest status, then click **Use template**. Check the recipient, language, and variable values, confirm the contact has opted in, and review before sending. Meta approval does not guarantee delivery.
+### Categories
 
-## **What to know**
+| Category | Use it for |
+| --- | --- |
+| **Utility** | Updates about an existing request or order |
+| **Marketing** | Offers, promotions, and engagement |
 
-- Sending supports text headers, body variables, and footers
-- Media and buttons aren't supported yet
-- Authentication templates and named variables aren't supported by this editor
-- The Double Phone plan does not include starting new conversations or template creation/sending from this page; incoming customer replies are a separate capability
-- Meta messaging charges may apply
+## Send a template
+
+A template can't be sent until Meta approves it.
+
+1. Refresh to check the template's latest status.
+2. Click **Use template**.
+3. Check the recipient, language, and variable values, and confirm the contact has opted in.
+4. Review the message before sending.
+
+Meta approval does not guarantee delivery.
+
+## Limits and unsupported features
+
+| Topic | Detail |
+| --- | --- |
+| **Supported** | Sending supports text headers, body variables, and footers |
+| **Not supported yet** | Media and buttons |
+| **Not supported in this editor** | Authentication templates and named variables |
+| **Charges** | Meta messaging charges may apply |
+| **Double Phone plan** | Does not include starting new conversations or template creation/sending from this page. Incoming customer replies are a separate capability |
 
 **Next steps:**
 
-- [The 24-Hour Window](/channels/whatsapp/the-24-hour-window)
-- [Google Chat and WhatsApp Overview](/channels/google-chat-and-whatsapp-overview)
+- [The 24-hour window](/channels/whatsapp/the-24-hour-window)
+- [Google Chat and WhatsApp overview](/channels/google-chat-and-whatsapp-overview)
