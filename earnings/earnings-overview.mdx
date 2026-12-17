@@ -1,5 +1,6 @@
 ---
-title: "Earnings Overview"
+title: Earnings overview
+description: Charge visitors for credits to chat or call your Double, and track purchases, balances, and payouts.
 ---
 
 Earnings is where you charge visitors to talk to your Double. You set one credit package — a price, a number of **voice minutes**, and a number of **chat replies** — and visitors buy it before they continue a conversation.
@@ -20,32 +21,38 @@ Visitor payments use Razorpay when it is configured for monetization. Double doe
 
 ### Credits
 
-- **1 chat credit = 1 reply from your Double.** Visitor messages are free.
-- **Voice credits are stored in seconds** and shown to visitors as minutes and seconds.
-- Credits **never expire**.
-- Credits are **per Double** — credits bought on one Double cannot be used on another.
-- Buying again **adds to the balance**; it never replaces it.
-- Chat and voice balances are separate. Spending voice minutes never uses chat replies.
+| Rule | Detail |
+| --- | --- |
+| Chat credit | **1 chat credit = 1 reply from your Double.** Visitor messages are free |
+| Voice credits | Stored in seconds and shown to visitors as minutes and seconds |
+| Expiry | Credits **never expire** |
+| Scope | Credits are **per Double** — credits bought on one Double cannot be used on another |
+| Buying again | **Adds to the balance**; it never replaces it |
+| Balances | Chat and voice balances are separate; spending voice minutes never uses chat replies |
 
 ## Before you can turn it on
 
-1. Open **Earnings** and turn on the account's **Enable Monetization** switch to reveal the setup sections. This alone does not enable a Double or charge visitors
-2. **Set up payouts.** You need a ready payout account before enabling a Double. See [Setting Up Payouts](/earnings/setting-up-payouts)
-3. **Create your account package.** Set a positive price and at least one voice minute or chat reply, then save it
-4. **Publish the Double** and turn on its switch in **Your Doubles**
+1. Open **Earnings** and turn on the account's **Enable Monetization** switch to reveal the setup sections. This alone does not enable a Double or charge visitors.
+2. **Set up payouts.** You need a ready payout account before enabling a Double. See [Setting Up Payouts](/earnings/setting-up-payouts).
+3. **Create your account package.** Set a positive price and at least one voice minute or chat reply, then save it.
+4. **Publish the Double** and turn on its switch in **Your Doubles**.
 
 Until payouts are ready, you can't newly enable monetization for a Double. If payouts become unavailable later, check the account status and pause monetization while resolving the problem; visitor payment and your payout are separate states.
 
-**Note:** Monetization is separate from **Double AI Credits**, which pay for your own workspace usage (chats, voice, tool actions, knowledge imports). Monetization is money coming *in* from visitors; Double AI Credits are what your workspace spends.
+<Note>
+Monetization is separate from **Double AI Credits**, which pay for your own workspace usage (chats, voice, tool actions, knowledge imports). Monetization is money coming *in* from visitors; Double AI Credits are what your workspace spends.
+</Note>
 
 ## What visitors see
 
-- A **Buy credits / Buy replies / Buy voice** button in the chat header when a balance runs low.
-- A paywall when they try to send a message or start a call without credits.
-- A package picker with **1x**, **2x**, and **3x** quantity options, including any multi-package discount.
-- An optional **Save your credits** step so guests can recover credits on another device.
-- A Razorpay payment screen, with methods offered for that checkout.
-- Payment and credit-fulfillment results. A confirmed payment can still need recovery if credits have not been added yet.
+| Stage | What visitors see |
+| --- | --- |
+| Low balance | A **Buy credits / Buy replies / Buy voice** button in the chat header |
+| No credits | A paywall when they try to send a message or start a call |
+| Package picker | **1x**, **2x**, and **3x** quantity options, including any multi-package discount |
+| Save your credits | An optional step so guests can recover credits on another device |
+| Payment | A Razorpay payment screen, with methods offered for that checkout |
+| Result | Payment and credit-fulfillment results. A confirmed payment can still need recovery if credits have not been added yet |
 
 Visitors can also recover previously purchased credits with their verified email.
 
@@ -53,12 +60,12 @@ Guests should complete **Save your credits** with an email they can verify befor
 
 ## What you can see
 
-**Earnings** shows:
-
-- **Total earnings** — from all paid purchases
-- **Paid sessions** — paid purchase/session records, including older session purchases where present
-- **Monetized Doubles** — Doubles with monetization on
-- **Total Doubles** — all Doubles on your account
+| Card | What it shows |
+| --- | --- |
+| **Total earnings** | From all paid purchases |
+| **Paid sessions** | Paid purchase/session records, including older session purchases where present |
+| **Monetized Doubles** | Doubles with monetization on |
+| **Total Doubles** | All Doubles on your account |
 
 Below that, **Your Doubles** shows each Double's monetization status, voice rate, paid sessions, and total earned. **Payment history** lists individual purchases with the customer, package, amount, status, and Razorpay IDs.
 
@@ -72,23 +79,18 @@ Below that, **Your Doubles** shows each Double's monetization status, voice rate
 
 ## FAQ
 
-**Do visitors get free messages before the paywall?** No. Once a Double is monetized, the first chat reply or voice call needs credits.
+| Question | Answer |
+| --- | --- |
+| Do visitors get free messages before the paywall? | No. Once a Double is monetized, the first chat reply or voice call needs credits |
+| Can I charge different prices on different Doubles? | Not today. The package is account-wide; monetization is switched on per Double |
+| Do credits expire? | No |
+| Can a visitor use credits on a different Double? | No. Credits are tied to the Double they were bought on |
+| What happens if a reply fails? | The chat flow attempts to return its reserved reply credit when generation fails. Check the visitor balance afterward; contact support if it was not restored. This is separate from a refund of the visitor's payment |
+| Where do refunds appear? | There is no self-serve refund flow. Contact support if a payment needs to be reviewed |
+| Can I change the price after someone bought credits? | Yes. Existing balances are unaffected; the new price applies to future purchases |
+| Do I need a separate Razorpay account? | Follow the payout flow offered in Earnings. It can create a Route payout account from your details or use a connected Razorpay account; authorization alone is not payout readiness |
 
-**Can I charge different prices on different Doubles?** Not today. The package is account-wide; monetization is switched on per Double.
-
-**Do credits expire?** No.
-
-**Can a visitor use credits on a different Double?** No. Credits are tied to the Double they were bought on.
-
-**What happens if a reply fails?** The chat flow attempts to return its reserved reply credit when generation fails. Check the visitor balance afterward; contact support if it was not restored. This is separate from a refund of the visitor's payment.
-
-**Where do refunds appear?** There is no self-serve refund flow. Contact support if a payment needs to be reviewed.
-
-**Can I change the price after someone bought credits?** Yes. Existing balances are unaffected; the new price applies to future purchases.
-
-**Do I need a separate Razorpay account?** Follow the payout flow offered in Earnings. It can create a Route payout account from your details or use a connected Razorpay account; authorization alone is not payout readiness.
-
-**Next steps:**
+## Next
 
 - [Setting Up Payouts](/earnings/setting-up-payouts)
 - [Pricing and Packages](/earnings/pricing-and-packages)
