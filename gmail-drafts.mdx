@@ -1,34 +1,21 @@
 ---
-title: "Gmail Drafts"
+title: Gmail drafts
+description: Read, review, edit, and send review-only Gmail replies that Double prepares in your voice.
 ---
 
-Gmail Drafts helps you stay on top of email. It reads eligible mail through the **Gmail channel**, prepares a reply in your voice, and leaves it for you to review, edit, and send — a **review-only draft**.
-
-Automatic draft preparation does not send the reply. Sending from this draft screen requires **Send** and confirmation. Other Gmail tools, Double HQ, or agents have their own permissions and approval behavior.
+Gmail Drafts reads eligible mail through the **Gmail channel**, prepares a reply in your voice, and leaves it for you to review, edit, and send. A prepared draft never sends itself: sending from this screen requires **Send** and confirmation.
 
 Open [Channels](https://thedouble.ai/app/channels) → your Double's **Gmail**, choose the account, and open **Drafts by Double**.
 
-**What you can do**
+## How drafts work
 
-- Get a draft prepared automatically for eligible new mail
-- Ask Double for a draft on any email in the inbox
-- Review, edit, shorten, or regenerate a draft
-- Change the writing style, or describe the change you want in plain words
-- Use CRM context to personalise replies
-- Send with an explicit confirmation step
-- Filter drafts that need an urgent response
+Drafts are stored in Double for the connected account. Double also tries to mirror each one into **Gmail's Drafts folder**; mirroring is best-effort, so a Gmail error can leave the Double draft available without a Gmail copy.
 
-## **How drafts work**
+**Send** replies inside the original Gmail thread from the connected Gmail account, so the thread stays as if you had replied from Gmail. Treat every draft as a first pass: skim it, then send, edit, or ask for a change ("make it warmer", "mention Tuesday").
 
-A draft is stored in Double for the connected account. Double also tries to create or update a copy in **Gmail's Drafts folder**. Mirroring is best-effort: a Gmail error can leave the Double draft available without a Gmail copy. Creating a draft is not sending it.
+## When Double prepares a draft
 
-When you press **Send**, Double replies inside the original Gmail thread, from the connected Gmail account — so the conversation stays threaded exactly as if you had replied from Gmail.
-
-**Tip:** Treat every draft as a first pass. A useful review process is: open the draft, skim it, then either send it, edit it, or ask for a change ("make it warmer", "mention Tuesday").
-
-## **When Double prepares a draft**
-
-With automatic drafts turned on, Double prepares a draft for eligible mail on each sync:
+With automatic drafts on, Double prepares a draft for eligible mail on each sync:
 
 | Gets a draft | Does not get a draft |
 | --- | --- |
@@ -38,50 +25,46 @@ With automatic drafts turned on, Double prepares a draft for eligible mail on ea
 | Mail from senders and keywords you allow | Blocked senders and keywords |
 | Mail that passes your filters | Mail matching blocked security terms, senders, or keywords |
 
-Other rules:
+| Rule | Detail |
+| --- | --- |
+| One draft per source email | An existing draft is not replaced by a second one |
+| Per sync | Up to 10 unread and 5 read Primary threads, prioritizing urgent and important replies |
+| Waiting queue | Newest 15 drafts per connected mailbox; older drafts may be removed, and a newer reply in the same thread can replace its older draft |
+| Privacy filters | Only emails that pass your filters get drafts |
 
-- **One draft per source email.** If a draft already exists for a message, Double does not create a second one.
-- **Up to 10 unread and 5 read Primary threads per sync** are prepared, prioritising urgent and important replies.
-- The waiting draft queue is kept to the newest **15 drafts per connected mailbox**. Older waiting drafts may be removed; a newer reply in the same thread can replace its older draft.
-- Drafts are only prepared for emails that pass your privacy filters.
+To skip the wait for the next sync, open any email and choose **Create draft with Double**.
 
-Don't want to wait for the next sync? Open any email and choose **Create draft with Double**.
-
-## **Turning automatic drafts on or off**
+## Turn automatic drafts on or off
 
 Open the Gmail channel, then **Settings → Filter**.
 
-- **Automatically create drafts** (on by default) — prepares review-only drafts for eligible Primary threads.
-- The channel currently syncs **Primary only**. Marketing and Notifications are not fetched; there is no category switch to enable them here.
-- **Use CRM contact context** — tailor drafts with a matched sender's name, company, role, industry, and tags. Internal notes, phone numbers, and raw CRM records are never included.
-- **Use Zoho CRM contact context** — prefer an exact sender-email match in the selected Zoho account. Contacts are checked before Leads; Double CRM remains the fallback.
-- **Fetch new mail automatically** — turn background fetching on or off. The interval is configured by the service, not a per-inbox control. You can still refresh manually when it is off.
+| Setting | What it does |
+| --- | --- |
+| **Automatically create drafts** | On by default; prepares review-only drafts for eligible Primary threads |
+| Primary only | Marketing and Notifications are not fetched, and there is no category switch to enable them |
+| **Use CRM contact context** | Uses a matched sender's name, company, role, industry, and tags; never internal notes, phone numbers, or raw CRM records |
+| **Use Zoho CRM contact context** | Prefers an exact sender-email match in the selected Zoho account; contacts are checked before Leads, and Double CRM is the fallback |
+| **Fetch new mail automatically** | Turns background fetching on or off; the interval is set by the service, not per inbox, and you can still refresh manually when it is off |
 
-Click **Save** after changing settings.
+Click **Save** after changes. **Initial sync** fetches up to 30 recent emails by default (maximum 50); changing filters does not remove already-synced email.
 
-**Initial sync** fetches up to 30 recent emails by default (maximum 50). Changing filters does not remove emails that were already synced.
+## The Drafts by Double tab
 
-## **The Drafts by Double tab**
+The Gmail channel has three tabs — **Inbox**, **Drafts by Double**, and **Sent** — each with a count.
 
-The Gmail channel has three tabs — **Inbox**, **Drafts by Double**, and **Sent** — with a count on each.
+| Field | Shows |
+| --- | --- |
+| **Recipient and subject** | A preview line from the draft body |
+| **Priority label** | **Urgent**, **Due soon**, or **Important**, plus a deadline where one was detected (Today, Tomorrow, or a date) |
+| **Status** | Usually **Ready to send** |
+| **Attachment icon** | Present when the original email had attachments |
+| **Age** | How long the draft has been waiting |
 
-In **Drafts by Double** you see every draft waiting for review, with:
+**Respond urgently** shows only urgent drafts, sorted by deadline. In **Inbox**, a thread with a waiting draft is labelled **Draft ready**.
 
-- **Recipient and subject** — a preview line from the draft body
-- **Priority label** — **Urgent**, **Due soon**, or **Important**, with a deadline where one was detected (Today, Tomorrow, or a date)
-- **Status** — usually **Ready to send**
-- **Attachment icon** — when the original email had attachments
-- **Age** — how long the draft has been waiting
+## Review a draft
 
-Use the **Respond urgently** filter to show only urgent drafts, sorted by deadline. In the **Inbox** tab, any thread that has a draft waiting is labelled **Draft ready**.
-
-## **Reviewing a draft**
-
-Click a draft to open it. The top half shows the **original email**, including its attachments. Below it, **Double's Draft Reply** shows the from/subject fields and the prepared body.
-
-If CRM context was used, a small badge tells you which source was applied — **Double CRM context applied**, **Zoho Contact context applied**, or **Zoho Lead context applied**.
-
-From here you can:
+Click a draft. The top half shows the **original email**, including attachments; **Double's Draft Reply** below shows the from/subject fields and the prepared body. A badge names any CRM source used: **Double CRM context applied**, **Zoho Contact context applied**, or **Zoho Lead context applied**.
 
 | Action | What it does |
 | --- | --- |
@@ -92,52 +75,55 @@ From here you can:
 | **Open in Gmail** | Opens the original thread in Gmail |
 | **Create draft with Double** | Appears when an email has no draft yet |
 
-## **Editing a draft**
+## Edit a draft
 
-The editor gives you a rich-text toolbar — font family, size, bold, italic, and underline — plus a live character count.
+The editor has a rich-text toolbar (font family, size, bold, italic, underline) and a live character count.
 
-Three ways to change the wording:
+| Way to change the wording | What it does |
+| --- | --- |
+| **Writing style** menu | Switches between **Double style** (the Double's configured persona) and the presets **Formal**, **Friendly**, **Concise**, **Assertive**, or **Empathetic** |
+| **Describe your change** | Takes an instruction such as "Add that I'll send the deck on Friday" (up to 1,000 characters) and applies it with **Apply** |
+| **Shorter** / **Regenerate** | One-click adjustments |
 
-- **Writing style menu** — switch between **Double style** (uses the Double's configured persona) and the presets **Formal**, **Friendly**, **Concise**, **Assertive**, or **Empathetic**.
-- **Describe your change** — type an instruction such as "Add that I'll send the deck on Friday" or "Tone down the apology" (up to 1,000 characters) and press **Apply**.
-- **Shorter / Regenerate** — quick one-click adjustments.
+**Save draft** keeps your edits and marks the draft **Edited**; **Send** moves to confirmation. A style picked in the editor applies to that draft only; the default in **Settings → Style** affects future drafts.
 
-Then choose **Save draft** to keep your edits (the draft becomes **Edited**), or **Send** to move to confirmation.
+## Writing style
 
-**Tip:** Double applies the style you pick to the draft you're editing. Changing the default in **Settings → Style** affects future drafts instead.
+**Settings → Style** sets the default for new drafts. **Double style** keeps the tone and personality configured in Persona; the five presets override tone, formality, brevity, humor, slang, and emoji for email only.
 
-## **Writing style**
+The **Custom** tab holds extra Gmail-only instructions ("Always offer two meeting times", "Never include pricing — say I'll follow up"). They affect drafts only and cannot override identity, knowledge, privacy, or safety rules.
 
-Open **Settings → Style** to set the default style for new drafts. **Double style** keeps the tone and personality configured in Persona; the five presets override tone, formality, brevity, humour, slang, and emoji for email only.
+## Send a draft
 
-The **Custom** tab holds extra Gmail-only instructions, e.g. "Always offer two meeting times" or "Never include pricing — say I'll follow up". These affect drafts only and cannot override identity, knowledge, privacy, or safety rules.
-
-## **Sending a draft**
-
-1. Press **Send** on the draft (or in the editor).
+1. Press **Send** on the draft, or in the editor.
 2. Check the confirmation dialog — it shows **To**, **Subject**, and the full draft body.
 3. Press **Cancel** to go back, or **Send email** to send.
 
-A few details worth knowing:
+| Detail | Behavior |
+| --- | --- |
+| Confirmation | Expires **10 minutes** after you request it; press **Send** again for a fresh one |
+| Thread | Replies in the original Gmail thread and keeps Gmail's thread subject, even if the subject shown in Double was edited |
+| Signature | Draft generation is instructed to sign with the **connected Gmail account's name**; check it before sending, especially after editing |
+| Inactive connection | Double stops and asks you to fix the connection instead of sending |
+| After sending | The draft moves to the **Sent** tab and the thread shows as handled |
 
-- The confirmation is time-limited — it expires **10 minutes** after you request it. If it expires, press **Send** again to get a fresh confirmation.
-- Double replies **in the original Gmail thread** and keeps Gmail's thread subject, even if the subject shown in Double was edited.
-- Draft generation is instructed to sign with the **connected Gmail account's name**. Check the signature before sending, especially after editing or rewriting.
-- If the Gmail connection is inactive or reply-sending is not configured, Double stops and asks you to fix the connection instead of sending.
-- Once sent, the draft moves to the **Sent** tab and the thread shows as handled.
+Other Gmail tools, Double HQ, and agents have their own permissions and approval behavior.
 
-## **Privacy & filters**
+## Privacy and filters
 
-Use **Settings → Filter** to narrow which mail Double fetches and prepares drafts for.
+**Settings → Filter** narrows which mail Double fetches and prepares drafts for.
 
-- **Included senders** and **included keywords** narrow analysis to specific people or topics.
-- **Blocked senders** and **blocked keywords** exclude them.
-- Built-in exclusions match terms such as one-time passwords, verification and login codes, password resets, account recovery, private keys, and card details. Matching mail is skipped for drafting.
-- Filters are not a guarantee that every sensitive email will be recognised. Add blocked senders or keywords for mail you do not want analysed, and review your connection permissions.
+| Filter | Effect |
+| --- | --- |
+| **Included senders** and **included keywords** | Narrow analysis to specific people or topics |
+| **Blocked senders** and **blocked keywords** | Exclude them |
+| Built-in exclusions | Skip mail matching terms such as one-time passwords, verification and login codes, password resets, account recovery, private keys, and card details |
 
-Check **Use CRM contact context**: Double CRM enrichment is enabled by default for new inboxes in the current setup; Zoho enrichment is a separate choice. The enrichment uses only matched contact fields such as name, company, role, industry, and tags, not internal notes, phone numbers, or raw CRM records.
+Filters are not a guarantee that every sensitive email will be recognized. Add blocked senders or keywords for mail you do not want analyzed, and review your connection permissions.
 
-## **Draft statuses**
+**Use CRM contact context** is on by default for new inboxes in the current setup; Zoho enrichment is a separate choice. Enrichment uses matched contact fields such as name, company, role, industry, and tags, not internal notes, phone numbers, or raw CRM records.
+
+## Draft statuses
 
 | Status | Meaning |
 | --- | --- |
@@ -146,31 +132,28 @@ Check **Use CRM contact context**: Double CRM enrichment is enabled by default f
 | **Sending** | Confirmed, currently being delivered |
 | **Sent** | Delivered to Gmail |
 | **Failed** | Generation or delivery failed; try again |
-| **Send unknown** | Delivery could not be confirmed — check Gmail before retrying |
+| **Send unknown** | Delivery could not be confirmed; check Gmail before retrying |
 
-## **Credits and limits**
+## Credits and limits
 
-- Draft generation and rewrites use **Double AI Credits**. Provider requests such as syncing or mirroring drafts can also use credits; check your usage rather than assuming only generation is charged.
-- Automatic preparation is bounded to **10 unread and 5 read Primary threads per sync**, with a **15-draft waiting queue** per mailbox.
-- Draft activity is briefly rate-limited to protect your account — very rapid generate/rewrite/send cycles may pause for a few minutes.
-- Drafts are private to the Double and Gmail account that created them.
+| Limit | Detail |
+| --- | --- |
+| Credits | Draft generation and rewrites use **Double AI Credits**; provider requests such as syncing or mirroring can also use credits, so check your usage |
+| Per sync | **10 unread and 5 read Primary threads** |
+| Waiting queue | **15 drafts per mailbox** |
+| Rate limit | Rapid generate, rewrite, and send cycles may pause for a few minutes |
+| Privacy | Drafts are private to the Double and Gmail account that created them |
 
-## **FAQ**
+## FAQ
 
-**Does preparing a draft send it?** No. This screen sends only after confirmation. Gmail tools, Double HQ, and agents are separate paths with their own approval rules.
+**Why didn't I get a draft, or why did one vanish?** Check the Primary category, filters, existing or discarded drafts, the automatic-draft setting, and credit or connection status; per-sync and queue limits apply, so unread mail does not guarantee a draft. For a missing draft, check the **Sent** tab and the selected account and Double: it may have been discarded, replaced by a newer reply in the thread, or trimmed from the 15-draft queue. Check Gmail before recreating it.
 
-**Why didn't I get a draft for an email?** Check the Primary category, filters, existing or discarded drafts, automatic-draft setting, and credit/connection status. Per-sync and queue limits also apply; being unread does not guarantee a draft immediately.
+**Can I change the recipient?** This flow replies to the original sender and thread. Check the recipient before confirming; use the separate compose flow for a different recipient.
 
-**Where do drafts live — Double or Gmail?** Double stores the draft and tries to mirror it into Gmail's Drafts folder. A mirror error does not remove the Double draft. Check both places before sending or retrying.
+**What happens to attachments on the original email?** They stay visible with the original message. Supported files can be read as context within size, count, and extraction limits, and not every attachment is read in full. This flow does not forward them automatically.
 
-**Can I change the recipient?** This reply flow uses the original sender and thread. Always check the recipient shown before confirming; use the separate compose flow for a different recipient.
+## Next
 
-**Why does the sent subject differ from the one I edited?**
- Gmail keeps the thread's original subject when replying. The subject in Double is for your review.
-
-**Can I use a different style for one draft without changing my default?**
- Yes. Use the **Writing style** menu inside the draft editor — it applies to that draft only.
-
-**What happens to attachments on the original email?** They remain visible with the original message. Supported files can be read as context, subject to size, count, and extraction limits; not every attachment is read successfully or in full. This reply flow does not forward the original attachments automatically.
-
-**My draft vanished — what happened?** Check the **Sent** tab and selected account/Double. A draft can also be discarded, replaced by a newer reply in the same thread, or removed when the waiting queue is trimmed to 15. Check Gmail before recreating or sending it again.
+- [Manage channels and connected accounts](/channels/channel-connections)
+- [Connect Slack and manage replies](/channels/slack)
+- [Connect Instagram messaging](/channels/instagram-messaging)

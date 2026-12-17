@@ -1,9 +1,22 @@
 ---
 title: Manage channels and connected accounts
-description: Choose which Double receives from an account and which Doubles may send.
+description: Review each Double's channels and assign which accounts receive and which Doubles may send.
 ---
 
-Open **Channels** to review your Doubles and their channels. Use the Double and channel filters to narrow the list, then open the channel you want to configure. Channels have different setup requirements; follow the selected channel's setup screen.
+Open **Channels** to see your Doubles and the channels each one uses. Filter by Double or channel, then open the channel you want to configure; each channel has its own setup screen and requirements.
+
+## Channels at a glance
+
+| Channel | What it connects | Where to set it up |
+| --- | --- | --- |
+| Gmail | A mailbox for review-only drafts | **Settings → Connections** or **Channels → Gmail** |
+| Slack | A Slack workspace for drafts and replies | **Settings → Connections** or **Channels → Slack** |
+| Google Chat (Beta) | Direct messages and spaces in a Google account | **Settings → Connections** or **Channels → Google Chat** |
+| Instagram | A professional account's direct messages | **Settings → Connect Instagram** |
+| WhatsApp Business | A WhatsApp Business Account through Meta, not a personal account | **Channels → WhatsApp Business** |
+| Website Agent | A launcher or inline conversation page on your site | **Channels → Website Agent** |
+
+Phone, Meet, WhatsApp, and built-in public surfaces have their own setup paths and are not options in the account manager described below.
 
 ## Connect and assign an account
 
@@ -14,10 +27,25 @@ Open **Channels** to review your Doubles and their channels. Use the Double and 
 5. Set **Sends as** to the Doubles allowed to send from this account.
 6. Choose **Save assignments** and wait for **Saved**. Changing the pickers alone leaves unsaved changes.
 
-Receiving and sending are separate assignments. Connecting an account does not by itself configure every reply mode or routine. Use **Channel settings** for the assigned Double's channel-specific controls. WhatsApp, Phone, Meet and built-in public surfaces have their own setup paths; they are not additional options in this account manager.
+Receiving and sending are separate assignments. Connecting an account does not configure reply modes or routines by itself; use **Channel settings** for the assigned Double's channel-specific controls.
+
+## Connection statuses
+
+| Status | Meaning or next step |
+| --- | --- |
+| **Connected** | Provider sign-in finished |
+| **Awaiting sign-in** | Finish provider sign-in, then refresh the connection |
+| **Needs attention** | Use **Connect account** to set up a new connection |
 
 ## Disconnect or recover
 
-**Disconnect** affects every Double assigned to that connection. Read the confirmation before continuing. If the app reports that provider access could not be revoked, remove that access in the provider's own account settings too.
+**Disconnect** affects every Double assigned to that connection, so read the confirmation before continuing. If the app reports that provider access could not be revoked, remove that access in the provider's own account settings too.
 
-For **Needs attention** or a disconnected account, use **Connect account** to set up a new connection. If saving fails after another change, refresh, review the latest assignments and try again. Do not repeatedly save an outdated assignment list.
+For a disconnected account, use **Connect account** to set up a new connection. If saving fails after another change, refresh, review the latest assignments and try again. Do not repeatedly save an outdated assignment list.
+
+## Next
+
+- [Install a Website Agent](/channels/website-agent)
+- [Connect Slack and manage replies](/channels/slack)
+- [Connect Instagram messaging](/channels/instagram-messaging)
+- [Review Gmail drafts](/gmail-drafts)
