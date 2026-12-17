@@ -189,7 +189,8 @@
                   "account-and-billing/credit-unit-costs",
                   "account-and-billing/buying-ai-credits",
                   "account-and-billing/conversation-credit-usage",
-                  "account-and-billing/tool-and-knowledge-credit-usage"
+                    "account-and-billing/tool-and-knowledge-credit-usage",
+                    "account-and-billing/channel-credit-usage"
                 ]
               },
               "account-and-billing/workspace-plans",
