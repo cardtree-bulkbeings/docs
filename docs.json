@@ -65,6 +65,9 @@
             "pages": [
               "command/assist-overview",
               "command/agents",
+              "command/artifacts",
+              "command/artifacts-monitoring-and-crm",
+              "command/sharing-artifacts-and-mcp",
               "command/call-lists",
               "command/needs-you-and-activity"
             ]
