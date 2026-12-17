@@ -38,28 +38,41 @@ Cached input is charged at its listed rate only where the model and usage record
 
 ## Speech and web voice
 
-Chargeable speech-to-text and voice generation use separate rates. When a rate is per minute, multiply the measured seconds by that rate and divide by 60. Voice generation can also use a character-based rate, depending on the selected voice.
+Component rates checked against the audited sheet verified 17 December 2026. Speech generation uses generated audio duration, which can differ from connected call duration.
 
-| Voice generation only | Example credits per generated minute |
-| --- | ---: |
-| Double Lite | 0.40 |
-| Double HD | 1.20 |
-| Soniox | Approximately 1.517 |
-| Gemini | 1.20 |
-| Inworld, where selected | 2.00 |
+| SKU | Service | Billing unit | Credits per unit | Scope |
+| --- | --- | --- | ---: | --- |
+| speech.stt.soniox | Conversation speech recognition | measured audio minute | 0.5 | Full measured stream, not caller speech fraction. |
+| speech.tts.lite | Double Lite voice generation | generated minute | 0.4 | Generated duration can differ from connected duration. |
+| speech.tts.hd | Double HD voice generation | generated minute | 1.2 | Product voice mapped to VoxCPM in sheet. |
+| speech.tts.soniox | Soniox voice generation | generated minute | 1.51666667 | Recurring rate shown as approximately 1.517 in Admin; verify receipt precision. |
+| speech.tts.gemini | Gemini voice generation | generated minute | 1.2 | UHQ configuration. January increase is a proposal requiring manual activation. |
+| speech.tts.inworld | Inworld voice generation | generated minute | 2 | UHQ configuration. |
+| voice.web.connection | Web/widget connection | connected minute | 0 | Fee disabled in configuration checked 17 Dec. |
 
-These configured examples describe **voice generation only**, checked on 17 December 2026. Generated speech duration is separate from listening time and total call duration. Some displayed rates are rounded; use the applied rate on your receipt for an exact reconciliation. Check [Pricing](https://thedouble.ai/pricing) or your receipt for the selection that applies to your session.
-
-**Speech-to-text:** the current configured Soniox conversation rate is **0.50 credits per measured audio minute**. Ten measured minutes use **5 credits** for speech recognition before applicable receipt rounding or minimums. Other engines and fallback paths can differ; the configured default STT fallback is **2.184 credits/minute**.
-
-Knowledge-import audio transcription is a separate meter at **0.25 credits per started minute**. Do not use the conversation STT rate for that import component.
-
-**Web and widget connection fee:** this fee is **currently disabled** in the configuration checked on 17 December 2026. Speech recognition, voice generation and AI usage can still consume credits. Opening the widget does not create a connection charge.
+Ten measured audio minutes at 0.50 credits per minute use 5 credits for Soniox conversation STT. Social-import audio is a separate 0.25-credit started-minute meter. The default STT fallback is configured at 2.184 credits per minute and may differ from a selected engine.
 
 ## Meetings and phone calls
 
-Meeting infrastructure is a separate component. A **self-hosted meeting bot** is configured at **0.20 credits per bot minute**, so 30 minutes adds **6 credits** for that component. **Recall** is a separate per-second meter, displayed at approximately **0.02778 credits per second**. Do not apply the self-hosted rate to a Recall receipt. Speech and AI charges can also apply.
+| SKU | Service | Billing unit | Credits per unit | Scope |
+| --- | --- | --- | ---: | --- |
+| phone.carrier.in | Inbound carrier | carrier billed minute | 0.3 | Carrier only. Speech and model usage separate. |
+| phone.carrier.out | Outbound carrier | carrier billed minute | 0.798 | Exact sheet value. Public presentation lens rounds to 0.80. |
+| meeting.selfhosted | Self-hosted meeting bot | bot minute | 0.2 | Infrastructure component only. |
+| meeting.recall | Recall meeting bot | bot second | 0.02778 | Rounded display rate. Receipt uses applied precision. |
 
-Workspace-funded phone calls may add a carrier component to speech and AI usage. The checked carrier components are **0.30 credits per inbound minute** and **0.798 per outbound minute**. These are carrier components, not complete call prices; failed-call charges and receipt billing increments can differ. For calls covered by a [Double Phone plan](/account-and-billing/double-phone-plans), check the included minutes for that subscription. Use the phone or meeting estimate once for the same session.
+Carrier and meeting infrastructure are components. Add applicable speech recognition, generated voice and model usage. Failed attempts and billing increments can change totals. Thirty self-hosted bot minutes use 6 credits for the bot component. Do not apply that rate to a Recall receipt.
 
-For totals, open [Pricing](https://thedouble.ai/pricing) to estimate usage and [Limits & usage](https://thedouble.ai/app/settings?setting=limits-usage) for the amount recorded.
+For a call covered by a [Double Phone plan](/account-and-billing/double-phone-plans), use its included-minute rules. The [Pricing calculator](https://thedouble.ai/pricing) shows representative session estimates. Do not add a session estimate again to its own components.
+
+## Using these rates in quotations and invoices
+
+| Purpose | Quantity and rate to use |
+| --- | --- |
+| Quote | Current component rates and explicit usage assumptions |
+| Monthly estimate | Estimated monthly usage, including each applicable component once |
+| Annual estimate | Expected usage over twelve months and the actual approved annual price or commitment |
+| Invoice | Applied rates, quantities, rounding and debits recorded on the original receipt |
+| Flat commercial offer | Its approved INR price and scope, with third-party fees stated separately |
+
+A credit is not a fixed rupee amount. A quoted INR price per conversation is a separate commercial offer, not a universal credit conversion. Use the [machine-readable SKU reference](/assets/pricing/essential-skus.json) for identifiers and units, and [Limits & usage](https://thedouble.ai/app/settings?setting=limits-usage) for actual charges. This reference is a dated mirror, not a live billing API.
