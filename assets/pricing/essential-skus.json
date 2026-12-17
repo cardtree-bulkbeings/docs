@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "verifiedAsOf": "2026-12-17",
+  "sourceWorkbook": "https://docs.google.com/spreadsheets/d/13nCycJqwOl5AJ2G7ASj76eTNhS6q0CUMKvbmYcDQdM4/edit",
+  "verification": "Audited sheet mirror and live help/public contract read this session. Authenticated Admin not re-read this session. Historical proposals excluded.",
+  "currency": "credits",
+  "conversion": "Credit charges are not provider cost. Money per credit depends on purchased plan or offer.",
+  "rows": [
+    {
+      "sku": "llm.deepseek-reasoner.input",
+      "label": "deepseek-reasoner · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 123.75,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseek-reasoner.cached",
+      "label": "deepseek-reasoner · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 123.75,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseek-reasoner.output",
+      "label": "deepseek-reasoner · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 492.75,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseek-v4-flash.input",
+      "label": "deepseek-v4-flash · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 88.125,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseek-v4-flash.cached",
+      "label": "deepseek-v4-flash · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 1.41,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseek-v4-flash.output",
+      "label": "deepseek-v4-flash · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 423,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.gemini-3.5-flash-lite.input",
+      "label": "gemini-3.5-flash-lite · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 45,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.gemini-3.5-flash-lite.cached",
+      "label": "gemini-3.5-flash-lite · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 4.5,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.gemini-3.5-flash-lite.output",
+      "label": "gemini-3.5-flash-lite · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 375,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.gemini-3.6-flash.input",
+      "label": "gemini-3.6-flash · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 112.5,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.gemini-3.6-flash.cached",
+      "label": "gemini-3.6-flash · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 11.25,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.gemini-3.6-flash.output",
+      "label": "gemini-3.6-flash · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 562.5,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.gemini-3.8-flash.input",
+      "label": "gemini-3.8-flash · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 112.5,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.gemini-3.8-flash.cached",
+      "label": "gemini-3.8-flash · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 11.25,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.gemini-3.8-flash.output",
+      "label": "gemini-3.8-flash · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 562.5,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.llama-3.1-8b-instant.input",
+      "label": "llama-3.1-8b-instant · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 7.5,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.llama-3.1-8b-instant.cached",
+      "label": "llama-3.1-8b-instant · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 7.5,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.llama-3.1-8b-instant.output",
+      "label": "llama-3.1-8b-instant · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 12,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.llama-3.3-70b-versatile.input",
+      "label": "llama-3.3-70b-versatile · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 88.5,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.llama-3.3-70b-versatile.cached",
+      "label": "llama-3.3-70b-versatile · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 88.5,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.llama-3.3-70b-versatile.output",
+      "label": "llama-3.3-70b-versatile · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 118.5,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseek-v4.1-flash.input",
+      "label": "deepseek-v4.1-flash · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 56.25,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseek-v4.1-flash.cached",
+      "label": "deepseek-v4.1-flash · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 0.9,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseek-v4.1-flash.output",
+      "label": "deepseek-v4.1-flash · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 270,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.default.input",
+      "label": "default · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 75,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.default.cached",
+      "label": "default · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 75,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.default.output",
+      "label": "default · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 150,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseekv4.1-flash-1017.input",
+      "label": "deepseekv4.1-flash-1017 · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 27.9375,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseekv4.1-flash-1017.cached",
+      "label": "deepseekv4.1-flash-1017 · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 0.405,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseekv4.1-flash-1017.output",
+      "label": "deepseekv4.1-flash-1017 · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 131.625,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseekv4.1-flash-1017-interactive.input",
+      "label": "deepseekv4.1-flash-1017-interactive · input",
+      "unit": "1M tokens",
+      "creditsPerUnit": 49.875,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseekv4.1-flash-1017-interactive.cached",
+      "label": "deepseekv4.1-flash-1017-interactive · cached",
+      "unit": "1M tokens",
+      "creditsPerUnit": 0.795,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "llm.deepseekv4.1-flash-1017-interactive.output",
+      "label": "deepseekv4.1-flash-1017-interactive · output",
+      "unit": "1M tokens",
+      "creditsPerUnit": 251.325,
+      "section": "model",
+      "rounding": "receipt",
+      "notes": "Component rate. Cached input counted once.",
+      "source": "LLM & STT Rates!A67:L77"
+    },
+    {
+      "sku": "speech.stt.soniox",
+      "label": "Conversation speech recognition",
+      "unit": "measured audio minute",
+      "creditsPerUnit": 0.5,
+      "section": "speech",
+      "rounding": "receipt",
+      "notes": "Full measured stream, not caller speech fraction.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "speech.tts.lite",
+      "label": "Double Lite voice generation",
+      "unit": "generated minute",
+      "creditsPerUnit": 0.4,
+      "section": "speech",
+      "rounding": "receipt",
+      "notes": "Generated duration can differ from connected duration.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "speech.tts.hd",
+      "label": "Double HD voice generation",
+      "unit": "generated minute",
+      "creditsPerUnit": 1.2,
+      "section": "speech",
+      "rounding": "receipt",
+      "notes": "Product voice mapped to VoxCPM in sheet.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "speech.tts.soniox",
+      "label": "Soniox voice generation",
+      "unit": "generated minute",
+      "creditsPerUnit": 1.5166666666666666,
+      "section": "speech",
+      "rounding": "receipt",
+      "notes": "Recurring rate shown as approximately 1.517 in Admin; verify receipt precision.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "speech.tts.gemini",
+      "label": "Gemini voice generation",
+      "unit": "generated minute",
+      "creditsPerUnit": 1.2,
+      "section": "speech",
+      "rounding": "receipt",
+      "notes": "UHQ configuration. January increase is a proposal requiring manual activation.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "speech.tts.inworld",
+      "label": "Inworld voice generation",
+      "unit": "generated minute",
+      "creditsPerUnit": 2,
+      "section": "speech",
+      "rounding": "receipt",
+      "notes": "UHQ configuration.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "voice.web.connection",
+      "label": "Web/widget connection",
+      "unit": "connected minute",
+      "creditsPerUnit": 0,
+      "section": "connection",
+      "rounding": "receipt",
+      "notes": "Fee disabled in configuration checked 17 Dec.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "phone.carrier.in",
+      "label": "Inbound carrier",
+      "unit": "carrier billed minute",
+      "creditsPerUnit": 0.3,
+      "section": "carrier",
+      "rounding": "receipt",
+      "notes": "Carrier only. Speech and model usage separate.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "phone.carrier.out",
+      "label": "Outbound carrier",
+      "unit": "carrier billed minute",
+      "creditsPerUnit": 0.798,
+      "section": "carrier",
+      "rounding": "receipt",
+      "notes": "Exact sheet value. Public presentation lens rounds to 0.80.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "meeting.selfhosted",
+      "label": "Self-hosted meeting bot",
+      "unit": "bot minute",
+      "creditsPerUnit": 0.2,
+      "section": "meeting",
+      "rounding": "receipt",
+      "notes": "Infrastructure component only.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "meeting.recall",
+      "label": "Recall meeting bot",
+      "unit": "bot second",
+      "creditsPerUnit": 0.02778,
+      "section": "meeting",
+      "rounding": "receipt",
+      "notes": "Rounded display rate. Receipt uses applied precision.",
+      "source": "TTS Pricing!A18:J38"
+    },
+    {
+      "sku": "tool.execute",
+      "label": "Composio execution",
+      "unit": "executed call",
+      "creditsPerUnit": 0.25,
+      "section": "tools",
+      "rounding": "receipt",
+      "notes": "Across configured authentication modes. Model tokens separate.",
+      "source": "Tools & Composio!A1:H64"
+    },
+    {
+      "sku": "tool.event",
+      "label": "Composio trigger",
+      "unit": "delivered event",
+      "creditsPerUnit": 0.25,
+      "section": "tools",
+      "rounding": "receipt",
+      "notes": "Per delivered event, not each poll.",
+      "source": "Tools & Composio!A1:H64"
+    },
+    {
+      "sku": "tool.generic",
+      "label": "Generic model tool surcharge",
+      "unit": "tool invocation",
+      "creditsPerUnit": 0,
+      "section": "tools",
+      "rounding": "receipt",
+      "notes": "Composio execution and model tokens remain separate.",
+      "source": "Tools & Composio!A1:H64"
+    },
+    {
+      "sku": "knowledge.website",
+      "label": "Website",
+      "unit": "page",
+      "creditsPerUnit": 0.51,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Import estimate determines billable quantity.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.pdf",
+      "label": "PDF",
+      "unit": "page",
+      "creditsPerUnit": 0.61,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Per page, not per file.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.image",
+      "label": "Image processing",
+      "unit": "page",
+      "creditsPerUnit": 0.61,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Admin page unit. Do not assume one image always equals one page.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.document",
+      "label": "Document upload",
+      "unit": "upload",
+      "creditsPerUnit": 0.3,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Processing and source limits separate.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.csv",
+      "label": "CSV upload",
+      "unit": "upload",
+      "creditsPerUnit": 0.3,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Processing and source limits separate.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.text",
+      "label": "Text file upload",
+      "unit": "upload",
+      "creditsPerUnit": 0.3,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Processing and source limits separate.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.linkedinProfile",
+      "label": "LinkedIn profile",
+      "unit": "profile",
+      "creditsPerUnit": 6,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Profile and post imports are separate meters.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.linkedinPost",
+      "label": "LinkedIn post",
+      "unit": "post",
+      "creditsPerUnit": 0.65,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Public lens 65 credits per 100 posts. No implied minimum bundle.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.x",
+      "label": "X post",
+      "unit": "post",
+      "creditsPerUnit": 0.33,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Additional audio transcription can apply.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.instagram",
+      "label": "Instagram post",
+      "unit": "post",
+      "creditsPerUnit": 0.55,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Additional audio transcription can apply.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.tiktok",
+      "label": "TikTok post",
+      "unit": "post",
+      "creditsPerUnit": 0.65,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Additional audio transcription can apply.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.socialOther",
+      "label": "Other social post",
+      "unit": "post",
+      "creditsPerUnit": 0.65,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Additional audio transcription can apply.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.youtube",
+      "label": "YouTube import",
+      "unit": "video",
+      "creditsPerUnit": 1.8,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Transcript generation may create additional charges.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.audio",
+      "label": "Social import transcription",
+      "unit": "started audio minute",
+      "creditsPerUnit": 0.25,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Use ceil(seconds/60) for each billable audio item.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.substack",
+      "label": "Substack",
+      "unit": "article",
+      "creditsPerUnit": 0,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Zero source charge does not remove limits.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.pasted",
+      "label": "Pasted text",
+      "unit": "source",
+      "creditsPerUnit": 0,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Zero source charge does not remove limits.",
+      "source": "KB Rates!A6:L39"
+    },
+    {
+      "sku": "knowledge.ai",
+      "label": "AI-generated source",
+      "unit": "source",
+      "creditsPerUnit": 0,
+      "section": "knowledge",
+      "rounding": "receipt",
+      "notes": "Other model work may still be charged.",
+      "source": "KB Rates!A6:L39"
+    }
+  ]
+}

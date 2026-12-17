@@ -6,21 +6,38 @@ feature_id: earnings-billing
 
 ## Tool actions
 
-The configured Composio rate is **0.25 credits per executed tool call** or **0.25 credits per delivered trigger event**, across the configured authentication modes, checked on **17 December 2026**. AI reasoning is billed separately. Multi-step work can execute more than one tool call. Check the recorded components in [Limits & usage](https://thedouble.ai/app/settings?setting=limits-usage).
+Configured rates mirrored from the audited workbook and checked help content, verified 17 December 2026. Each row is one billing component. AI tokens remain separate.
+
+| SKU | Service | Billing unit | Credits per unit | Scope |
+| --- | --- | --- | ---: | --- |
+| tool.execute | Composio execution | executed call | 0.25 | Across configured authentication modes. Model tokens separate. |
+| tool.event | Composio trigger | delivered event | 0.25 | Per delivered event, not each poll. |
+| tool.generic | Generic model tool surcharge | tool invocation | 0 | Composio execution and model tokens remain separate. |
 
 ## Knowledge imports
 
-Use the unit shown in the import estimate. For example, ten PDF pages at **0.61 credits per page** use **6.1 credits** for PDF processing. If the quote is per batch, multiply by the number of batches.
+| SKU | Service | Billing unit | Credits per unit | Scope |
+| --- | --- | --- | ---: | --- |
+| knowledge.website | Website | page | 0.51 | Import estimate determines billable quantity. |
+| knowledge.pdf | PDF | page | 0.61 | Per page, not per file. |
+| knowledge.image | Image processing | page | 0.61 | Admin page unit. Do not assume one image always equals one page. |
+| knowledge.document | Document upload | upload | 0.3 | Processing and source limits separate. |
+| knowledge.csv | CSV upload | upload | 0.3 | Processing and source limits separate. |
+| knowledge.text | Text file upload | upload | 0.3 | Processing and source limits separate. |
+| knowledge.linkedinProfile | LinkedIn profile | profile | 6 | Profile and post imports are separate meters. |
+| knowledge.linkedinPost | LinkedIn post | post | 0.65 | Public lens 65 credits per 100 posts. No implied minimum bundle. |
+| knowledge.x | X post | post | 0.33 | Additional audio transcription can apply. |
+| knowledge.instagram | Instagram post | post | 0.55 | Additional audio transcription can apply. |
+| knowledge.tiktok | TikTok post | post | 0.65 | Additional audio transcription can apply. |
+| knowledge.socialOther | Other social post | post | 0.65 | Additional audio transcription can apply. |
+| knowledge.youtube | YouTube import | video | 1.8 | Transcript generation may create additional charges. |
+| knowledge.audio | Social import transcription | started audio minute | 0.25 | Use ceil(seconds/60) for each billable audio item. |
+| knowledge.substack | Substack | article | 0 | Zero source charge does not remove limits. |
+| knowledge.pasted | Pasted text | source | 0 | Zero source charge does not remove limits. |
+| knowledge.ai | AI-generated source | source | 0 | Other model work may still be charged. |
 
-The configured import rates below were checked on **17 December 2026**. Use the current import estimate for the price and unit that apply to your account.
+Ten PDF pages at 0.61 credits per page use 6.1 credits for the PDF component. Three imported audio items of 10, 10 and 70 seconds use four started minutes, or 1 credit, where this transcription meter applies.
 
-- **Website pages:** **0.51 credits/page**.
-- **PDF and image processing:** **0.61 credits/page** for each listed source type.
-- **Document, CSV and text-file uploads:** **0.30 credits/upload** for each listed source type.
-- **LinkedIn profiles:** **6 credits/profile**. The LinkedIn post lens shows **65 credits/100 posts**, or 0.65/post at that quantity; do not treat 65 as the price of each post or as proof of an unconditional minimum bundle charge.
-- **Social posts:** X **0.33 credits/post**; Instagram **0.55**; TikTok **0.65**; other social **0.65**.
-- **YouTube imports:** **1.80 credits/video**, with any additional applicable transcription separate.
-- **Social audio transcription:** **0.25 credits per started audio minute** where this import meter applies. This is separate from conversation speech-to-text.
-- **Substack articles, pasted-text sources and AI-generated sources:** the checked published source rate is **0 credits**. This does not remove source limits or promise that all related AI/import work is free forever.
+The import estimate and receipt determine the billable quantity. Repeat imports can create new charges. Source limits, model work and additional transcription remain separate. Zero source charges do not remove limits.
 
-Content limits and processing charges are separate. Importing the same source again can create new usage, and additional audio transcription can be billed separately.
+See the [machine-readable component reference](/assets/pricing/essential-skus.json). Credits are not rupees or provider costs. The monetary value depends on the plan or approved offer. An invoice must preserve the rate and quantity originally recorded on its ledger receipt.
