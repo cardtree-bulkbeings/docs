@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "verifiedAsOf": "2026-12-17",
+  "status": "Channel assembly guide, not a new billing tariff",
+  "channels": [
+    {
+      "id": "doubleChat",
+      "label": "Double chat",
+      "components": [
+        "AI tokens",
+        "Tool executions, when used"
+      ],
+      "note": "No universal credit rate per visible reply."
+    },
+    {
+      "id": "websiteChat",
+      "label": "Website agent · Text",
+      "components": [
+        "AI tokens",
+        "Tool executions, when used"
+      ],
+      "note": "No new widget-open or text-connection fee in the audited configuration."
+    },
+    {
+      "id": "websiteVoice",
+      "label": "Website agent · Voice",
+      "components": [
+        "AI tokens",
+        "Measured STT minutes",
+        "Generated TTS minutes",
+        "Web connection, currently disabled"
+      ],
+      "note": "Listening, generated speech and connected duration can differ."
+    },
+    {
+      "id": "phoneIn",
+      "label": "Phone agent · Inbound",
+      "components": [
+        "Inbound carrier",
+        "AI tokens",
+        "STT",
+        "TTS"
+      ],
+      "note": "Check plan-funded allowances, billed increments, number rental and failed legs separately."
+    },
+    {
+      "id": "phoneOut",
+      "label": "Phone agent · Outbound",
+      "components": [
+        "Outbound carrier",
+        "AI tokens",
+        "STT",
+        "TTS"
+      ],
+      "note": "Connected calls and attempts must be separate. Carrier time can round per call."
+    },
+    {
+      "id": "meetingSelfhosted",
+      "label": "Meeting agent · Self-hosted",
+      "components": [
+        "Bot minutes",
+        "STT",
+        "AI tokens",
+        "TTS when speaking",
+        "Tool executions"
+      ],
+      "note": "Quiet mode can still incur bot, listening and AI usage."
+    },
+    {
+      "id": "meetingRecall",
+      "label": "Meeting agent · Recall",
+      "components": [
+        "Recall bot seconds",
+        "STT",
+        "AI tokens",
+        "TTS when speaking",
+        "Tool executions"
+      ],
+      "note": "Use Recall instead of the self-hosted bot fee for the same provider leg."
+    },
+    {
+      "id": "instagramDM",
+      "label": "Instagram agent · Direct messages",
+      "components": [
+        "AI draft/reply usage",
+        "Audio or media processing when used",
+        "Tools when used",
+        "Confirmed provider fees"
+      ],
+      "note": "Instagram post-import SKU is not a DM SKU. This code inspection did not verify end-to-end DM ledger coverage. No WhatsApp rate is applied."
+    },
+    {
+      "id": "whatsappBusiness",
+      "label": "WhatsApp Business agent",
+      "components": [
+        "AI usage",
+        "Delivered outbound messages by category and recipient market",
+        "Tools and media processing",
+        "BSP fees"
+      ],
+      "note": "Conversation is our commercial unit. Meta fees use delivered messages. See the message sequence calculator."
+    },
+    {
+      "id": "emailAgent",
+      "label": "Email agent",
+      "components": [
+        "AI tokens",
+        "Email/tool actions when actually metered",
+        "Provider fees"
+      ],
+      "note": "A single task can use multiple tools. Avoid counting the same provider execution twice."
+    }
+  ]
+}
