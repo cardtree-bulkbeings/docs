@@ -1,19 +1,11 @@
 ---
-title: "Tools Overview"
+title: "Tools overview"
+description: "Connect the apps your Double can act in, decide which Doubles can use each tool, and manage accounts and MCP servers."
 ---
 
-**Tools** are the apps your Double can act in — Gmail, Google Calendar, Google Sheets, Salesforce, Zoho CRM, and any MCP server you connect. Shopify is coming soon. You connect an app once for your workspace, then decide which Doubles may use it and what it is allowed to do.
+**Tools** are the apps your Double can act in: Gmail, Google Calendar, Google Sheets, Salesforce, Zoho CRM, and any MCP server you connect. Connect an app once for your workspace, then choose which Doubles may use it and what each one can do. Shopify is coming soon.
 
 **Where to find it:** [Library → Tools](https://thedouble.ai/app/actions/tools) for your whole workspace, or open a Double → **Configure → Tools** for that Double.
-
-## How Tools work
-
-- **A tool** is an app, such as Gmail.
-- **An account** is a specific login for that tool. You can connect several accounts to one tool.
-- **An action** is one thing the Double can do, such as *Send email* or *Create event*.
-- **A permission** decides who can trigger an action and whether it needs your approval.
-
-Tools are connected once for the workspace. Review **Available to** before using one: a tool with no saved Double selection defaults to **All Doubles**. Action audience and provider permissions still apply.
 
 ## Connect a tool
 
@@ -25,7 +17,20 @@ Tools are connected once for the workspace. Review **Available to** before using
 
 Once connected, the app moves to **Connected tools**.
 
-The page is split into:
+## How Tools work
+
+| Term | What it means |
+| --- | --- |
+| **Tool** | An app, such as Gmail |
+| **Account** | A specific login for that tool; you can connect several accounts to one tool |
+| **Action** | One thing the Double can do, such as *Send email* or *Create event* |
+| **Permission** | Who can trigger an action and whether it needs your approval |
+
+Tools are connected once for the workspace. Review **Available to** before using one: a tool with no saved Double selection defaults to **All Doubles**. Action audience and provider permissions still apply.
+
+A skill describes *what* to do; a tool provides the *ability* to do it.
+
+## Tools page sections
 
 | Section | What it shows |
 | --- | --- |
@@ -35,14 +40,14 @@ The page is split into:
 
 Use the **All**, **Productivity**, **CRM**, and **Communication** filters to narrow the catalog. **Request New Tools** lets you ask for an app that isn't listed.
 
-## The tool catalog
+## Tool catalog
 
 | Tool | What it does | Notes |
 | --- | --- | --- |
 | **Gmail** | Send, read, and manage email | Read, write, and destructive actions |
 | **Google Calendar** | Check availability and manage meetings | Read, write, and destructive actions |
 | **Google Sheets** | Read and update spreadsheet data | Spreadsheet access can be limited |
-| **Shopify** | Coming soon | Turned off for now while we build a better version |
+| **Shopify** | Coming soon | Turned off while we build a better version; showing your store's products to visitors comes with it |
 | **Salesforce** | Manage leads, opportunities, and accounts | Approved action set |
 | **Zoho CRM** | Manage leads, contacts, and deals | Read, write, and destructive actions |
 
@@ -50,18 +55,13 @@ Use the **All**, **Productivity**, **CRM**, and **Communication** filters to nar
 
 ### From the global Tools page
 
-Each connected tool card shows who can use it:
-
-- **All Doubles**
-- **No Doubles**
-- A specific Double name
-- **N Doubles**
+Each connected tool card shows who can use it: **All Doubles**, **No Doubles**, a specific Double name, or **N Doubles**.
 
 Open the tool's **Manage** drawer and use **Available to** to choose Doubles. Saving applies to every action in that tool.
 
 ### From a Double's Tools page
 
-Open **Double → Configure → Tools**. Each app has a **Use with** switch labelled with the Double's name. Turn it on to let that Double use the app.
+Open **Double → Configure → Tools**. Each app has a **Use with** switch labeled with the Double's name. Turn it on to let that Double use the app.
 
 If a Double has no access, the card is dimmed and the Double cannot run any action from that tool.
 
@@ -69,14 +69,23 @@ If a Double has no access, the card is dimmed and the Double cannot run any acti
 
 Open **Manage** on a connected tool to see its accounts.
 
-- **Add account** connects another login — for example, a second Gmail mailbox.
-- **Rename** gives an account a clear label.
-- **Make default** sets the fallback account for reads when no account is named. For changes, name the account you intend to use; Double HQ may ask you to choose.
-- You can connect up to **5 accounts per app**.
+| Account action | What it does |
+| --- | --- |
+| **Add account** | Connects another login, such as a second Gmail mailbox |
+| **Rename** | Gives an account a clear label |
+| **Make default** | Sets the fallback account for reads when no account is named |
 
-**Check the selected account before changing permissions.** Gmail, Google Calendar, and Google Sheets save action permissions per account. Salesforce and Zoho CRM use shared app-level rules. Click **Save changes** and wait for **Saved.** Zoho action changes save as you make them.
+You can connect up to **5 accounts per app**. For changes, name the account you intend to use; Double HQ may ask you to choose.
 
-**Note:** Your rules are enforced by Double whenever a tool action runs. The connected app still applies its own permissions on top.
+Check the selected account before changing permissions:
+
+| Tool | Permission rules | Saving |
+| --- | --- | --- |
+| **Gmail**, **Google Calendar**, **Google Sheets** | Per account | Click **Save changes** and wait for **Saved.** |
+| **Salesforce** | Shared app-level rules | Click **Save changes** and wait for **Saved.** |
+| **Zoho CRM** | Shared app-level rules | Changes save as you make them |
+
+<Note>Double enforces your rules whenever a tool action runs. The connected app still applies its own permissions on top.</Note>
 
 ## MCP servers
 
@@ -84,14 +93,14 @@ MCP (Model Context Protocol) servers let you connect tools that aren't in the bu
 
 1. Open the **MCP servers** section.
 2. Click to add a server and enter its **Server URL**.
-3. Choose the authentication method — **Sign-in**, **Bearer token**, or **API key**.
+3. Choose the authentication method: **Sign-in**, **Bearer token**, or **API key**.
 4. Save.
 
 New MCP tools require review or approval before use. Choose a review setting **for each tool**, not for the whole server:
 
 | Review option | What it means |
 | --- | --- |
-| **Not reviewed: ask first** | The default — every call needs approval |
+| **Not reviewed: ask first** | The default; every call needs approval |
 | **Only reads: run freely** | Mark this tool as read-only so it can run without asking |
 | **Changes things: always ask** | Treat this tool as a change requiring approval |
 | **Off** | Disable this tool |
@@ -104,18 +113,16 @@ This connects an external server to Double. Connecting another AI app **to Doubl
 
 For Google Sheets, choose how much your Double can reach:
 
-- **Selected only** — add spreadsheet URLs or IDs to this account's allowed list.
-- **All spreadsheets** — use a spreadsheet by URL or ID if the connected Google account can open it; this does not automatically list all its files.
+| Mode | What it allows |
+| --- | --- |
+| **Selected only** | Add spreadsheet URLs or IDs to this account's allowed list |
+| **All spreadsheets** | Use a spreadsheet by URL or ID if the connected Google account can open it; this does not list all its files |
 
-Action permissions still apply in either mode, including any spreadsheet search action. Use **Selected only** if you want tight control, then **Save changes**.
-
-### Shopify products for visitors
-
-**Shopify is coming soon.** We've turned it off for now while we build a better version, so it can't be connected yet. Showing your store's products to visitors will come with it.
+Action permissions still apply in both modes, including any spreadsheet search action. Use **Selected only** for tight control, then click **Save changes**.
 
 ## Connections
 
-The bottom of the Manage drawer shows what uses the tool:
+The bottom of the **Manage** drawer shows what uses the tool:
 
 - **Skills** that reference it
 - **Agents** that use it
@@ -123,26 +130,25 @@ The bottom of the Manage drawer shows what uses the tool:
 
 ## What to know
 
-- Check **Available to** after connecting. Do not assume the tool is restricted to one Double unless you have saved that selection.
-- A disconnected or expired account cannot run actions; reconnect it from **Manage accounts**.
-- If an action is not permitted, the Double cannot run it even if the tool is connected.
-- Destructive actions such as deleting email or cancelling events are locked by default.
-- Some tools need extra permissions. If a connection is missing one, Double asks you to disconnect and connect again.
-- Tools are separate from Skills: a skill describes *what* to do, a tool provides the *ability* to do it.
+| Topic | What to know |
+| --- | --- |
+| **Available to** | Check it after connecting. Do not assume the tool is restricted to one Double unless you saved that selection |
+| **Disconnected accounts** | A disconnected or expired account cannot run actions; reconnect it from **Manage accounts** |
+| **Blocked actions** | If an action is not permitted, the Double cannot run it even if the tool is connected |
+| **Destructive actions** | Deleting email, canceling events, and similar actions are locked by default |
+| **Extra permissions** | Some tools need extra permissions. If a connection is missing one, Double asks you to disconnect and connect again |
 
 ## Troubleshooting
 
-**My tool shows "Reconnect needed".** Open **Manage accounts** and sign in again.
-
-**A Double can't use a tool.** Check both the tool's **Available to** list and the **Use with** switch on the Double's Tools page.
-
-**An action is missing.** Some apps expose only approved actions. Check the action list in the tool's permission panel.
-
-**I can't add another account.** Each app is limited to five accounts.
-
-**My spreadsheet isn't available.** Check the selected Google account, its access to the file, the spreadsheet URL or ID, and the action permissions. In **Selected only**, add the spreadsheet and save.
+| Problem | Fix |
+| --- | --- |
+| My tool shows "Reconnect needed" | Open **Manage accounts** and sign in again |
+| A Double can't use a tool | Check both the tool's **Available to** list and the **Use with** switch on the Double's Tools page |
+| An action is missing | Some apps expose only approved actions. Check the action list in the tool's permission panel |
+| I can't add another account | Each app is limited to five accounts |
+| My spreadsheet isn't available | Check the selected Google account, its access to the file, the spreadsheet URL or ID, and the action permissions. In **Selected only**, add the spreadsheet and save |
 
 **Next steps:**
 
-- [Action Permissions](/actions/tools/action-permissions)
-- [Skills Overview](/actions/skills/skills-overview)
+- [Action permissions](/actions/tools/action-permissions)
+- [Skills overview](/actions/skills/skills-overview)
