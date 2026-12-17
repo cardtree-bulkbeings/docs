@@ -66,6 +66,7 @@
               "command/assist-overview",
               "command/agents",
               "command/artifacts",
+              "command/ai-governance",
               "command/artifacts-monitoring-and-crm",
               "command/sharing-artifacts-and-mcp",
               "command/call-lists",
