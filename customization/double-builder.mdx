@@ -1,28 +1,38 @@
 ---
 title: Customize your Double Chat page
-description: Use the owner builder's Identity, Interaction and Style controls.
+description: Use the owner builder's Identity, Interaction, and Style controls to shape the public conversation page.
 ---
 
-Open your Double's **Double Chat** channel while signed in with editing access. The owner builder opens under `/app/channels/double-chat/` followed by the Double's handle. Visitors see the conversation page without these owner editing controls.
+Your Double Chat page is the public conversation page for a Double. Sign in with editing access and open the **Double Chat** channel to use the owner builder. Visitors see the same page without these editing controls.
 
-## Identity
+## Open the builder
 
-Open an identity editing control to adjust **Side Identity** or **Center Identity**, including the available bio, avatar and contact/social presentation controls. Review which information is visible. When **Sync avatar to card** is offered, consider the effect on the Card before enabling it.
+1. Sign in with editing access to the Double.
+2. Open the Double's **Double Chat** channel. The owner builder loads under `/app/channels/double-chat/` followed by the Double's handle.
+3. Pick **Identity**, **Interaction**, or **Style**, make your changes, then review the public page on desktop and mobile.
 
-Identity describes the profile people see. It does not replace Persona instructions or import the content of a linked website into Knowledge.
+## What each panel controls
 
-## Interaction
+| Panel | Controls |
+| --- | --- |
+| **Identity** | **Side Identity** and **Center Identity**: bio, avatar, and contact/social presentation. Where **Sync avatar to card** is offered, it copies the avatar to the Card |
+| **Interaction** | **Get Started** for the starter section title and prompts/actions visitors can select, **Greetings** for the welcome content, and **Chat** for composer and button presentation |
+| **Style** | **System**, **Light**, or **Dark** appearance, panel styling, brand colors, backgrounds, fonts, plus identity, welcome text, message, composer, and action colors |
 
-The **Interaction** panel contains **Get Started**, **Greetings** and **Chat** sections. Use Get Started for the starter section title and prompts/actions visitors can select. Use Greetings for the welcome content, and Chat for the available composer or button presentation controls.
+Keep these limits in mind:
 
-Configure the underlying capability as well as its presentation. A starter prompt or visible action does not create a missing tool connection or authorize an operation.
-
-## Style
-
-Use **Style** to select **System**, **Light** or **Dark** appearance, panel styling, brand colors, backgrounds and fonts. Additional controls cover identity, welcome text, messages, composer and action colors. Check text contrast in the appearance modes you expect visitors to use.
+- Identity describes the profile people see. It does not replace Persona instructions or import the content of a linked website into Knowledge.
+- A starter prompt or visible action does not create a missing tool connection or authorize an operation. Configure the underlying capability, not only its presentation.
+- Check text contrast in the appearance modes you expect visitors to use.
 
 ## Save and review
 
-The current owner builder saves design changes automatically. Let saving finish, then reopen or reload the public page to check persistence. Do not treat closing a panel as a universal discard action or assume every visible preview has already saved.
+Design changes save automatically. Let saving finish, then reopen or reload the public page to confirm they persisted. Closing a panel is not a universal discard action, and a visible preview may not have saved yet.
 
-Review the public page on desktop and mobile. Test conversations can use the live Double and consume credits. If editing controls are missing, check the account, owner access and builder route; the public visitor page is a different surface.
+Test conversations can use the live Double and consume credits. If editing controls are missing, check the account, owner access, and builder route; the public visitor page is a different surface.
+
+## Related
+
+- [Customize the Double widget on your Card](/customization/double-widget)
+- [Manage Double Chat sharing and visibility](/customization/double-chat-settings)
+- [Appearance, skins, and brand customization](/customization/appearance-skins-brand-customization)
