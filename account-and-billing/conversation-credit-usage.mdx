@@ -4,6 +4,8 @@ description: "Calculate credit usage for text replies, voice, web connections, m
 feature_id: earnings-billing
 ---
 
+Conversation credits come from model tokens, speech and carrier components. Use the rates below to build an estimate, then check the receipt for the applied amounts.
+
 ## AI replies: model tokens
 
 AI usage depends on the model and the input and output it processes. Input includes more than the visitor's latest sentence: instructions, conversation context, retrieved knowledge and tool results can contribute. A token is a piece of text, not necessarily a whole word.
@@ -12,13 +14,11 @@ Where the displayed rate is per million tokens:
 
 **Credits = (uncached input tokens × input rate + eligible cached input tokens × cached-input rate + output tokens × output rate) ÷ 1,000,000.**
 
-Do not count cached tokens again as uncached input. Only use a separate cached rate where the model and usage record support it. One visible reply can involve more than one model call; a fixed "credits per message" estimate is not a universal charge.
-
-AI token charges can round to two decimal places and have a 0.1-credit minimum per rated turn. Check the receipt for the applied amount.
+Do not count cached tokens again as uncached input. Only use a separate cached rate where the model and usage record support it. One visible reply can involve more than one model call; a fixed "credits per message" estimate is not a universal charge. AI token charges can round to two decimal places and have a 0.1-credit minimum per rated turn. Check the receipt for the applied amount.
 
 ### Current model-rate reference
 
-The configured rates below were checked on **17 December 2026**. All three columns are **credits per one million tokens**. Use the model recorded on your receipt; an available rate does not mean every reply uses that model.
+The configured rates below were checked on **17 December 2026**. All three rate columns are **credits per one million tokens**. Use the model recorded on your receipt; an available rate does not mean every reply uses that model.
 
 | Model | Uncached input | Cached input | Output |
 | --- | ---: | ---: | ---: |
@@ -40,28 +40,30 @@ Cached input is charged at its listed rate only where the model and usage record
 
 Component rates checked against the audited sheet verified 17 December 2026. Speech generation uses generated audio duration, which can differ from connected call duration.
 
-| SKU | Service | Billing unit | Credits per unit | Scope |
-| --- | --- | --- | ---: | --- |
-| speech.stt.soniox | Conversation speech recognition | measured audio minute | 0.5 | Full measured stream, not caller speech fraction. |
-| speech.tts.lite | Double Lite voice generation | generated minute | 0.4 | Generated duration can differ from connected duration. |
-| speech.tts.hd | Double HD voice generation | generated minute | 1.2 | Product voice mapped to VoxCPM in sheet. |
-| speech.tts.soniox | Soniox voice generation | generated minute | 1.51666667 | Recurring rate shown as approximately 1.517 in Admin; verify receipt precision. |
-| speech.tts.gemini | Gemini voice generation | generated minute | 1.2 | UHQ configuration. January increase is a proposal requiring manual activation. |
-| speech.tts.inworld | Inworld voice generation | generated minute | 2 | UHQ configuration. |
-| voice.web.connection | Web/widget connection | connected minute | 0 | Fee disabled in configuration checked 17 Dec. |
+| SKU | Service | Credits per unit | Scope |
+| --- | --- | --- | --- |
+| speech.stt.soniox | Conversation speech recognition | 0.5 per measured audio minute | Full measured stream, not caller speech fraction. |
+| speech.tts.lite | Double Lite voice generation | 0.4 per generated minute | Generated duration can differ from connected duration. |
+| speech.tts.hd | Double HD voice generation | 1.2 per generated minute | Product voice mapped to VoxCPM in sheet. |
+| speech.tts.soniox | Soniox voice generation | 1.51666667 per generated minute | Recurring rate shown as approximately 1.517 in Admin; verify receipt precision. |
+| speech.tts.gemini | Gemini voice generation | 1.2 per generated minute | UHQ configuration. January increase is a proposal requiring manual activation. |
+| speech.tts.inworld | Inworld voice generation | 2 per generated minute | UHQ configuration. |
+| voice.web.connection | Web/widget connection | 0 per connected minute | Fee disabled in configuration checked 17 Dec. |
 
 Ten measured audio minutes at 0.50 credits per minute use 5 credits for Soniox conversation STT. Social-import audio is a separate 0.25-credit started-minute meter. The default STT fallback is configured at 2.184 credits per minute and may differ from a selected engine.
 
 ## Meetings and phone calls
 
-| SKU | Service | Billing unit | Credits per unit | Scope |
-| --- | --- | --- | ---: | --- |
-| phone.carrier.in | Inbound carrier | carrier billed minute | 0.3 | Carrier only. Speech and model usage separate. |
-| phone.carrier.out | Outbound carrier | carrier billed minute | 0.798 | Exact sheet value. Public presentation lens rounds to 0.80. |
-| meeting.selfhosted | Self-hosted meeting bot | bot minute | 0.2 | Infrastructure component only. |
-| meeting.recall | Recall meeting bot | bot second | 0.02778 | Rounded display rate. Receipt uses applied precision. |
+Carrier and meeting infrastructure are components. Add applicable speech recognition, generated voice and model usage. Failed attempts and billing increments can change totals.
 
-Carrier and meeting infrastructure are components. Add applicable speech recognition, generated voice and model usage. Failed attempts and billing increments can change totals. Thirty self-hosted bot minutes use 6 credits for the bot component. Do not apply that rate to a Recall receipt.
+| SKU | Service | Credits per unit | Scope |
+| --- | --- | --- | --- |
+| phone.carrier.in | Inbound carrier | 0.3 per carrier billed minute | Carrier only. Speech and model usage separate. |
+| phone.carrier.out | Outbound carrier | 0.798 per carrier billed minute | Exact sheet value. Public presentation lens rounds to 0.80. |
+| meeting.selfhosted | Self-hosted meeting bot | 0.2 per bot minute | Infrastructure component only. |
+| meeting.recall | Recall meeting bot | 0.02778 per bot second | Rounded display rate. Receipt uses applied precision. |
+
+Thirty self-hosted bot minutes use 6 credits for the bot component. Do not apply that rate to a Recall receipt.
 
 For a call covered by a [Double Phone plan](/account-and-billing/double-phone-plans), use its included-minute rules. The [Pricing calculator](https://thedouble.ai/pricing) shows representative session estimates. Do not add a session estimate again to its own components.
 
@@ -76,3 +78,10 @@ For a call covered by a [Double Phone plan](/account-and-billing/double-phone-pl
 | Flat commercial offer | Its approved INR price and scope, with third-party fees stated separately |
 
 A credit is not a fixed rupee amount. A quoted INR price per conversation is a separate commercial offer, not a universal credit conversion. Use the [machine-readable SKU reference](/assets/pricing/essential-skus.json) for identifiers and units, and [Limits & usage](https://thedouble.ai/app/settings?setting=limits-usage) for actual charges. This reference is a dated mirror, not a live billing API.
+
+**Related:**
+
+- [How Double AI Credits work](/account-and-billing/how-double-ai-credits-work)
+- [Credit unit costs and usage calculations](/account-and-billing/credit-unit-costs)
+- [Credit usage by channel](/account-and-billing/channel-credit-usage)
+- [Double Phone plans](/account-and-billing/double-phone-plans)
