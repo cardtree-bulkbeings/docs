@@ -1,0 +1,71 @@
+---
+title: "WhatsApp campaigns"
+description: "Send one approved WhatsApp Business template to a list of people from Double HQ, track each send and stop a campaign."
+---
+
+A **WhatsApp campaign** sends one approved WhatsApp Business template from your Double's number to a list of people. Start it from a [Double HQ](/hq/overview) chat and approve it once; Double HQ sends the messages in the background.
+
+## Before you start
+
+| Requirement | Details |
+| --- | --- |
+| WhatsApp Business | The Double must have [WhatsApp Business connected](/channels/whatsapp/connecting-whatsapp-business), with at least one Meta-approved template |
+| Template | An approved template can be sent from the Double's number. It can have up to 10 `{{n}}` body variables; give exactly as many values as the template has |
+| People | Either up to 25 people typed in the chat, or an attached CSV or Excel file with up to 5,000 people. Use one, not both |
+| List file columns | A column with each person's WhatsApp number, including country code, and optionally a name column. Invalid, repeated or numberless rows are skipped and counted back to you |
+| Consent | Approving the campaign confirms each person agreed to receive WhatsApp messages from you. Only message people who opted in |
+| Charges | Meta messaging charges may apply. See [Message templates](/channels/whatsapp/message-templates) for template and plan limits |
+
+## Start a campaign
+
+1. Open [Double HQ](https://thedouble.ai/app/hq) and open a chat.
+2. Describe the send: the template, the people and what fills each variable. For example:
+   > Send the workshop_reminder template in en_US to everyone in the attached file. Use their name for {{1}} and "Saturday" for {{2}}.
+3. Check the approval. It names the template and language, each variable value and who receives it. Ask Double HQ to list your templates if you do not know the exact name or language.
+4. Approve once. The campaign sends in the background.
+
+## Fill template variables
+
+| Value source | What it uses |
+| --- | --- |
+| Person's name | The name from the list file or typed list |
+| List column | A column from the attached file, by header name or column letter. Works only with an attached file |
+| Same text | The same text for everyone, up to 1,024 characters |
+
+A template with variables needs exactly that many values, in order. If a person's value is empty, that person is skipped and the count is reported to you.
+
+## Track progress
+
+| Where | What it shows |
+| --- | --- |
+| Live card in the chat | Overall progress, each person's result and **Stop sending**. Open the full page from the card |
+| Campaign page | Totals (**People**, **To send**, **Sent**, **Failed**), filters (**Sending**, **Sent**, **Failed**), search, and each person's values and note |
+| Chat summary | One message when the campaign ends: sent count, failed count grouped by reason, and any skipped people |
+
+| Status | Meaning |
+| --- | --- |
+| **To send / Sending** | Waiting its turn, or being sent now |
+| **Sent** | WhatsApp accepted the message. Delivery is confirmed when WhatsApp reports it; the person's row shows **Delivered to their phone**, **Delivered and read**, or that WhatsApp could not deliver it, for example when the number has no WhatsApp |
+| **Failed** | WhatsApp did not accept the message; the row shows why |
+| **Stopped** | You stopped the campaign; the card shows how many people were not sent |
+
+## Stop a campaign
+
+On the live card or campaign page, click **Stop sending** and confirm, or ask Double HQ in the chat to stop.
+
+**Nobody else will be sent the template. Messages already sent stay sent.**
+
+- The person being sent at that moment may still receive the message.
+- Asking for the same campaign again in the same chat while it is running does nothing. Once it has ended, asking again starts a new campaign.
+
+## Good to know
+
+- If Meta rate-limits the number, the campaign pauses for about a minute and retries. A message interrupted mid-send is retried with the same request ID, so it is not sent twice.
+- Messages go out with the template exactly as Meta approved it. Replies arrive in the Double's WhatsApp inbox; see [Replying on WhatsApp](/channels/whatsapp/replying-on-whatsapp).
+
+**Next steps:**
+
+- [Message templates](/channels/whatsapp/message-templates)
+- [The 24-hour window](/channels/whatsapp/the-24-hour-window)
+- [Call a list of people](/hq/call-lists)
+- [Double HQ overview](/hq/overview)

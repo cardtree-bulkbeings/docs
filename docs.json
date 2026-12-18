@@ -167,7 +167,8 @@
               "customization/double-builder",
               "customization/appearance-skins-brand-customization",
               "customization/double-widget",
-              "customization/double-chat-settings"
+              "customization/double-chat-settings",
+              "sharing-a-double"
             ]
           }
         ]
@@ -179,6 +180,7 @@
             "group": "Double HQ",
             "pages": [
               "hq/overview",
+              "hq/companion",
               "hq/agents",
               "hq/artifacts",
               "hq/artifacts-monitoring-and-crm",
@@ -237,7 +239,8 @@
                   "channels/whatsapp/connecting-whatsapp-business",
                   "channels/whatsapp/replying-on-whatsapp",
                   "channels/whatsapp/the-24-hour-window",
-                  "channels/whatsapp/message-templates"
+                  "channels/whatsapp/message-templates",
+                  "channels/whatsapp/campaigns"
                 ]
               }
             ]
@@ -569,6 +572,14 @@
     {
       "source": "/untitled-page-2.md",
       "destination": "/account-and-billing/how-double-ai-credits-work.md"
+    },
+    {
+      "source": "/actions/workflow",
+      "destination": "/actions-overview"
+    },
+    {
+      "source": "/actions/workflow.md",
+      "destination": "/actions-overview.md"
     }
   ]
 }
