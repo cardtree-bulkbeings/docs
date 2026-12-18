@@ -1,29 +1,67 @@
 ---
 title: Connect Slack and manage replies
-description: Connect a Slack account, review drafts and control automatic
-  replies per conversation.
+description: Connect a Slack account, review drafts and control automatic replies per conversation.
 ---
 
-Open **Channels → your Double → Slack**. Slack messaging is separate from adding a Slack tool for Double HQ. Check the selected Double and Slack workspace before sending a message.
+Open **Channels → your Double → Slack** to connect a workspace, review drafts and control automatic replies. Slack messaging is separate from adding a Slack tool for Double HQ; check the selected Double and Slack workspace before sending a message.
 
-## Connect and check incoming messages
+## Connect Slack
 
-Choose **Connect Slack** and finish provider sign-in. Allow the sign-in pop-up if prompted. If several Slack workspaces are connected, select the intended one. For shared account assignments, use **Settings → Connections** to choose which Double receives and which Doubles may send.
+1. Choose **Connect Slack** and finish provider sign-in. Allow the sign-in pop-up if prompted.
+2. If several Slack workspaces are connected, select the intended one.
+3. Keep Slack enabled for the Double in Channels.
 
-Keep Slack enabled for the Double in Channels. A connected account is not proof that incoming events are arriving. In Slack settings, review connection health, incoming-message warnings and the latest event information. **Incoming-message setup is incomplete** needs administrator attention; repeatedly reconnecting does not supply missing server configuration.
+For shared account assignments, use **Settings → Connections** to choose which Double receives and which Doubles may send.
+
+A connected account is not proof that incoming events are arriving. In Slack settings, review connection health, incoming-message warnings and the latest event information.
+
+| Warning | What it means |
+| --- | --- |
+| **Incoming-message setup is incomplete** | Needs administrator attention; reconnecting repeatedly does not supply missing server configuration |
 
 ## Review and send a reply
 
-Search the conversation list, choose a conversation and read the latest messages. Eligible incoming messages can prepare drafts. Edit the draft, **Regenerate** it or **Discard** it, then choose **Send as Slack user** when ready. This sends from the connected Slack user's account; do not expect an additional review-confirmation step like the one in Google Chat.
+1. Search the conversation list and choose a conversation.
+2. Read the latest messages. Eligible incoming messages can prepare drafts.
+3. Edit the draft, **Regenerate** it or **Discard** it.
+4. Choose **Send as Slack user** when ready.
 
-Use the new-conversation control to select a recipient or conversation where offered. Confirm its target before sending. If the app says Slack may have received a reply, refresh and inspect the conversation before retrying so you do not send a duplicate.
+Sending uses the connected Slack user's account. Do not expect an additional review-confirmation step like the one in Google Chat.
+
+Use the new-conversation control to select a recipient or conversation where offered, and confirm its target before sending. If the app says Slack may have received a reply, refresh and inspect the conversation before retrying so you do not send a duplicate.
 
 ## Automatic replies
 
-Open **Settings**, or a conversation's **Conversation settings**, and enable **Automatic replies** for the conversation. Review the confirmation and wait for the setting to save. Changes save automatically.
+Open **Settings**, or a conversation's **Conversation settings**, and enable **Automatic replies** for the conversation. Review the confirmation and wait for the setting to save; changes save automatically.
 
-Automatic replies apply to one-to-one DMs and explicit mentions in channels; the Double ignores bots and its own messages. They are not a promise to answer every channel message. They also require a healthy connection, enabled channel and working incoming-message setup.
+| Rule | Detail |
+| --- | --- |
+| Apply to | One-to-one DMs and explicit mentions in channels |
+| Skip | Bots and the Double's own messages |
+| Require | A healthy connection, an enabled channel, and working incoming-message setup |
 
-Where automatic replies are enabled, use **Pause automatic replies**, **Wait between replies** and **Quiet hours** to limit when they send. Check the displayed timezone. Messages skipped during those safeguards are not queued to send later.
+Automatic replies are not a promise to answer every channel message.
 
-If conversations are missing, clear the search/reply-mode filters, use **Refresh chats**, and check the connected user's Slack permissions. Reconnect only when the app reports an account or permission issue that requires it.
+| Safeguard | Effect |
+| --- | --- |
+| **Pause automatic replies** | Stops automatic replies |
+| **Wait between replies** | Sets a wait between automatic replies |
+| **Quiet hours** | Limits when replies send; check the displayed timezone |
+
+Messages skipped during these safeguards are not queued to send later.
+
+## Troubleshooting
+
+| Problem | Fix |
+| --- | --- |
+| Conversations are missing | Clear the search and reply-mode filters, use **Refresh chats**, and check the connected user's Slack permissions |
+| Incoming-message setup warning | Ask an administrator to finish setup; reconnecting does not fix missing server configuration |
+| A reply may have been sent | Refresh and inspect the conversation before retrying |
+
+Reconnect only when the app reports an account or permission issue that requires it.
+
+## Next
+
+- [Manage channels and connected accounts](/channels/channel-connections)
+- [Connect Instagram messaging](/channels/instagram-messaging)
+- [Review Gmail drafts](/gmail-drafts)

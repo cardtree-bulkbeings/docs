@@ -1,21 +1,29 @@
 ---
-title: "Action Permissions"
+title: "Action permissions"
+description: "Decide who can use each tool action and whether Double asks for your approval before it runs."
 ---
 
-Every tool action has its own rule: **who can use it** and **whether Double asks you first**. This is where you decide what your Double may do on its own, what needs your approval, and what it may do for visitors.
+Every tool action has its own rule: **who can use it** and **whether Double asks you first**. Use these controls to decide what your Double may do on its own, what needs your approval, and what it may do for visitors.
 
-**Where to find it:** [Library → Tools](https://thedouble.ai/app/actions/tools) → **Manage** on a connected tool, then open **What your Double can do**. For Gmail, Calendar, and Sheets, select the account you want to configure.
+## Set permissions
+
+1. Open [Library → Tools](https://thedouble.ai/app/actions/tools) → **Manage** on a connected tool, then open **What your Double can do**.
+2. For Gmail, Calendar, and Sheets, select the account you want to configure.
+3. Under **When you ask**, edit who may use each action and whether it asks first.
+4. Use **Set all** to start from a preset, then fine-tune individual actions.
+5. Check the read-only preview under **When a visitor asks**.
+6. Click **Save changes** and wait for **Saved.**
 
 ## Two audiences
 
-At the top of the permission panel, switch between:
+At the top of the permission panel, switch between two views:
 
 | View | What it shows |
 | --- | --- |
 | **When you ask** | Edit who may use each action and whether it asks first |
 | **When a visitor asks** | Read-only preview of what the same rules allow for visitors |
 
-You can allow an action for yourself but not for visitors — useful for anything that touches internal data. The visitor tab is not a second set of permissions.
+You can allow an action for yourself but not for visitors. This is useful for anything that touches internal data. The visitor tab is not a second set of permissions.
 
 ## Set everything at once
 
@@ -28,28 +36,17 @@ Use **Set all** for a quick starting point:
 | **All available actions** | Every available action allowed |
 | **Custom** | Keep the individual choices you have made |
 
-Then fine-tune individual actions.
-
 ## Per-action settings
 
-For each action you can choose:
+| Setting | Option | What it means |
+| --- | --- | --- |
+| **Who can use it** | **Nobody** | Blocks the action for everyone |
+| **Who can use it** | **Only me** | Only you can trigger it |
+| **Who can use it** | **Me and visitors** | You and public visitors can trigger it |
+| **Confirmation** | **Ask me first** | Double prepares the action and waits for your approval |
+| **Confirmation** | **Run without asking** | Double can run it directly |
 
-### Who can use it
-
-| Setting | Meaning |
-| --- | --- |
-| **Nobody** | Blocks the action for everyone |
-| **Only me** | Only you can trigger it |
-| **Me and visitors** | You and public visitors can trigger it |
-
-### Confirmation
-
-| Setting | Meaning |
-| --- | --- |
-| **Ask me first** | Double prepares the action and waits for your approval |
-| **Run without asking** | Double can run it directly |
-
-**Destructive actions** — such as deleting email or cancelling an event — are **Locked** and cannot be enabled from the panel.
+**Destructive actions** such as deleting email or canceling an event are **Locked** and cannot be enabled from the panel.
 
 ## Reading the table
 
@@ -77,58 +74,52 @@ For tools with many actions:
 
 - Search for an action by name.
 - Filter by **All**, **Read**, **Write**, or **Delete**.
-- Use **Select all N**, **Select N results**, or **Deselect visible** to apply a change to a group.
-
-Bulk changes still respect locked destructive actions.
+- Apply a change to a group with **Select all N**, **Select N results**, or **Deselect visible**.
+- Bulk changes still respect locked destructive actions.
 
 ## Save
 
-Click **Save changes** in the Manage drawer and wait for **Saved.** Zoho action changes save as you make them; check for an error before leaving.
+Click **Save changes** in the **Manage** drawer and wait for **Saved.** Zoho action changes save as you make them; check for an error before leaving.
 
 If you switch accounts or close the drawer with unsaved changes, Double asks whether to discard them.
 
 ## How the rules combine
 
-- **Tool access** — the tool must be connected and available to that Double.
-- **Action permission** — the action must be allowed for the audience.
-- **Confirmation** — controls whether an allowed action needs approval. In Double HQ, also check your [approval mode](/command/assist-overview#approval-modes); agents can have their own limited standing permissions.
-- **Provider permissions** — the connected account's own access still applies.
+| Rule | What must allow the action |
+| --- | --- |
+| **Tool access** | The tool must be connected and available to that Double |
+| **Action permission** | The action must be allowed for the audience |
+| **Confirmation** | Controls whether an allowed action needs approval |
+| **Provider permissions** | The connected account's own access still applies |
 
-All four must allow the action for it to run.
+All four must allow the action for it to run. In Double HQ, also check your [approval mode](/hq/overview#approval-modes); agents can have their own limited standing permissions.
 
 ## What to know
 
-- Gmail, Google Calendar, and Google Sheets save action permissions **per connected account**. Salesforce and Zoho CRM use shared app-level rules.
-- **Nobody** blocks the action for you and for visitors.
-- **Only me** keeps the action internal to you.
-- **Me and visitors** exposes it to people using your public Double.
-- Destructive actions are locked for safety and cannot be turned on from the permissions panel.
-- Some actions are read-only by design.
+| Topic | What to know |
+| --- | --- |
+| **Account scope** | Gmail, Google Calendar, and Google Sheets save action permissions per connected account. Salesforce and Zoho CRM use shared app-level rules |
+| **Locked actions** | Destructive actions are locked for safety and cannot be turned on from the permissions panel. Some actions are read-only by design |
 
 ## Examples
 
-**Let your Double draft emails but never send them:**
-Allow the draft action and set *Send email* to **Nobody**. **Ask me first** is an approval requirement, not a permanent sending block.
-
-**Let visitors book meetings, but only within your calendar rules:**
-Set *Check availability* to **Me and visitors** with **Run without asking**, and keep *Cancel event* locked.
-
-**Keep CRM data internal:**
-Set CRM reads and writes to **Only me**. Allowing visitors to read CRM records may expose private information.
+| Example | How to set it up |
+| --- | --- |
+| **Draft emails, never send** | Allow the draft action and set *Send email* to **Nobody**. **Ask me first** is an approval requirement, not a permanent sending block |
+| **Let visitors book meetings within your calendar rules** | Set *Check availability* to **Me and visitors** with **Run without asking**, and keep *Cancel event* locked |
+| **Keep CRM data internal** | Set CRM reads and writes to **Only me**. Allowing visitors to read CRM records may expose private information |
 
 ## FAQ
 
-**Why is an action greyed out?** It is destructive or locked until reviewed.
-
-**A visitor was asked for approval — what do I do?** Open **Double HQ → Needs you**, review the request, and approve or cancel it.
-
-**Can I allow an action for visitors but not for myself?** No. Choose **Me and visitors** to include visitors; the visitor tab previews that rule.
-
-**Do permissions apply to agents too?** Yes. Agents (formerly Routines) also show their own action permissions, with per-run and daily limits.
-
-**I changed permissions but the Double still can't use the tool.** Check that the Double has access to the tool and that the connected account is healthy.
+| Question | Answer |
+| --- | --- |
+| Why is an action greyed out? | It is destructive or locked until reviewed |
+| A visitor was asked for approval. What do I do? | Open **Double HQ → Needs you**, review the request, and approve or cancel it |
+| Can I allow an action for visitors but not for myself? | No. Choose **Me and visitors** to include visitors; the visitor tab previews that rule |
+| Do permissions apply to agents too? | Yes. Agents (formerly Routines) also show their own action permissions, with per-run and daily limits |
+| I changed permissions but the Double still can't use the tool | Check that the Double has access to the tool and that the connected account is healthy |
 
 **Next steps:**
 
-- [Tools Overview](/actions/tools/tools-overview)
-- [Skills Overview](/actions/skills/skills-overview)
+- [Tools overview](/actions/tools/tools-overview)
+- [Skills overview](/actions/skills/skills-overview)

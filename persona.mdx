@@ -1,107 +1,121 @@
 ---
 title: "Persona"
+description: "Set your Double's tone, custom instructions, guardrails, greeting, topic flexibility, and fallback behavior from Configure → Persona."
 ---
 
-Persona sets the personality and conversational rules of your communication agent, whether it represents a person, business role or fictional character. Knowledge supplies its source material; Voice controls how it sounds.
+Persona sets how your Double speaks and behaves in every conversation across supported channels, whether it represents a person, a business role, or a fictional character. It covers tone, what your Double says first, how it handles topics, and when it hands a visitor to a person. Identity says who it represents, Knowledge supplies the material it answers from, and Voice controls how it sounds.
 
-For the full settings guide, including guardrails and style memory, see [Persona Overview](/persona-overview). Instructions do not connect tools or grant action permissions; configure those separately and test the result.
+Open **Double → Configure → Persona**. The address may also appear as **Personality**; both open the same page. Settings save automatically.
 
-Go to your **Double → Configure → Persona** to get started.
+Instructions guide behavior only. They do not connect an account, activate a skill, or grant permission to take an action. Configure [Skills](/actions/skills/skills-overview), [Tools](/actions/tools/tools-overview), and channel access separately, or ask [Double HQ](/hq/overview) to help with setup, then test the result.
 
-**What you can customize**
+## What you can customize
 
-- Custom instructions
-- Greeting message
-- Tone & Personality
-- Topic flexibility
-- Auto-suggested replies
-- Response structure
-- Behavior when Double doesn't know something
+| Setting | Controls |
+| --- | --- |
+| Tone preset and characteristics | Overall style plus four sliders |
+| Custom instructions | Permanent rules added to every prompt |
+| Guardrails | Firm boundaries you add as chips |
+| Greeting | The first message a visitor sees |
+| Response structure | Whether your Double speaks as "I" or by name |
+| Topic flexibility | How far it goes outside its core scope |
+| Auto-suggested replies | Clickable follow-up prompts for visitors |
+| Unknown answers | What it says when it can't answer |
+| Style memory | How you write, learned from real conversations |
 
-## **Custom Instructions**
+## Tone preset
 
-Set permanent rules for how your Double behaves across every conversation.
+Start with one of five presets, then fine-tune it under **Characteristics**.
 
-Type your instructions in the text box — e.g. "Be very formal", "Use simple analogies", "Keep answers concise but friendly." You have up to 4000 characters.
+| Preset | Feel |
+| --- | --- |
+| Balanced | Versatile and professional for most use cases |
+| Friendly | Warm, conversational, and approachable |
+| Warm | Supportive and empathetic |
+| Professional | Polished, clear, and confident |
+| Quirky | Creative, playful, and expressive |
 
-**Tip:** These instructions are added to every prompt. Use this to set permanent rules for your AI's behavior.
+**Characteristics** has four sliders:
 
-**How to write good custom instructions**
+| Slider | Range |
+| --- | --- |
+| Enthusiasm | Calm → Enthusiastic |
+| Curiosity | Direct → Inquisitive |
+| Emoji usage | None → Frequent. Voice calls never use emojis |
+| Response length | Concise → Detailed |
 
-Be specific and direct. A few examples:
+Selecting a preset sets the starting values for these characteristics. Moving a slider marks your setup as a **Custom configuration**; choose **Reset variables to the preset** to return.
+
+## Custom instructions
+
+Set permanent rules for how your Double behaves across every conversation. Type them in the text box, for example "Be very formal", "Use simple analogies", or "Keep answers concise but friendly."
+
+- You have up to 4,000 characters. The counter shows usage; anything beyond may be ignored.
+- Instructions are added to every prompt.
+- Instructions take priority over tone presets. If there is a conflict, instructions win.
+
+Be specific and direct:
 
 - "Always respond in bullet points when listing more than 3 items"
 - "Never discuss competitors by name"
 - "Always end with a question to keep the conversation going"
 
-Custom instructions take priority over tone presets — if there's a conflict, instructions win.
+For structure, examples, and a fill-in template, see [Write custom instructions and prompts](/persona/custom-instructions-prompt).
 
-## **Greeting**
+## Guardrails
 
-Set the very first message a visitor sees when they open your chat.
+Use guardrails for firm conversational boundaries, such as "never share prices without confirming". Add them as chips with **Add guardrail**.
 
-Type your greeting in the **Static greeting** field — e.g. "Hello! How can I help you today?"
+Guardrails are not a substitute for access controls. Keep private information out of visitor-accessible sources, and restrict tool actions through their permissions.
 
-**Tip:** Keep it short and inviting. A good greeting sets the tone and signals to visitors what they can ask.
+## Greeting
 
-## Tone & Personality
+Set the first message a visitor sees when they open your chat. Keep it short and inviting; a good greeting sets the tone and signals what visitors can ask.
 
-Choose how your Double comes across in conversations.
+| Type | Behavior |
+| --- | --- |
+| Static | One fixed opener, or a rotating carousel of up to 10 greetings |
+| Dynamic | Generated fresh for each visitor |
 
-Start with one of five presets:
+For a static carousel, add greetings with **+** and remove them with **×**. At least one greeting is kept. Use `<name>` to insert the visitor's name (falls back to "there"), for example "Hello! How can I help you today?"
 
-- **Balanced**: Versatile and professional for most use cases
-- **Friendly**: Warm, conversational, and approachable
-- **Warm**: Supportive and empathetic
-- **Professional**: Polished, clear, and confident
-- **Quirky**: Creative, playful, and expressive
+## Response structure
 
-You can further fine-tune the preset under **Characteristics** using four sliders:
+**Person / Point of view** sets how your Double refers to itself. A live example on the page shows the difference.
 
-- **Enthusiasm:** Calm → Enthusiastic
-- **Curiosity:** Direct → Inquisitive
-- **Emoji usage:** None → Frequent
-- **Response length:** Concise → Detailed
-
-Selecting a preset sets the starting values for these characteristics. Adjusting the sliders lets you customize how your Double responds.
-
-## Topic Flexibility
-
-Topic Flexibility controls how your Double handles questions outside its core area of expertise.
-
-Choose one of three levels:
-
-- **Strict:** Stays within the profile's documented core scope and redirects unrelated questions.
-- **Balanced:** Handles core and directly related topics while staying grounded in the represented role.
-- **Flexible:** Can discuss broader topics from the profile's perspective, while still maintaining its represented role and purpose.
-
-For specialized or professional Doubles, **Strict** or **Balanced** is usually the better choice. Use **Flexible** when you want your Double to engage naturally across a wider range of conversations.
-
-## **Auto Suggested Replies**
-
-Toggle this on to automatically surface reply options for visitors during a conversation — keeping the conversation flowing without them having to type from scratch.
-
-Suggested replies appear as clickable prompts after your Double responds, generated dynamically based on the conversation context.
-
-**Tip:** Keep this on for most use cases. It reduces friction for visitors and leads to longer, more productive conversations.
-
-## **Response Structure**
-
-**Person / Point of view** — choose how your Double refers to itself:
-
-- **First person** — "I believe this approach will work well for your project"
-- **Third person** — your Double refers to you by name or role (e.g. "Faraz believes this approach will work well for your project")
+| Option | Example |
+| --- | --- |
+| First person | "I believe this approach will work well for your project" |
+| Third person | "Faraz believes this approach will work well for your project" |
 
 First person feels more natural for most use cases. Use third person if you want your Double to feel more like a dedicated assistant speaking on your behalf.
 
-## **When Double Doesn't Know Something**
+## Topic flexibility
+
+Topic flexibility controls how your Double handles questions outside its core area of expertise.
+
+| Level | Behavior |
+| --- | --- |
+| Strict | Stays within the profile's documented core scope and redirects unrelated questions |
+| Balanced | Default. Handles core and directly related topics while staying grounded in the represented role |
+| Flexible | Can discuss broader topics from the profile's perspective while still maintaining its represented role and purpose |
+
+For specialized or professional Doubles, **Strict** or **Balanced** is usually the better choice. Use **Flexible** when you want your Double to engage naturally across a wider range of conversations.
+
+## Auto-suggested replies
+
+Turn this on to surface reply options for visitors during a conversation, so they don't have to type from scratch. It is off by default.
+
+Suggested replies appear as clickable prompts after your Double responds, generated dynamically from the conversation context. Keep it on for most use cases; it reduces friction for visitors and leads to longer, more productive conversations.
+
+## When Double doesn't know something
 
 Set how your Double responds when a visitor asks something outside its knowledge.
 
-- **Honest admission** (default) — "That's outside my expertise, but I'd be happy to help with related topics"
-- Or describe your own preferred fallback response in the text box on the right
-
-#### **How to write a good fallback**
+| Option | Response |
+| --- | --- |
+| Honest admission | Default. "That's outside my expertise, but I'd be happy to help with related topics" |
+| Custom fallback | Your own preferred wording in the text box |
 
 A good fallback acknowledges the limit, stays on-brand, and redirects the visitor. For example:
 
@@ -110,8 +124,30 @@ A good fallback acknowledges the limit, stays on-brand, and redirects the visito
 
 Avoid vague fallbacks like "I don't know." They leave visitors with nowhere to go.
 
-**What to know**
+## Style memory
+
+Your Double learns how you write from real conversations. **Draft** learnings await your approval; **approved** ones apply across all channels. Style memory is separate from presets and instructions.
+
+## Behaviours vs skills
+
+During [onboarding](/setting-up-your-first-double), review **Suggested skills** and **Behaviours** under Purpose.
+
+| Item | What it is |
+| --- | --- |
+| Behaviours | Written into the instructions, for example Capture leads or Take messages |
+| Skills | Jobs suggested from the selected purpose |
+
+Starter skills are prepared during setup. Jobs that need a connected service, a deck, or shareable content still need that setup after launch. Review the saved skill's status before relying on it.
+
+## What to know
 
 - Persona settings apply to the specific Double shown under **Used on** at the top of the page. If you have multiple Doubles, configure Persona separately for each.
-- Persona works alongside Knowledge Base — tone and behavior are set here, but what your Double actually knows comes from your knowledge sources.
-- Custom instructions override preset behavior when there's a conflict.
+- Persona sets tone and behavior; what your Double knows comes from Knowledge, and how it sounds comes from Voice.
+- Custom instructions override preset behavior when there is a conflict.
+
+## Related
+
+- [Write custom instructions and prompts](/persona/custom-instructions-prompt)
+- [Set rules and advanced instructions](/persona/rules)
+- [Manage your Double's memory](/persona/memory)
+- [Identity](/identity)

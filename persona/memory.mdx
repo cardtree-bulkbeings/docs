@@ -1,26 +1,28 @@
 ---
-title: Manage your Double's memory
-description: How your Double remembers you and the people it talks to, and how to review or correct it.
+title: "Manage your Double's memory"
+description: "Control how your Double remembers you and the people it talks to, and how to review, edit, or forget what it knows."
 ---
 
-Open your Double's **Persona → Memory** tab. It contains two different controls: learning about signed-in visitors and what the Double has learned about you through Double HQ.
+Open your Double's **Persona → Memory** tab. It contains two different controls: learning about signed-in visitors, and what the Double has learned about you through Double HQ.
 
 ## Remember people automatically
 
 Under **Learning**, use **Remember people automatically** to control automatic learning from signed-in visitors' chats. Turning it off changes learning to information a visitor explicitly asks the Double to remember. Wait for the confirmation after changing the switch; a failed save restores the previous state.
 
-Turning off automatic learning is not a delete-all action for existing memories. Visitor identity, consent and feature availability also affect memory; the switch does not promise that every conversation produces a memory.
+Turning off automatic learning is not a delete-all action for existing memories. Visitor identity, consent, and feature availability also affect memory; the switch does not promise that every conversation produces a memory.
 
 ## Review memories about you
 
-**What your Double knows about you** lists memories learned from your Double HQ chats. This is the owner-memory area used for your future Double HQ chats, separate from visitor-facing knowledge and visitor memories.
+**What your Double knows about you** lists memories learned from your Double HQ chats. This owner-memory area is used for your future Double HQ chats, separate from visitor-facing knowledge and visitor memories.
 
-To add useful context, tell Double HQ what to remember, such as “remember that I prefer a brief daily update.” When entries are available:
+To add useful context, tell Double HQ what to remember, such as "remember that I prefer a brief daily update." When entries are available:
 
-- Choose **Edit memory** where offered, correct the text within **300 characters**, and **Save**.
-- Choose **Forget memory**, review the confirmation and choose **Forget** to remove that entry.
+| Action | How |
+| --- | --- |
+| Edit | Choose **Edit memory** where offered, correct the text within **300 characters**, and **Save** |
+| Forget | Choose **Forget memory**, review the confirmation, and choose **Forget** |
 
-Some memory types do not offer editing; forgetting is a separate action. Removing a memory does not claim to delete its original conversation or redact uploaded Knowledge. Manage those records separately if needed.
+Some memory types do not offer editing; forgetting is a separate action. Removing a memory does not delete its original conversation or redact uploaded Knowledge. Manage those records separately if needed.
 
 Double HQ only changes your own memory. What you tell Double HQ about yourself is remembered for you; if you ask Double HQ to remember something about a contact, it is saved to that contact.
 
@@ -28,14 +30,19 @@ Double HQ only changes your own memory. What you tell Double HQ about yourself i
 
 Your Double keeps **one memory per person**. What it learns about a contact from chats and calls is shown on that contact's **Memory** tab, and the same memory is used on every channel.
 
-- **Languages:** up to 3, in order. The Double starts in the first and switches when the person does.
-- **Names:** the name they like to be called, plus up to 2 other names they go by. If someone says "call me Bob", Bob is used from then on and the old name is kept so the Double still recognises them.
-- **Ways to reach them:** up to 3, most preferred first, and the best time to reach them.
-- **Your edits win.** Anything you set or correct on a contact's Memory tab is kept over what a conversation suggests.
+| Detail | What is stored |
+| --- | --- |
+| Languages | Up to 3, in order. The Double starts in the first and switches when the person does |
+| Names | The name they like to be called, plus up to 2 other names they go by. If someone says "call me Bob", Bob is used from then on and the old name is kept so the Double still recognizes them |
+| Ways to reach them | Up to 3, most preferred first, and the best time to reach them |
+| Memory size | 300 items for you, 150 for each contact |
+| Earlier conversations | The newest 3, in short form, are used when replying |
+
+**Your edits win.** Anything you set or correct on a contact's Memory tab is kept over what a conversation suggests.
 
 ### Callers
 
-When someone calls again, the Double knows their name, their languages and what you talked about last time, and carries on from there. Because caller ID can be faked, it won't read private details back to a caller until they show they already know them.
+When someone calls again, the Double knows their name, their languages, and what you talked about last time, and carries on from there. Because caller ID can be faked, it won't read private details back to a caller until they show they already know them.
 
 ### When a contact signs in
 
@@ -43,19 +50,23 @@ If a contact later signs in with a **verified email that exactly matches** the c
 
 ## How memory stays tidy
 
-- Each memory has a size limit: **300 items** for you and **150** for each contact.
 - Near the limit, the Double merges related small facts into one, such as "Uses Gmail" and "Uses Google Calendar" into "Works in Google Workspace: Gmail and Calendar". The originals are kept as history.
 - The same fact is not saved twice.
 - Items you added or corrected by hand are never changed or dropped.
 - Facts don't expire with age. Short-lived notes about recent conversations do.
-- When replying, the Double looks at the newest **3** earlier conversations with that person, in short form.
 
 ## Common questions
 
-**My Double forgot something.** Check the person's Memory tab. Items you added or corrected are kept; when a memory reaches its limit, the oldest automatic notes make room.
+| Question | Answer |
+| --- | --- |
+| My Double forgot something | Check the person's Memory tab. Items you added or corrected are kept; when a memory reaches its limit, the oldest automatic notes make room |
+| Two contacts are the same person | They are joined automatically only through a verified sign-in with exactly the same email |
+| How do I stop the Double remembering people? | Turn off **Remember people automatically**. Deleting a contact deletes what was remembered about them |
 
-**Two contacts are the same person.** They are joined automatically only through a verified sign-in with exactly the same email.
+If the list cannot load, use **Try again**. If a correction or forget request fails, keep the entry open, retry, and check the refreshed list. An empty list may mean there is nothing recorded or memory is unavailable; it is not proof that all past conversation data has been erased.
 
-**How do I stop the Double remembering people?** Turn off **Remember people automatically** above. Deleting a contact deletes what was remembered about them.
+## Related
 
-If the list cannot load, use **Try again**. If a correction or forget request fails, keep the entry open, retry and check the refreshed list. An empty list may mean there is nothing recorded or memory is unavailable; it is not proof that all past conversation data has been erased.
+- [Persona](/persona)
+- [Set rules and advanced instructions](/persona/rules)
+- [Identity](/identity)

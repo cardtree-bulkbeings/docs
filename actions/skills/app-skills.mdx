@@ -1,18 +1,11 @@
 ---
-title: "App Skills"
+title: "App skills"
+description: "Connect apps as Tools and choose which Doubles can use each action."
 ---
 
-App integrations now live under **Tools**, not Skills. A Tool connects your Double to an outside service and controls which actions it may take.
+App integrations live under **Tools**, not Skills. A Tool connects your Double to an outside service and controls which actions it may take.
 
 **Where to find it:** [Library → Tools](https://thedouble.ai/app/tools), or open a Double → **Configure → Tools**.
-
-## What Tools do
-
-- Connect services such as Gmail, Google Calendar, Slack, Salesforce, Google Sheets and Zoho.
-- Choose which Doubles may use each tool and which actions they may take.
-- Set read, write and delete access, and whether Double asks before running an action.
-- Some app permissions are saved **per connected account**, not once for every account.
-- Add MCP servers and review their tools individually.
 
 ## Add a tool
 
@@ -23,20 +16,31 @@ App integrations now live under **Tools**, not Skills. A Tool connects your Doub
 5. Pick the allowed actions and review read/write and confirmation settings.
 6. Save.
 
+## What Tools control
+
+| Area | What you set |
+| --- | --- |
+| **Connected services** | Apps such as Gmail, Google Calendar, Slack, Salesforce, Google Sheets, and Zoho, plus MCP servers with tools you review individually |
+| **Doubles** | Which Doubles may use each tool |
+| **Access** | Read, write, and delete access, and whether Double asks before running an action |
+| **Account permissions** | Some app permissions are saved **per connected account**, not once for every account |
+
 ## Availability
 
-- **Calendly** is temporarily hidden from the current picker while that integration is stabilized.
-- A tool that needs a connected account shows as needing setup until the connection is ready.
+| Case | What you see |
+| --- | --- |
+| **Calendly** | Temporarily hidden from the current picker while that integration is stabilized |
+| **Tool that needs a connected account** | Shows as needing setup until the connection is ready |
 
 ## What to know
 
 - Connecting a tool does not by itself change a skill; skills use enabled tools without you configuring them twice.
 - Revoking a connection in **Tools** is what stops the Double using that account.
-- Exact trigger phrases help matching, but they do not override tool permissions, Double assignment or runtime checks.
+- Exact trigger phrases help matching, but they do not override tool permissions, Double assignment, or runtime checks.
 - Deleting a skill does not disconnect a tool.
 
-**Next steps:**
+## Next steps
 
-- [Tools Overview](/actions/tools/tools-overview)
-- [Action Permissions](/actions/tools/action-permissions)
-- [Skills Overview](/actions/skills/skills-overview)
+- [Tools overview](/actions/tools/tools-overview)
+- [Action permissions](/actions/tools/action-permissions)
+- [Skills overview](/actions/skills/skills-overview)

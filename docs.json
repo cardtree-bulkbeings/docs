@@ -22,105 +22,43 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Help Center",
+        "tab": "Get started",
         "groups": [
           {
-            "group": "Get Started",
+            "group": "Get started",
             "pages": [
               "index",
               "what-is-ai-double"
             ]
           },
           {
-            "group": "Building Your Double",
+            "group": "Set up your Double",
             "pages": [
               "signup",
               "setting-up-your-first-double",
               "a-real-person-vs-an-ai-employee",
-              {
-                "group": "Onboarding shortcuts",
-                "pages": [
-                  "onboarding/linkedin-import",
-                  "onboarding/resume-import",
-                  "onboarding/fictional-character",
-                  "onboarding/get-started-checklist"
-                ]
-              },
-              "agent-page-vs-card-page",
-              "card-page",
-              {
-                "group": "Customization",
-                "pages": [
-                  "customization/double-builder",
-                  "customization/appearance-skins-brand-customization",
-                  "customization/double-widget",
-                  "customization/double-chat-settings"
-                ]
-              },
+              "onboarding/linkedin-import",
+              "onboarding/resume-import",
+              "onboarding/fictional-character",
+              "onboarding/get-started-checklist",
               "double-page"
             ]
           },
           {
-            "group": "Double HQ",
+            "group": "Fix a problem",
             "pages": [
-              "command/assist-overview",
-              "command/agents",
-              "command/artifacts",
-              "command/ai-governance",
-              "command/artifacts-monitoring-and-crm",
-              "command/sharing-artifacts-and-mcp",
-              "command/call-lists",
-              "command/needs-you-and-activity"
+              "troubleshooting"
             ]
-          },
+          }
+        ]
+      },
+      {
+        "tab": "Build your Double",
+        "groups": [
           {
-            "group": "Inbox & Analytics",
+            "group": "Identity",
             "pages": [
-              "inbox",
-              "analytics"
-            ]
-          },
-          {
-            "group": "Earnings",
-            "pages": [
-              "earnings/earnings-overview",
-              "earnings/setting-up-payouts",
-              "earnings/pricing-and-packages",
-              "earnings/earnings-and-payment-history"
-            ]
-          },
-          {
-            "group": "Knowledgebase & Training",
-            "pages": [
-              "knowledge-base-and-training-overview",
-              "Knowledge-base-and-training/global-knowledge-base",
-              "Knowledge-base-and-training/managing-knowledge-sources",
-              "Knowledge-base-and-training/uploading-documents-and-images",
-              "Knowledge-base-and-training/adding-custom-text",
-              "Knowledge-base-and-training/adding-websites",
-              "Knowledge-base-and-training/connecting-google-drive",
-              "Knowledge-base-and-training/connecting-x-or-twitter",
-              "Knowledge-base-and-training/connecting-linkedin",
-              "Knowledge-base-and-training/connecting-youtube",
-              "Knowledge-base-and-training/connecting-instagram",
-              "Knowledge-base-and-training/connecting-substack",
-              "Knowledge-base-and-training/context-instructions",
-              "Knowledge-base-and-training/does-social-media-auto-update",
-              "Knowledge-base-and-training/sharing-files-with-visitors",
-              "Knowledge-base-and-training/file-size-and-storage-limits",
-              "Knowledge-base-and-training/conflicting-information"
-            ]
-          },
-          {
-            "group": "Voice",
-            "pages": [
-              "voice/voice-overview",
-              "voice/cloning-your-voice",
-              "voice/designing-a-voice",
-              "voice/choosing-a-preset-voice",
-              "voice/supported-audio-formats",
-              "voice/voce-quality-and-troubleshooting",
-              "voice/mic-permissions-and-auto-closing-widget"
+              "identity"
             ]
           },
           {
@@ -128,10 +66,57 @@
             "pages": [
               "persona",
               "persona/custom-instructions-prompt",
-              "identity",
-              "persona-overview",
               "persona/rules",
               "persona/memory"
+            ]
+          },
+          {
+            "group": "Voice",
+            "pages": [
+              "voice/voice-overview",
+              "voice/choosing-a-preset-voice",
+              "voice/cloning-your-voice",
+              "voice/designing-a-voice",
+              "voice/supported-audio-formats",
+              "voice/voice-quality-and-troubleshooting",
+              "voice/mic-permissions-and-auto-closing-widget"
+            ]
+          },
+          {
+            "group": "Knowledge",
+            "pages": [
+              "knowledge-base-and-training-overview",
+              "knowledge-base-and-training/global-knowledge-base",
+              "knowledge-base-and-training/managing-knowledge-sources",
+              {
+                "group": "Sources",
+                "pages": [
+                  "knowledge-base-and-training/uploading-documents-and-images",
+                  "knowledge-base-and-training/adding-custom-text",
+                  "knowledge-base-and-training/adding-websites",
+                  "knowledge-base-and-training/context-instructions",
+                  "knowledge-base-and-training/sharing-files-with-visitors"
+                ]
+              },
+              {
+                "group": "Connectors",
+                "pages": [
+                  "knowledge-base-and-training/connecting-google-drive",
+                  "knowledge-base-and-training/connecting-x-or-twitter",
+                  "knowledge-base-and-training/connecting-linkedin",
+                  "knowledge-base-and-training/connecting-youtube",
+                  "knowledge-base-and-training/connecting-instagram",
+                  "knowledge-base-and-training/connecting-substack"
+                ]
+              },
+              {
+                "group": "Limits and fixes",
+                "pages": [
+                  "knowledge-base-and-training/file-size-and-storage-limits",
+                  "knowledge-base-and-training/conflicting-information",
+                  "knowledge-base-and-training/does-social-media-auto-update"
+                ]
+              }
             ]
           },
           {
@@ -143,19 +128,12 @@
                 "pages": [
                   "actions/skills/skills-overview",
                   "actions/skills/creating-a-skill",
+                  "actions/skills/native-skills",
+                  "actions/skills/app-skills",
                   "actions/skills/roleplay",
                   "actions/skills/interview",
                   "actions/skills/skill-results-and-testing",
-                  "actions/skills/native-skills",
-                  "actions/skills/app-skills",
                   "skills-sharing-assets-and-ai-skills"
-                ]
-              },
-              {
-                "group": "Tools",
-                "pages": [
-                  "actions/tools/tools-overview",
-                  "actions/tools/action-permissions"
                 ]
               },
               {
@@ -169,40 +147,61 @@
                   "actions/presentations/managing-presentations",
                   "actions/presentations/best-practices",
                   "actions/presentations/advanced-custom-scripts",
-                  "actions/presentations/toubleshooting"
+                  "actions/presentations/troubleshooting"
+                ]
+              },
+              {
+                "group": "Tools",
+                "pages": [
+                  "actions/tools/tools-overview",
+                  "actions/tools/action-permissions"
                 ]
               }
             ]
           },
           {
-            "group": "Teams",
-            "pages": [],
-            "hidden": true
-          },
-          {
-            "group": "Account & Billing",
+            "group": "Appearance and sharing",
             "pages": [
-              "account-and-billing/how-double-ai-credits-work",
-              {
-                "group": "Credit rates and calculations",
-                "pages": [
-                  "account-and-billing/credit-unit-costs",
-                  "account-and-billing/buying-ai-credits",
-                  "account-and-billing/conversation-credit-usage",
-                    "account-and-billing/tool-and-knowledge-credit-usage",
-                    "account-and-billing/channel-credit-usage"
-                ]
-              },
-              "account-and-billing/workspace-plans",
-              "account-and-billing/double-phone-plans",
-              "account-and-billing/managing-double-phone-subscription",
-              "account-and-billing/limits-and-usage",
-              "account-and-billing/account-settings",
-              "account-and-billing/notifications",
-              "account-and-billing/access-control",
-              "account-and-billing/workspaces"
+              "agent-page-vs-card-page",
+              "card-page",
+              "customization/double-builder",
+              "customization/appearance-skins-brand-customization",
+              "customization/double-widget",
+              "customization/double-chat-settings",
+              "sharing-a-double"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Double HQ",
+        "groups": [
+          {
+            "group": "Double HQ",
+            "pages": [
+              "hq/overview",
+              "hq/companion",
+              "hq/agents",
+              "hq/artifacts",
+              "hq/artifacts-monitoring-and-crm",
+              "hq/sharing-artifacts-and-mcp",
+              "hq/call-lists",
+              "hq/needs-you-and-activity"
             ]
           },
+          {
+            "group": "Monitor and review",
+            "pages": [
+              "inbox",
+              "analytics",
+              "hq/ai-governance"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Channels & growth",
+        "groups": [
           {
             "group": "Channels",
             "pages": [
@@ -240,13 +239,14 @@
                   "channels/whatsapp/connecting-whatsapp-business",
                   "channels/whatsapp/replying-on-whatsapp",
                   "channels/whatsapp/the-24-hour-window",
-                  "channels/whatsapp/message-templates"
+                  "channels/whatsapp/message-templates",
+                  "channels/whatsapp/campaigns"
                 ]
               }
             ]
           },
           {
-            "group": "Lead Capture",
+            "group": "Lead capture",
             "pages": [
               "lead-capture/lead-capture-overview",
               "lead-capture/anonymous-threshold",
@@ -257,13 +257,66 @@
             ]
           },
           {
-            "group": "Double Phone",
+            "group": "Earnings",
             "pages": [
-              "double-phone-app"
+              "earnings/earnings-overview",
+              "earnings/setting-up-payouts",
+              "earnings/pricing-and-packages",
+              "earnings/earnings-and-payment-history"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Plans & billing",
+        "groups": [
+          {
+            "group": "Credits",
+            "pages": [
+              "account-and-billing/how-double-ai-credits-work",
+              {
+                "group": "Rates and calculations",
+                "pages": [
+                  "account-and-billing/credit-unit-costs",
+                  "account-and-billing/buying-ai-credits",
+                  "account-and-billing/conversation-credit-usage",
+                  "account-and-billing/tool-and-knowledge-credit-usage",
+                  "account-and-billing/channel-credit-usage"
+                ]
+              }
             ]
           },
           {
-            "group": "Connected AI & Developer API",
+            "group": "Plans and usage",
+            "pages": [
+              "account-and-billing/workspace-plans",
+              "account-and-billing/limits-and-usage"
+            ]
+          },
+          {
+            "group": "Double Phone",
+            "pages": [
+              "double-phone-app",
+              "account-and-billing/double-phone-plans",
+              "account-and-billing/managing-double-phone-subscription"
+            ]
+          },
+          {
+            "group": "Account",
+            "pages": [
+              "account-and-billing/account-settings",
+              "account-and-billing/notifications",
+              "account-and-billing/access-control",
+              "account-and-billing/workspaces"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developers",
+        "groups": [
+          {
+            "group": "Connected AI and API",
             "pages": [
               "mcp/settings",
               "developer-api/console"
@@ -290,7 +343,227 @@
   "redirects": [
     {
       "source": "/command/routines",
-      "destination": "/command/agents"
+      "destination": "/hq/agents"
+    },
+    {
+      "source": "/command/routines.md",
+      "destination": "/hq/agents.md"
+    },
+    {
+      "source": "/command/assist-overview",
+      "destination": "/hq/overview"
+    },
+    {
+      "source": "/command/assist-overview.md",
+      "destination": "/hq/overview.md"
+    },
+    {
+      "source": "/command/agents",
+      "destination": "/hq/agents"
+    },
+    {
+      "source": "/command/agents.md",
+      "destination": "/hq/agents.md"
+    },
+    {
+      "source": "/command/artifacts",
+      "destination": "/hq/artifacts"
+    },
+    {
+      "source": "/command/artifacts.md",
+      "destination": "/hq/artifacts.md"
+    },
+    {
+      "source": "/command/artifacts-monitoring-and-crm",
+      "destination": "/hq/artifacts-monitoring-and-crm"
+    },
+    {
+      "source": "/command/artifacts-monitoring-and-crm.md",
+      "destination": "/hq/artifacts-monitoring-and-crm.md"
+    },
+    {
+      "source": "/command/ai-governance",
+      "destination": "/hq/ai-governance"
+    },
+    {
+      "source": "/command/ai-governance.md",
+      "destination": "/hq/ai-governance.md"
+    },
+    {
+      "source": "/command/sharing-artifacts-and-mcp",
+      "destination": "/hq/sharing-artifacts-and-mcp"
+    },
+    {
+      "source": "/command/sharing-artifacts-and-mcp.md",
+      "destination": "/hq/sharing-artifacts-and-mcp.md"
+    },
+    {
+      "source": "/command/call-lists",
+      "destination": "/hq/call-lists"
+    },
+    {
+      "source": "/command/call-lists.md",
+      "destination": "/hq/call-lists.md"
+    },
+    {
+      "source": "/command/needs-you-and-activity",
+      "destination": "/hq/needs-you-and-activity"
+    },
+    {
+      "source": "/command/needs-you-and-activity.md",
+      "destination": "/hq/needs-you-and-activity.md"
+    },
+    {
+      "source": "/persona-overview",
+      "destination": "/persona"
+    },
+    {
+      "source": "/persona-overview.md",
+      "destination": "/persona.md"
+    },
+    {
+      "source": "/voice/voce-quality-and-troubleshooting",
+      "destination": "/voice/voice-quality-and-troubleshooting"
+    },
+    {
+      "source": "/voice/voce-quality-and-troubleshooting.md",
+      "destination": "/voice/voice-quality-and-troubleshooting.md"
+    },
+    {
+      "source": "/actions/presentations/toubleshooting",
+      "destination": "/actions/presentations/troubleshooting"
+    },
+    {
+      "source": "/actions/presentations/toubleshooting.md",
+      "destination": "/actions/presentations/troubleshooting.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/global-knowledge-base",
+      "destination": "/knowledge-base-and-training/global-knowledge-base"
+    },
+    {
+      "source": "/Knowledge-base-and-training/global-knowledge-base.md",
+      "destination": "/knowledge-base-and-training/global-knowledge-base.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/managing-knowledge-sources",
+      "destination": "/knowledge-base-and-training/managing-knowledge-sources"
+    },
+    {
+      "source": "/Knowledge-base-and-training/managing-knowledge-sources.md",
+      "destination": "/knowledge-base-and-training/managing-knowledge-sources.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/uploading-documents-and-images",
+      "destination": "/knowledge-base-and-training/uploading-documents-and-images"
+    },
+    {
+      "source": "/Knowledge-base-and-training/uploading-documents-and-images.md",
+      "destination": "/knowledge-base-and-training/uploading-documents-and-images.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/adding-custom-text",
+      "destination": "/knowledge-base-and-training/adding-custom-text"
+    },
+    {
+      "source": "/Knowledge-base-and-training/adding-custom-text.md",
+      "destination": "/knowledge-base-and-training/adding-custom-text.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/adding-websites",
+      "destination": "/knowledge-base-and-training/adding-websites"
+    },
+    {
+      "source": "/Knowledge-base-and-training/adding-websites.md",
+      "destination": "/knowledge-base-and-training/adding-websites.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-google-drive",
+      "destination": "/knowledge-base-and-training/connecting-google-drive"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-google-drive.md",
+      "destination": "/knowledge-base-and-training/connecting-google-drive.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-x-or-twitter",
+      "destination": "/knowledge-base-and-training/connecting-x-or-twitter"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-x-or-twitter.md",
+      "destination": "/knowledge-base-and-training/connecting-x-or-twitter.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-linkedin",
+      "destination": "/knowledge-base-and-training/connecting-linkedin"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-linkedin.md",
+      "destination": "/knowledge-base-and-training/connecting-linkedin.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-youtube",
+      "destination": "/knowledge-base-and-training/connecting-youtube"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-youtube.md",
+      "destination": "/knowledge-base-and-training/connecting-youtube.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-instagram",
+      "destination": "/knowledge-base-and-training/connecting-instagram"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-instagram.md",
+      "destination": "/knowledge-base-and-training/connecting-instagram.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-substack",
+      "destination": "/knowledge-base-and-training/connecting-substack"
+    },
+    {
+      "source": "/Knowledge-base-and-training/connecting-substack.md",
+      "destination": "/knowledge-base-and-training/connecting-substack.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/context-instructions",
+      "destination": "/knowledge-base-and-training/context-instructions"
+    },
+    {
+      "source": "/Knowledge-base-and-training/context-instructions.md",
+      "destination": "/knowledge-base-and-training/context-instructions.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/does-social-media-auto-update",
+      "destination": "/knowledge-base-and-training/does-social-media-auto-update"
+    },
+    {
+      "source": "/Knowledge-base-and-training/does-social-media-auto-update.md",
+      "destination": "/knowledge-base-and-training/does-social-media-auto-update.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/sharing-files-with-visitors",
+      "destination": "/knowledge-base-and-training/sharing-files-with-visitors"
+    },
+    {
+      "source": "/Knowledge-base-and-training/sharing-files-with-visitors.md",
+      "destination": "/knowledge-base-and-training/sharing-files-with-visitors.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/file-size-and-storage-limits",
+      "destination": "/knowledge-base-and-training/file-size-and-storage-limits"
+    },
+    {
+      "source": "/Knowledge-base-and-training/file-size-and-storage-limits.md",
+      "destination": "/knowledge-base-and-training/file-size-and-storage-limits.md"
+    },
+    {
+      "source": "/Knowledge-base-and-training/conflicting-information",
+      "destination": "/knowledge-base-and-training/conflicting-information"
+    },
+    {
+      "source": "/Knowledge-base-and-training/conflicting-information.md",
+      "destination": "/knowledge-base-and-training/conflicting-information.md"
     },
     {
       "source": "/untitled-page-2",
@@ -299,6 +572,14 @@
     {
       "source": "/untitled-page-2.md",
       "destination": "/account-and-billing/how-double-ai-credits-work.md"
+    },
+    {
+      "source": "/actions/workflow",
+      "destination": "/actions-overview"
+    },
+    {
+      "source": "/actions/workflow.md",
+      "destination": "/actions-overview.md"
     }
   ]
 }

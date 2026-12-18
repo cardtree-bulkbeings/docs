@@ -1,0 +1,57 @@
+---
+title: "Troubleshooting"
+description: "Find the fix for a Double that will not answer, connect, join, bill correctly or behave as configured."
+---
+
+Most problems trace back to one of five places: knowledge, permissions, a channel connection, billing, or a setting that was saved in a different place than expected. Use the symptom table to reach the right guide, then work through that page's checks in order.
+
+## Start with the symptom
+
+| Symptom | Check first | Guide |
+| --- | --- | --- |
+| Cannot sign in, or the account is in the wrong workspace | Which email and workspace you used; whether an owner invited you | [Account settings](/account-and-billing/account-settings), [Workspaces](/account-and-billing/workspaces) |
+| Double gives no answer, a partial answer, or the wrong answer | Whether the right knowledge is assigned to this Double; whether sources conflict | [Conflicting information](/knowledge-base-and-training/conflicting-information), [Manage knowledge sources](/knowledge-base-and-training/managing-knowledge-sources) |
+| Knowledge was added but the Double does not use it | Source status, processing errors, and whether the source is assigned to the Double | [Knowledge overview](/knowledge-base-and-training-overview), [File size and storage limits](/knowledge-base-and-training/file-size-and-storage-limits) |
+| Answers ignore your instructions or tone | Persona rules, custom instructions, and per-person memory | [Persona](/persona), [Rules](/persona/rules), [Memory](/persona/memory) |
+| Microphone does not work, or the voice widget closes | Browser microphone permission for the site | [Microphone permissions](/voice/mic-permissions-and-auto-closing-widget) |
+| Voice sounds wrong, cuts out, or will not clone | Voice type, source audio, and supported formats | [Voice quality and troubleshooting](/voice/voice-quality-and-troubleshooting), [Supported audio formats](/voice/supported-audio-formats) |
+| A channel will not connect or shows a disconnected status | Account permissions, admin approval, and the channel's own requirements | [Channel connections](/channels/channel-connections) |
+| Slack replies, drafts, or automatic replies do not arrive | Channel connection, reply mode, and workspace permissions | [Slack](/channels/slack) |
+| Instagram or WhatsApp messages are missed or rejected | Reply window, templates, and business verification | [Instagram](/channels/instagram-messaging), [WhatsApp overview](/channels/google-chat-and-whatsapp-overview) |
+| A meeting is not joined or the Double does not speak | Meeting mode, calendar access, and join timing | [Google Meet troubleshooting](/google-meet/troubleshooting) |
+| A presentation will not start, present, or embed | Presentation status, share settings, and embed code | [Presentation troubleshooting](/actions/presentations/troubleshooting) |
+| An agent task is waiting, failed, or needs approval | The **Needs you** queue and the run's activity record | [Needs you and Activity](/hq/needs-you-and-activity), [Agents](/hq/agents) |
+| A tool action is blocked or asks for approval | Action permissions and the connected account | [Action permissions](/actions/tools/action-permissions), [Tools](/actions/tools/tools-overview) |
+| A lead is missing or has incomplete fields | Capture method, anonymous threshold, and contact record | [Lead capture troubleshooting](/lead-capture/troubleshooting) |
+| Credits drop faster than expected | The charge receipt and the component rates for that activity | [Limits and usage](/account-and-billing/limits-and-usage), [Credit unit costs](/account-and-billing/credit-unit-costs) |
+| Payment succeeded but access or credits did not update | Payment reference, plan status, and the billing workspace | [Manage your phone subscription](/account-and-billing/managing-double-phone-subscription), [Buying AI credits](/account-and-billing/buying-ai-credits) |
+| API key, webhook, or MCP connection fails | Key scope, endpoint URL, and whether the key was revoked | [Developer console](/developer-api/console), [MCP settings](/mcp/settings) |
+
+## Check these before contacting support
+
+| Check | Why it matters |
+| --- | --- |
+| Confirm the workspace | Settings and billing changes apply to one workspace; another workspace can look unchanged |
+| Confirm the Double | Knowledge, persona, voice, and channels are configured per Double |
+| Refresh after saving | Some changes apply to new conversations only, not the one already open |
+| Reconnect the channel | Expired tokens and revoked app access are common causes of silent failures |
+| Read the receipt or run record | Charges and failed steps usually name the component or permission that stopped |
+
+## Contact support
+
+Email [hello@thedouble.ai](mailto:hello@thedouble.ai) with:
+
+- The workspace name and the Double's name or handle.
+- The page or feature where the problem appears, and the exact error text.
+- When it happened, including your time zone.
+- A screenshot or screen recording for visual issues.
+- The payment or activity reference for billing and credit problems.
+
+Do not send passwords, API keys, or full card numbers.
+
+**Related:**
+
+- [What is a Double?](/what-is-ai-double)
+- [Get started checklist](/onboarding/get-started-checklist)
+- [Channel connections](/channels/channel-connections)
+- [Limits and usage](/account-and-billing/limits-and-usage)

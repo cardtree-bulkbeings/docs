@@ -1,14 +1,17 @@
 ---
-title: "Results and Testing"
+title: "Skill results and testing"
+description: "Test a saved skill like a visitor and review its sessions or responses in Results."
 ---
 
 Once a skill is saved, two more tabs appear: **Results**, where you see what happened when people used it, and **Test**, where you try it yourself exactly as a visitor would.
 
 **Where to find it:** open [Library → Skills](https://thedouble.ai/app/skills) (or a Double's Skills), then open a saved skill.
 
-**Note:** Both tabs stay disabled until the skill has been saved. The tooltip says **"Create the skill first"**. Custom skills show **"Available when custom skills launch"**.
+<Note>
+Both tabs stay disabled until the skill has been saved. The tooltip says **"Create the skill first"**. Custom skills show **"Available when custom skills launch"**.
+</Note>
 
-## Testing a skill
+## Test a skill
 
 1. Open a saved skill.
 2. Click **Test**.
@@ -16,37 +19,16 @@ Once a skill is saved, two more tabs appear: **Results**, where you see what hap
 4. Reply as a visitor would.
 5. Review the outcome in **Results**.
 
-### Role play test
-
-A role play test starts a **real session**:
-
-> A real session. It shows up in Results like any other.
-
-- The Double opens in character and responds turn by turn.
-- **Restart** starts over.
-- **Session ended** appears when the configured end condition is reached.
-- The session, transcript, and score are recorded like any visitor session.
-
-### Interview test
-
-An interview test is an interactive walk-through:
-
-> An interactive walk-through. Completed responses are saved to Results.
-
-- Questions are asked one at a time.
-- Required questions must be answered.
-- Choice questions show selectable options.
-- Answers are validated where the question expects an email, phone number, name, address, URL, or date.
-- You can type `skip`, `pass`, or `next` for an optional question.
-- Completing the walk-through saves a test response in **Results**.
+| Test type | What happens |
+| --- | --- |
+| **Role play** | Starts a **real session** that shows up in Results like any other. The Double opens in character and responds turn by turn, **Restart** starts over, and **Session ended** appears when the configured end condition is reached. The session, transcript, and score are recorded like any visitor session. |
+| **Interview** | Runs an interactive walk-through. Questions are asked one at a time, required questions must be answered, choice questions show selectable options, and answers are validated where the question expects an email, phone number, name, address, URL, or date. Type `skip`, `pass`, or `next` for an optional question. Completing the walk-through saves a test response in **Results**. |
 
 ## Results
 
 What you see depends on the kind of skill.
 
 ### Role play results
-
-Three summary cards:
 
 | Card | What it shows |
 | --- | --- |
@@ -65,15 +47,11 @@ The **Sessions** table lists:
 | **Score** | Overall score out of 100 |
 | **Status** | Session status |
 
-Empty state: *"No sessions yet. Try it yourself from the Test tab, or share your Double page."*
-
-Sessions are created by visitors and by your own tests. Feedback is owner-only — visitors never see their score during the conversation.
+Empty state: *"No sessions yet. Try it yourself from the Test tab, or share your Double page."* Sessions are created by visitors and by your own tests. Feedback is owner-only; visitors never see their score during the conversation.
 
 ### Interview results
 
-The **Responses** tab lists every completed questionnaire, newest first.
-
-Each response shows:
+The **Responses** tab lists every completed questionnaire, newest first. Each response shows:
 
 - When it was completed and its status
 - A **Score: X / Y** pill, or **Unscored (Data Collection)**
@@ -104,17 +82,15 @@ Custom previews currently have no running backend session or results. They are s
 
 ## FAQ
 
-**Why can't I open Results or Test?** Save the skill first. Custom skills wait for the new runtime.
+| Question | Answer |
+| --- | --- |
+| Why can't I open Results or Test? | Save the skill first. Custom skills wait for the new runtime. |
+| Does a Test session affect my metrics? | Role play tests count as sessions, which is useful for checking the experience. Interview tests add a response. |
+| Can visitors see their scores? | No. Role play feedback is for the owner. Interview scores appear in your responses view. |
+| Where is the transcript? | Role play sessions retain transcript data, but the current skill Results tab is a summary table, not a full transcript viewer. Interview answers are listed per response. |
+| How many responses can I export? | The CSV includes the responses currently loaded in the Results view. |
 
-**Does a Test session affect my metrics?** Role play tests count as sessions, which is useful for checking the experience. Interview tests add a response.
+## Next steps
 
-**Can visitors see their scores?** No. Role play feedback is for the owner. Interview scores appear in your responses view.
-
-**Where is the transcript?** Role play sessions retain transcript data, but the current skill Results tab is a summary table, not a full transcript viewer. Interview answers are listed per response.
-
-**How many responses can I export?** The CSV includes the responses currently loaded in the Results view.
-
-**Next steps:**
-
-- [Role Play Skills](/actions/skills/roleplay)
-- [Interview Skills](/actions/skills/interview)
+- [Role play skills](/actions/skills/roleplay)
+- [Interview skills](/actions/skills/interview)

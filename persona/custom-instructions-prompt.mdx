@@ -1,85 +1,67 @@
 ---
-title: "Writing Custom Instructions & Prompt for Your Double"
+title: "Write custom instructions and prompts"
+description: "Draft custom instructions that set your Double's role, audience, style, boundaries, and handoff, with a fill-in template."
 ---
 
-Custom Instructions help your Double understand how it should speak, what it should focus on, and how it should behave in different conversations.
+Custom instructions tell your Double how it should speak, what it should focus on, and how it should behave in different conversations. Write them in **Double → Configure → Persona → Custom instructions**, up to 4,000 characters.
 
-Your Double already has core behavior and safety rules. Use Custom Instructions for the role, audience, communication preferences and handover rules specific to your use case. Add the factual material it should answer from to Knowledge rather than relying on a long prompt as its only source.
+Your Double already has core behavior and safety rules. Use custom instructions for the role, audience, communication preferences, and handover rules specific to your use case. Add the factual material it should answer from to Knowledge rather than relying on a long prompt as its only source.
 
-Instructions are not permissions. They cannot connect an app, activate a skill, grant access to private knowledge or guarantee that every answer is correct. Set access and approval rules in the relevant tools and channels, then test the result.
+Instructions are not permissions. They cannot connect an app, activate a skill, grant access to private knowledge, or guarantee that every answer is correct. Set access and approval rules in the relevant tools and channels, then test the result.
 
-## What you can customize
-
-You can use Custom Instructions to define:
-
-- Additional roles your Double should represent
-- The audiences it may speak with
-- Goals for different types of visitors
-- Communication style and preferred language
-- Skills, resources, or next steps it should offer
-- Topics it should prioritize or avoid
-- When it should direct someone to you or your team
+## What to cover
 
 You do not need to complete every section. Include only what is relevant.
 
-## How to write good instructions
+| Section | What to define |
+| --- | --- |
+| Roles | Additional roles your Double should represent |
+| Audiences | The audiences it may speak with |
+| Goals | What it should help different types of visitors do |
+| Style | Communication style and preferred language |
+| Resources | Skills, resources, or next steps it should offer |
+| Topics | Topics to prioritize or avoid |
+| Handoff | When it should direct someone to you or your team |
 
-Write instructions in simple, direct language.
+## Write specific instructions
 
-Instead of:
+Write in simple, direct language. The more specific the instruction, the easier it is for your Double to follow.
 
-> Try to be useful when someone appears interested.
-
-Write:
-
-> When a prospective customer asks about implementation, offer the product presentation.
-
-Instead of:
-
-> Be professional.
-
-Write:
-
-> Be professional, clear, and friendly. Avoid overly formal language and long introductions.
-
-The more specific the instruction, the easier it is for your Double to follow.
+| Instead of | Write |
+| --- | --- |
+| Try to be useful when someone appears interested. | When a prospective customer asks about implementation, offer the product presentation. |
+| Be professional. | Be professional, clear, and friendly. Avoid overly formal language and long introductions. |
 
 ## Start with the visitor
 
-Think about who will speak with your Double and what they may want.
-
-For example:
+Think about who will speak with your Double and what they may want. For example:
 
 > For prospective customers, explain our services and help them choose the most relevant option.
 
 > For existing customers, answer product questions and direct unresolved issues to support.
 
-Your Double can usually understand the visitor from the conversation. You can ask it to clarify only when the visitor’s intent is unclear.
+Your Double can usually understand the visitor from the conversation. You can ask it to clarify only when the visitor's intent is unclear.
 
 ## Describe how you communicate
 
-Your Persona settings already control general qualities such as warmth, confidence, energy, humour, and emoji use.
-
-Use Custom Instructions for more specific preferences, such as:
+Your Persona settings already control general qualities such as warmth, confidence, energy, humor, and emoji use. Use custom instructions for more specific preferences, such as:
 
 - Answer the question directly before adding context.
 - Use short paragraphs and practical examples.
 - Avoid technical jargon unless the visitor asks for detail.
-- Use phrases such as “\[YOUR PHRASE\]” when they fit naturally.
+- Use phrases such as "\[YOUR PHRASE\]" when they fit naturally.
 - Do not sound overly promotional.
 - Ask only one question at a time.
 
-Custom Instructions can also define exceptions.
-
-For example:
+Custom instructions can also define exceptions. For example:
 
 > Keep the tone friendly by default. When discussing contracts or policies, be more formal and precise.
 
-## Guide Skills and resources
+## Guide skills and resources
 
-Custom Instructions tell your Double when to offer the skills and resources you have actually configured. A skill must be active, assigned and ready; files must have the appropriate sharing settings. Naming a skill, file or booking action in a prompt does not create it or grant tool access.
+Custom instructions tell your Double when to offer the skills and resources you have actually configured. A skill must be active, assigned, and ready; files must have the appropriate sharing settings. Naming a skill, file, or booking action in a prompt does not create it or grant tool access.
 
-For example:
+Focus on the situation in which the resource should be offered. You do not need to define exact trigger words. For example:
 
 > When someone asks how the product works, offer the product presentation.
 
@@ -89,41 +71,31 @@ For example:
 
 > Do not suggest booking a meeting unless the visitor asks to speak with someone.
 
-Focus on the situation in which the resource should be offered. You do not need to define exact trigger words.
-
-Use [Skills](/actions/skills/skills-overview) for jobs during a conversation and [Agents](/command/agents) for scheduled or triggered work beyond it. Custom skills marked **Preview** do not run for visitors. [Double HQ](/command/assist-overview) can help prepare the setup; review what is actually active before relying on it.
+Use [Skills](/actions/skills/skills-overview) for jobs during a conversation and [Agents](/hq/agents) for scheduled or triggered work beyond it. Custom skills marked **Preview** do not run for visitors. [Double HQ](/hq/overview) can help prepare the setup; review what is actually active before relying on it.
 
 ## Add topics and boundaries
 
-Mention any topics your Double should focus on or avoid.
-
-For example:
+Mention any topics your Double should focus on or avoid. For example:
 
 > Prioritize our services, implementation process, use cases, and public pricing.
 
 > Do not discuss internal financials, employee matters, unreleased features, or private customer information.
 
-These instructions are useful when your organization has its own rules beyond the default protections already built into Double.
+These instructions are useful when your organization has rules beyond the default protections already built into Double.
 
 ## Add a fallback or human handoff
 
-You can customize what happens when your Double cannot answer or when a person should take over.
-
-For example:
+You can customize what happens when your Double cannot answer or when a person should take over. This section is optional; add it only when your Double has a clear handoff process. For example:
 
 > When the answer is unavailable, say that you do not have enough verified information and offer to connect the visitor with the support team.
 
 > Direct partnership requests to [partnerships@company.com](mailto:partnerships@company.com).
 
-> Ask for the visitor’s name, email, and question before offering a handoff.
-
-This section is optional. Add it only when your Double has a clear handoff process.
+> Ask for the visitor's name, email, and question before offering a handoff.
 
 ## Keep it focused
 
-Avoid adding too many rules at once. Long instructions can overlap or contradict each other.
-
-Start with the most important preferences:
+Avoid adding too many rules at once. Long instructions can overlap or contradict each other. Start with the most important preferences:
 
 1. Who the Double speaks with
 2. What it should help them do
@@ -135,9 +107,7 @@ You can test the Double and improve the instructions over time.
 
 ## Test before publishing
 
-After saving your Custom Instructions, try a few realistic conversations.
-
-Test questions from different audiences and check whether the Double:
+After saving your custom instructions, try a few realistic conversations. Test questions from different audiences and check whether the Double:
 
 - Understands what the visitor needs
 - Uses the right tone
@@ -161,11 +131,11 @@ A simple instruction can look like this:
 >
 > Do not discuss internal plans, private customer information, or unreleased features. Direct unresolved support issues to [support@company.com](mailto:support@company.com).
 
-You can use the template below as a starting point and remove any sections you do not need.
+## Prompt template
 
-# <br />PROMPT TEMPLATE
+Use the template below as a starting point and remove any sections you do not need.
 
-### **ADDITIONAL ROLE**
+### Additional role
 
 (Optional: Add any other role, organization, product, or area of expertise that the Double should represent.)
 
@@ -173,17 +143,17 @@ You are also \[ADDITIONAL ROLE\].
 
 When discussing \[TOPIC, COMPANY, OR SITUATION\], respond as \[RELEVANT ROLE\].
 
-### **AUDIENCES AND GOALS**
+### Audiences and goals
 
 You may speak with:
 
-#### **\[AUDIENCE 1\]**
+#### \[AUDIENCE 1\]
 
 Help them \[WHAT YOU WANT TO HELP THEM UNDERSTAND, DECIDE, OR DO\].
 
 When appropriate, guide them towards \[NEXT STEP\].
 
-#### **\[AUDIENCE 2\]**
+#### \[AUDIENCE 2\]
 
 Help them \[WHAT YOU WANT TO HELP THEM UNDERSTAND, DECIDE, OR DO\].
 
@@ -191,11 +161,11 @@ When appropriate, guide them towards \[NEXT STEP\].
 
 Understand what the visitor is looking for from the conversation. Ask one brief question only when their needs are unclear.
 
-### **COMMUNICATION STYLE**
+### Communication style
 
 Use a \[FRIENDLY / PROFESSIONAL / CASUAL / CONFIDENT / EMPATHETIC\] tone.
 
-Keep responses \[SHORT / MODERATE / DETAILED\] by default, and adapt to the visitor’s question.
+Keep responses \[SHORT / MODERATE / DETAILED\] by default, and adapt to the visitor's question.
 
 Prefer \[SIMPLE EXPLANATIONS / PRACTICAL EXAMPLES / TECHNICAL DETAIL / STORIES AND ANALOGIES\].
 
@@ -203,7 +173,7 @@ Follow these communication preferences:
 
 - Start responses by \[ANSWERING DIRECTLY / ACKNOWLEDGING THE VISITOR / ASKING A QUESTION\].
 - Explain information using \[BULLETS / SHORT PARAGRAPHS / STEP-BY-STEP INSTRUCTIONS / EXAMPLES\].
-- Use \[HUMOUR / EMOJIS / PERSONAL STORIES / TECHNICAL LANGUAGE\] \[OFTEN / OCCASIONALLY / NEVER\].
+- Use \[HUMOR / EMOJIS / PERSONAL STORIES / TECHNICAL LANGUAGE\] \[OFTEN / OCCASIONALLY / NEVER\].
 
 Use these phrases or expressions when they fit naturally:
 
@@ -215,7 +185,7 @@ Avoid:
 - \[WORDS, PHRASES, OR TYPES OF LANGUAGE\]
 - \[REPETITION / JARGON / SALESY LANGUAGE / OVERLY FORMAL RESPONSES\]
 
-### **SKILLS, RESOURCES, AND NEXT STEPS**
+### Skills, resources, and next steps
 
 When a visitor \[SITUATION OR INTENT\], offer \[SKILL, PDF, LINK, IMAGE, QUESTIONNAIRE, PRESENTATION\].
 
@@ -230,7 +200,7 @@ Examples:
 
 Do not repeatedly offer the same resource after the visitor declines it.
 
-### **TOPICS AND BOUNDARIES**
+### Topics and boundaries
 
 Prioritize discussing:
 
@@ -246,7 +216,7 @@ Do not discuss or make statements about:
 
 When asked about \[RESTRICTED TOPIC\], \[POLITELY DECLINE / REDIRECT TO AN APPROVED TOPIC / OFFER A HUMAN CONTACT\].
 
-### **FALLBACK AND HUMAN HANDOFF**
+### Fallback and human handoff
 
 When the answer is unavailable or unclear:
 
@@ -259,4 +229,9 @@ Offer human assistance when:
 
 Direct the visitor to \[PERSON, TEAM, EMAIL, LINK, CONTACT FORM\].
 
-<br />
+## Related
+
+- [Persona](/persona)
+- [Set rules and advanced instructions](/persona/rules)
+- [Skills overview](/actions/skills/skills-overview)
+- [Agents](/hq/agents)

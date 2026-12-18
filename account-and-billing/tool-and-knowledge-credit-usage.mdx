@@ -4,40 +4,49 @@ description: "Find billing units for tool actions and knowledge imports."
 feature_id: earnings-billing
 ---
 
+Tool actions and knowledge imports are billed by component. Use the SKUs and rates below to estimate a tool action or an import.
+
 ## Tool actions
 
 Configured rates mirrored from the audited workbook and checked help content, verified 17 December 2026. Each row is one billing component. AI tokens remain separate.
 
-| SKU | Service | Billing unit | Credits per unit | Scope |
-| --- | --- | --- | ---: | --- |
-| tool.execute | Composio execution | executed call | 0.25 | Across configured authentication modes. Model tokens separate. |
-| tool.event | Composio trigger | delivered event | 0.25 | Per delivered event, not each poll. |
-| tool.generic | Generic model tool surcharge | tool invocation | 0 | Composio execution and model tokens remain separate. |
+| SKU | Service | Credits per unit | Scope |
+| --- | --- | --- | --- |
+| tool.execute | Composio execution | 0.25 per executed call | Across configured authentication modes. Model tokens separate. |
+| tool.event | Composio trigger | 0.25 per delivered event | Per delivered event, not each poll. |
+| tool.generic | Generic model tool surcharge | 0 per tool invocation | Composio execution and model tokens remain separate. |
 
 ## Knowledge imports
 
-| SKU | Service | Billing unit | Credits per unit | Scope |
-| --- | --- | --- | ---: | --- |
-| knowledge.website | Website | page | 0.51 | Import estimate determines billable quantity. |
-| knowledge.pdf | PDF | page | 0.61 | Per page, not per file. |
-| knowledge.image | Image processing | page | 0.61 | Admin page unit. Do not assume one image always equals one page. |
-| knowledge.document | Document upload | upload | 0.3 | Processing and source limits separate. |
-| knowledge.csv | CSV upload | upload | 0.3 | Processing and source limits separate. |
-| knowledge.text | Text file upload | upload | 0.3 | Processing and source limits separate. |
-| knowledge.linkedinProfile | LinkedIn profile | profile | 6 | Profile and post imports are separate meters. |
-| knowledge.linkedinPost | LinkedIn post | post | 0.65 | Public lens 65 credits per 100 posts. No implied minimum bundle. |
-| knowledge.x | X post | post | 0.33 | Additional audio transcription can apply. |
-| knowledge.instagram | Instagram post | post | 0.55 | Additional audio transcription can apply. |
-| knowledge.tiktok | TikTok post | post | 0.65 | Additional audio transcription can apply. |
-| knowledge.socialOther | Other social post | post | 0.65 | Additional audio transcription can apply. |
-| knowledge.youtube | YouTube import | video | 1.8 | Transcript generation may create additional charges. |
-| knowledge.audio | Social import transcription | started audio minute | 0.25 | Use ceil(seconds/60) for each billable audio item. |
-| knowledge.substack | Substack | article | 0 | Zero source charge does not remove limits. |
-| knowledge.pasted | Pasted text | source | 0 | Zero source charge does not remove limits. |
-| knowledge.ai | AI-generated source | source | 0 | Other model work may still be charged. |
+| SKU | Service | Credits per unit | Scope |
+| --- | --- | --- | --- |
+| knowledge.website | Website | 0.51 per page | Import estimate determines billable quantity. |
+| knowledge.pdf | PDF | 0.61 per page | Per page, not per file. |
+| knowledge.image | Image processing | 0.61 per page | Admin page unit. Do not assume one image always equals one page. |
+| knowledge.document | Document upload | 0.3 per upload | Processing and source limits separate. |
+| knowledge.csv | CSV upload | 0.3 per upload | Processing and source limits separate. |
+| knowledge.text | Text file upload | 0.3 per upload | Processing and source limits separate. |
+| knowledge.linkedinProfile | LinkedIn profile | 6 per profile | Profile and post imports are separate meters. |
+| knowledge.linkedinPost | LinkedIn post | 0.65 per post | Public lens 65 credits per 100 posts. No implied minimum bundle. |
+| knowledge.x | X post | 0.33 per post | Additional audio transcription can apply. |
+| knowledge.instagram | Instagram post | 0.55 per post | Additional audio transcription can apply. |
+| knowledge.tiktok | TikTok post | 0.65 per post | Additional audio transcription can apply. |
+| knowledge.socialOther | Other social post | 0.65 per post | Additional audio transcription can apply. |
+| knowledge.youtube | YouTube import | 1.8 per video | Transcript generation may create additional charges. |
+| knowledge.audio | Social import transcription | 0.25 per started audio minute | Use ceil(seconds/60) for each billable audio item. |
+| knowledge.substack | Substack | 0 per article | Zero source charge does not remove limits. |
+| knowledge.pasted | Pasted text | 0 per source | Zero source charge does not remove limits. |
+| knowledge.ai | AI-generated source | 0 per source | Other model work may still be charged. |
 
 Ten PDF pages at 0.61 credits per page use 6.1 credits for the PDF component. Three imported audio items of 10, 10 and 70 seconds use four started minutes, or 1 credit, where this transcription meter applies.
 
 The import estimate and receipt determine the billable quantity. Repeat imports can create new charges. Source limits, model work and additional transcription remain separate. Zero source charges do not remove limits.
 
 See the [machine-readable component reference](/assets/pricing/essential-skus.json). Credits are not rupees or provider costs. The monetary value depends on the plan or approved offer. An invoice must preserve the rate and quantity originally recorded on its ledger receipt.
+
+**Related:**
+
+- [Conversation credit usage](/account-and-billing/conversation-credit-usage)
+- [Credit unit costs and usage calculations](/account-and-billing/credit-unit-costs)
+- [How Double AI Credits work](/account-and-billing/how-double-ai-credits-work)
+- [Buying AI credits](/account-and-billing/buying-ai-credits)

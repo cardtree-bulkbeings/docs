@@ -1,10 +1,11 @@
 ---
-title: "Skills Overview"
+title: "Skills overview"
+description: "See what Skills your Double can run, how to find them, and when a skill runs."
 ---
 
-**Skills** give your Double abilities beyond chatting — practising a scenario, running an interview, handing over files, presenting a deck, or following your own instructions with tools.
+**Skills** give your Double abilities beyond chatting: practicing a scenario, running an interview, handing over files, presenting a deck, or following your own instructions with tools.
 
-A skill is a job **inside a conversation**. Use [Agents](/command/agents) for scheduled or triggered work beyond that conversation, and [Tools](/actions/tools/tools-overview) for the apps a job may use. Describing a skill in words does not by itself activate it or grant tool access; custom skills marked **Preview** do not execute for visitors.
+A skill is a job **inside a conversation**. Use [Agents](/hq/agents) for scheduled or triggered work beyond that conversation, and [Tools](/actions/tools/tools-overview) for the apps a job may use. Describing a skill in words does not by itself activate it or grant tool access; custom skills marked **Preview** do not execute for visitors.
 
 **Where to find them:** [Library → Skills](https://thedouble.ai/app/skills) for all skills, or open a Double → **Configure → Skills** for that Double's skills.
 
@@ -12,7 +13,7 @@ A skill is a job **inside a conversation**. Use [Agents](/command/agents) for sc
 
 | Type | What it does |
 | --- | --- |
-| **Role play** | People practise a conversation while your Double plays a role |
+| **Role play** | People practice a conversation while your Double plays a role |
 | **Interview** | Your Double asks set questions and collects the answers |
 | **Share assets** | Hands files and links to visitors when they ask |
 | **Presentation** | Presents a slide deck and answers questions about it |
@@ -20,26 +21,30 @@ A skill is a job **inside a conversation**. Use [Agents](/command/agents) for sc
 
 Files, links, and social content live in **Knowledge**. Gmail and Calendar live in **Tools**. Skills use them without you configuring them twice.
 
-**Note:** Older built-in skills such as Display Image, Share PDF, Link Embed, and Embed Social Content are now handled through **Knowledge** and the **Share assets** skill. Gmail and Calendar skills are configured through **Tools**.
+<Note>
+Older built-in skills such as Display Image, Share PDF, Link Embed, and Embed Social Content are now handled through **Knowledge** and the **Share assets** skill. Gmail and Calendar skills are configured through **Tools**.
+</Note>
 
 ## How skills are organized
 
 1. Go to **Library → Skills**.
 2. Start with a purpose-built skill, a template, or **Build your own**.
-3. Browse **Your skills** — the list shows **Name**, **Type**, **Assigned**, **Updated**, and **Status**.
+3. Browse **Your skills**. The list shows **Name**, **Type**, **Assigned**, **Updated**, and **Status**.
 4. Search with **Find anything**, or filter by type or Double.
 
 Inside a Double, the same list is filtered to that Double, and new skills are assigned to it automatically.
 
 ## When a skill runs
 
-A skill must be:
+A skill must meet all three conditions:
 
-- **Active** — paused and draft skills do not run.
-- **Assigned** to the Double the visitor is using.
-- **Matched** by the conversation.
+| Condition | What it means |
+| --- | --- |
+| **Active** | Paused and draft skills do not run |
+| **Assigned** | The skill is assigned to the Double the visitor is using |
+| **Matched** | The conversation matches the skill |
 
-Double decides when a skill applies from its description; exact **start phrases** help matching but do not override active status, assignment, consent, or runtime restrictions.
+Double decides when a skill applies from its description. Exact **start phrases** help matching but do not override active status, assignment, consent, or runtime restrictions.
 
 ## Statuses
 
@@ -53,15 +58,15 @@ Double decides when a skill applies from its description; exact **start phrases*
 ## What to know
 
 - Each skill focuses on one job; multiple skills can run on the same Double.
-- Skills are reusable — build once, then assign to any Double.
+- Skills are reusable: build once, then assign to any Double.
 - Pausing keeps the configuration; deleting removes it everywhere.
 - Skills that need a connected tool, a deck, or shareable files show as needing setup until that piece is ready.
 - Custom skills currently save as browser-local previews; they do not execute for visitors.
 
-**Next steps:**
+## Next steps
 
-- [Creating a Skill](/actions/skills/creating-a-skill)
-- [Role Play Skills](/actions/skills/roleplay)
-- [Interview Skills](/actions/skills/interview)
-- [Results and Testing](/actions/skills/skill-results-and-testing)
-- [Sharing Assets and AI Skills](/skills-sharing-assets-and-ai-skills)
+- [Create a skill](/actions/skills/creating-a-skill)
+- [Role play skills](/actions/skills/roleplay)
+- [Interview skills](/actions/skills/interview)
+- [Skill results and testing](/actions/skills/skill-results-and-testing)
+- [Sharing assets and AI skills](/skills-sharing-assets-and-ai-skills)

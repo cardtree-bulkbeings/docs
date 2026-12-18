@@ -1,0 +1,43 @@
+---
+title: "Share artifacts and use them in ChatGPT or Claude"
+description: "Share a Double artifact with a link, control what viewers can do, and open artifacts from ChatGPT or Claude over MCP."
+---
+
+You can share any Double document or live dashboard with teammates or clients using a link. You can also open your Double artifacts inside **ChatGPT** or **Claude** over MCP.
+
+## Share an artifact with a link
+
+1. Open the artifact in **Double HQ**.
+2. Click the **Share** icon in the top-right header.
+3. Click **Create link** and copy the `/a/...` URL.
+
+### Sharing modes
+
+| Mode | Who can open it | What they can do |
+| --- | --- | --- |
+| **View-only link** (default) | Anyone with the link, no sign-in required | View the document or live dashboard. Phone numbers are masked automatically, and external action buttons are turned off |
+| **Team collaborative link** | Teammates who sign in to The Double (free account) | View live data and add, edit, tag, or assign rows on boards and mini-CRMs. External CRM and channel action buttons stay owner-only |
+
+### Template duplication
+
+When **Allow viewers to duplicate template** is turned on (enabled by default), anyone viewing your shared link can click **Duplicate to my Double** in the footer to copy the dashboard layout into their own Double.
+
+Duplicating copies only the layout and structure. Your private rows, conversations, recordings, and connected-tool targets (like your Google Chat space or CRM workspace) are **never** copied.
+
+### Turn off a link
+
+Open **Share** on the artifact and click **Turn off link** (or delete the artifact). The shared URL stops working immediately.
+
+## Open artifacts in ChatGPT or Claude
+
+After you [connect your Double through MCP](/mcp/settings):
+
+- **Create from ChatGPT or Claude:** ask your AI app to build a dashboard, monitoring board, or mini-CRM using your Double. Double creates and saves the live artifact in your account.
+- **View inline:** ask to open any of your Double artifacts (using `show_artifact`). Supported apps render a live preview inside the conversation, with a one-click **Open in Double HQ** button to expand to full canvas, pin to your sidebar, or share with your team.
+- **Plain-text fallback:** in MCP clients that don't render inline widgets yet, Double returns a clean data summary and the direct link to open the artifact in Double HQ.
+
+## Related guides
+
+- [Artifacts: live dashboards, mini-apps, and documents](/hq/artifacts)
+- [Monitor conversations and build mini-CRMs](/hq/artifacts-monitoring-and-crm)
+- [Connect an AI app through MCP](/mcp/settings)

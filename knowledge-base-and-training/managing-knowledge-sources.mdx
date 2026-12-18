@@ -1,0 +1,81 @@
+---
+title: "Managing knowledge sources"
+description: "Assign, organize, edit, refresh, and delete sources in your Knowledge library."
+---
+
+Keep sources accurate by editing, refreshing, moving, and removing them. All sources live in one table in **Knowledge**, where you can search and filter by source type or Double.
+
+## Source menu actions
+
+| Action | What it does |
+| --- | --- |
+| **Assign** | Adds the source to one or more Doubles |
+| **Move** | Moves the source to another folder |
+| **Rename**, **Edit**, **Delete** | Changes or removes the source |
+| **Retry** | Retries a source that failed |
+| **Sharing** | Lets your Double send the file to visitors |
+| **Present** | Starts a new Presentation skill from a PDF |
+
+## Update a source
+
+| Source type | How to update it |
+| --- | --- |
+| Text and LLM Knowledge | **Edit** them directly |
+| Files and images | Upload the new version, assign it to the right Doubles, then remove the outdated version |
+| Websites | Adding the same URL can reuse the existing source; check its status and content before removing anything |
+| Social sources | Use the refresh options offered for that source |
+| Google Drive | **Sync Now** or automatic updates |
+
+YouTube and Substack do not have the scheduled social refresh controls.
+
+## Delete a source
+
+Open the source's menu, click **Delete**, then read the confirmation.
+
+| Where you delete | What happens |
+| --- | --- |
+| Central Knowledge library | **Delete permanently** removes the source from the library, including access for other Doubles using it |
+| One Double's Knowledge | **Remove from this Double** keeps the source in your library; choose **Delete permanently** instead if nothing else uses it |
+| A shared source, from a Double | **Delete everywhere** removes it for everyone using it |
+| Several sources, from a Double | Shared sources are removed from that Double; sources used only there are deleted permanently |
+
+Removing an assignment does not free the source's training words; permanent deletion does. To stop one Double using a source, use the remove-only option rather than **Delete everywhere**.
+
+Removing a folder from a Double also removes that Double's assignments to its subfolders and contained sources. A nested folder can move to the central library's top level. Check the central folder layout and other Doubles after removing a shared folder.
+
+## Folders and website groups
+
+- **New folder** creates a folder; **Move** puts sources into it.
+- **Move** changes the existing source's location. Check Double assignments after moving a source into or out of an assigned folder.
+- Moving a website group can move several pages. Check the affected pages afterward, especially if the operation reports an error.
+- The current Knowledge menus do not offer a copy action. To reuse a source across Doubles, assign the existing source.
+- When deleting a central folder, choose whether to keep its contents. Keeping contents moves them to the parent folder, or to the top level if there is no parent. Deleting contents also affects subfolders and their sources.
+
+## Edit imported content
+
+Use **Edit** where available, save your changes, and wait for processing before testing answers. Editing a shared source affects every Double assigned to it.
+
+If you see a version-conflict message, keep a copy of your changes, reload the latest content, and apply your edits again. A manual edit pauses that source's scheduled auto-refresh. Review the source menu before enabling refresh again, because future imports can change the content.
+
+## Failed or incomplete imports
+
+1. Read the source's status and error message.
+2. Check the input, connection, training-word allowance, and available credits.
+3. Use **Retry** where offered, then wait for processing and inspect the result.
+
+For a partial website import, check which pages reached the library before submitting the missing URLs. A website retry can require credits again, and a failed import does not by itself prove that no credits were used. Check the import result and your usage before retrying repeatedly.
+
+## Good practice
+
+- Review sources regularly and remove outdated files and websites.
+- Set auto-refresh on social accounts you post to often.
+- Use folders to assign related sources together.
+
+## Related
+
+- [Knowledge overview](/knowledge-base-and-training-overview)
+- [Global knowledge base](/knowledge-base-and-training/global-knowledge-base)
+- [Does social media auto-update?](/knowledge-base-and-training/does-social-media-auto-update)
+- [File size and storage limits](/knowledge-base-and-training/file-size-and-storage-limits)
+
+[Open Knowledge in the app](https://thedouble.ai/app/knowledge-base). Sign in if needed.

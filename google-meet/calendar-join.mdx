@@ -1,28 +1,32 @@
 ---
-title: "Calendar Join"
+title: Join meetings from Google Calendar
+description: Connect Google Calendar so your Double joins eligible Google Meet events automatically.
 ---
 
-Let your Double join eligible Google Meet events automatically.
+Calendar Join lets your Double join eligible Google Meet events on its own.
 
-## **How to turn on Calendar Join**
+## Turn on Calendar Join
 
-1. Open [Channels](https://thedouble.ai/app/channels) → your Double's **Google Meet → Calendar**
-2. Click **Connect Google Calendar** and sign in
-3. Choose a **Calendar**
-4. Choose a **Join lead time**: at the start time, or 1, 2, 5, or 10 minutes before
-5. Optionally set **Only meetings named** to match part of a meeting title; leave it empty for all eligible meetings
-6. Turn on **Calendar Join** and check for save or connection errors
+1. Open [Channels](https://thedouble.ai/app/channels) → your Double's **Google Meet → Calendar**.
+2. Click **Connect Google Calendar** and sign in.
+3. Choose a **Calendar**.
+4. Choose a **Join lead time**: at the start time, or 1, 2, 5, or 10 minutes before.
+5. Optionally set **Only meetings named** to match part of a meeting title; leave it empty for all eligible meetings.
+6. Turn on **Calendar Join** and check for save or connection errors.
 
-## **Which events are joined**
+## Which events are joined
 
-- Events with a Google Meet link and a real start time, in the next 24 hours
-- Declined, cancelled, all-day, ended, invalid-time, and Meet-less events are skipped. A title filter can exclude other events
+| Event | What happens |
+| --- | --- |
+| Has a Google Meet link and a real start time, in the next 24 hours | Your Double joins |
+| Declined, canceled, all-day, ended, invalid-time, or without a Meet link | Skipped |
+| Title does not match **Only meetings named** | Skipped |
 
-## **Managing upcoming meetings**
+## Track upcoming meetings
 
 The **Upcoming & recent** list shows each meeting and its status:
 
-| **Status** | **What it means** |
+| Status | What it means |
 | --- | --- |
 | **Scheduled** | Your Double will join at the lead time |
 | **Joining** | Your Double is on its way in |
@@ -32,19 +36,20 @@ The **Upcoming & recent** list shows each meeting and its status:
 | **Skipped** | Your Double won't join, or didn't |
 | **Failed** | The join didn't work. The row shows the reason |
 
-- Click **Skip** on a scheduled meeting to keep your Double out of it; use the offered undo/restore action if you change your mind
-- Click **Check now** to look for new meetings straight away
+Click **Skip** on a scheduled meeting to keep your Double out of it, and use the offered undo or restore action if you change your mind. Click **Check now** to look for new meetings right away.
 
-## **What to know**
+## What to know
 
-- Calendar Join only reads your calendar. It never posts to Google Calendar
-- The bot joins as an AI assistant and leaves after four hours at the latest
-- Changing the selected calendar turns Calendar Join off until you turn it back on. Reconnecting an account can retain a still-accessible saved calendar and enabled state; check the result rather than assuming every account change resets it
-- If Google stops accepting saved access, click **Reconnect** and check Calendar Join's status. A temporary account-list failure does not necessarily mean the saved connection was removed
-- Calendar meetings use credits and voice minutes, just like a manual join
-- Calendar meetings use the opening instruction and participant name saved for this Double
+| Topic | Detail |
+| --- | --- |
+| Calendar access | Calendar Join only reads your calendar. It never posts to Google Calendar |
+| Bot identity | The bot joins as an AI assistant and leaves after four hours at the latest |
+| Calendar changes | Changing the selected calendar turns Calendar Join off until you turn it back on. Reconnecting an account can retain a still-accessible saved calendar and enabled state, so check the result rather than assuming every account change resets it |
+| Access errors | If Google stops accepting saved access, click **Reconnect** and check Calendar Join's status. A temporary account-list failure does not necessarily mean the saved connection was removed |
+| Credits | Calendar meetings use credits and voice minutes, as with a manual join |
+| Meeting defaults | Calendar meetings use the opening instruction and participant name saved for this Double |
 
-**Next steps:**
+## Next steps
 
-- [Meeting Settings](/google-meet/meeting-settings)
-- [After the Meeting](/google-meet/after-the-meeting)
+- [Google Meet settings](/google-meet/meeting-settings)
+- [Review a past meeting](/google-meet/after-the-meeting)
