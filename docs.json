@@ -20,6 +20,40 @@
     }
   },
   "navigation": {
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Get started",
+          "icon": "rocket",
+          "href": "/"
+        },
+        {
+          "anchor": "Build your Double",
+          "icon": "wrench",
+          "href": "/identity"
+        },
+        {
+          "anchor": "Double HQ",
+          "icon": "robot",
+          "href": "/hq/overview"
+        },
+        {
+          "anchor": "Channels & growth",
+          "icon": "megaphone",
+          "href": "/channels/channel-connections"
+        },
+        {
+          "anchor": "Plans & billing",
+          "icon": "credit-card",
+          "href": "/account-and-billing/how-double-ai-credits-work"
+        },
+        {
+          "anchor": "Developers",
+          "icon": "code",
+          "href": "/mcp/settings"
+        }
+      ]
+    },
     "tabs": [
       {
         "tab": "Get started",
