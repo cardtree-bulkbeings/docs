@@ -2,3 +2,34 @@
 .nav-logo {
   height: calc(var(--spacing) * 8);
 }
+
+/* Sidebar category anchors, on-brand: ink at rest, cobalt accent on hover/active
+   (BRAND-GUIDELINES §2: accent #2F43F2 light / #A3B0FF dark; hue is reserved for capabilities). */
+a.nav-anchor { --cat-ui: #2F43F2; border-radius: 6px; transition: background-color .15s, color .15s; }
+.dark a.nav-anchor { --cat-ui: #A3B0FF; }
+a.nav-anchor:hover { color: var(--cat-ui) !important; background-color: color-mix(in srgb, var(--cat-ui) 8%, transparent); }
+a.nav-anchor:hover svg { background-color: var(--cat-ui) !important; }
+a.nav-anchor[data-active-category="true"] {
+  color: var(--cat-ui) !important;
+  font-weight: 600;
+  background-color: color-mix(in srgb, var(--cat-ui) 12%, transparent);
+  box-shadow: inset 3px 0 0 var(--cat-ui);
+}
+a.nav-anchor[data-active-category="true"] svg { background-color: var(--cat-ui) !important; }
+
+/* Square on every sidebar group title so headings line up and read as one pattern.
+   Capability groups get their brand colour (BRAND-GUIDELINES §2.2); everything else is ink. */
+.sidebar-group-header::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  flex: none;
+  background: var(--cap, #9A9CAD);
+}
+.dark .sidebar-group-header::before { background: var(--cap, #6A6D82); }
+.sidebar-group-header[data-capability="knowledge"] { --cap: #6A2CF5; }
+.sidebar-group-header[data-capability="personality"] { --cap: #FF4FAE; }
+.sidebar-group-header[data-capability="voice"] { --cap: #16B0FA; }
+.sidebar-group-header[data-capability="channels"] { --cap: #2F43F2; }
+.sidebar-group-header[data-capability="actions"] { --cap: #FF7417; }
