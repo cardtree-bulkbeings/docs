@@ -43,7 +43,7 @@
       "creditsPerUnit": 88.125,
       "section": "model",
       "rounding": "receipt",
-      "notes": "Component rate. Cached input counted once.",
+      "notes": "Peak rate. Half this rate outside 01:00-04:00 and 06:00-10:00 UTC, Monday to Friday. Cached input counted once.",
       "source": "LLM & STT Rates!A67:L77"
     },
     {
@@ -53,7 +53,7 @@
       "creditsPerUnit": 1.41,
       "section": "model",
       "rounding": "receipt",
-      "notes": "Component rate. Cached input counted once.",
+      "notes": "Peak rate. Half this rate outside 01:00-04:00 and 06:00-10:00 UTC, Monday to Friday. Cached input counted once.",
       "source": "LLM & STT Rates!A67:L77"
     },
     {
@@ -63,7 +63,7 @@
       "creditsPerUnit": 423,
       "section": "model",
       "rounding": "receipt",
-      "notes": "Component rate. Cached input counted once.",
+      "notes": "Peak rate. Half this rate outside 01:00-04:00 and 06:00-10:00 UTC, Monday to Friday. Cached input counted once.",
       "source": "LLM & STT Rates!A67:L77"
     },
     {
@@ -409,21 +409,21 @@
     {
       "sku": "phone.carrier.in",
       "label": "Inbound carrier",
-      "unit": "carrier billed minute",
+      "unit": "started minute",
       "creditsPerUnit": 0.3,
       "section": "carrier",
       "rounding": "receipt",
-      "notes": "Carrier only. Speech and model usage separate.",
+      "notes": "Carrier only. Connected time rounds up to whole minutes per call; some accounts use 30-second steps. Speech and model usage separate.",
       "source": "TTS Pricing!A18:J38"
     },
     {
       "sku": "phone.carrier.out",
       "label": "Outbound carrier",
-      "unit": "carrier billed minute",
+      "unit": "started minute",
       "creditsPerUnit": 0.798,
       "section": "carrier",
       "rounding": "receipt",
-      "notes": "Exact sheet value. Public presentation lens rounds to 0.80.",
+      "notes": "Carrier only. Connected time rounds up to whole minutes per call; some accounts use 30-second steps. Speech and model usage separate.",
       "source": "TTS Pricing!A18:J38"
     },
     {

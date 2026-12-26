@@ -34,6 +34,8 @@ The configured rates below were checked on **17 December 2026**. All three rate 
 | Sarvam DeepSeek V4.1 Flash Interactive | 49.875 | 0.795 | 251.325 |
 | Default model fallback | 75 | 75 | 150 |
 
+**DeepSeek V4 Flash** is listed at its peak rate. Outside DeepSeek's peak hours, all three of its rates are halved. Peak hours are 01:00–04:00 and 06:00–10:00 UTC, Monday to Friday (06:30–09:30 and 11:30–15:30 India time). The other models cost the same at any time.
+
 Cached input is charged at its listed rate only where the model and usage record support it. With 10,000 uncached input tokens, 2,000 cached input tokens and 1,000 output tokens, the Sarvam Standard components total **0.41181 credits before receipt rounding or minimums**. Cached tokens are not counted again as uncached input.
 
 ## Speech and web voice
@@ -56,10 +58,12 @@ Ten measured audio minutes at 0.50 credits per minute use 5 credits for Soniox c
 
 Carrier and meeting infrastructure are components. Add applicable speech recognition, generated voice and model usage. Failed attempts and billing increments can change totals.
 
+Where a call pays the carrier charge in credits, its connected time is rounded up to whole minutes: a 70-second call pays for two carrier minutes. Some accounts have a 30-second step instead. Speech and AI usage are not rounded this way; they follow the audio and tokens actually used.
+
 | SKU | Service | Credits per unit | Scope |
 | --- | --- | --- | --- |
-| phone.carrier.in | Inbound carrier | 0.3 per carrier billed minute | Carrier only. Speech and model usage separate. |
-| phone.carrier.out | Outbound carrier | 0.798 per carrier billed minute | Exact sheet value. Public presentation lens rounds to 0.80. |
+| phone.carrier.in | Inbound carrier | 0.3 per started minute | Carrier only. Speech and model usage separate. |
+| phone.carrier.out | Outbound carrier | 0.798 per started minute | Carrier only. The pricing page rounds this to 0.80. |
 | meeting.selfhosted | Self-hosted meeting bot | 0.2 per bot minute | Infrastructure component only. |
 | meeting.recall | Recall meeting bot | 0.02778 per bot second | Rounded display rate. Receipt uses applied precision. |
 
