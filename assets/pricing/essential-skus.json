@@ -370,10 +370,10 @@
       "sku": "speech.tts.soniox",
       "label": "Soniox voice generation",
       "unit": "generated minute",
-      "creditsPerUnit": 1.5166666666666666,
+      "creditsPerUnit": 2.63,
       "section": "speech",
       "rounding": "receipt",
-      "notes": "Recurring rate shown as approximately 1.517 in Admin; verify receipt precision.",
+      "notes": "Generated duration can differ from connected duration.",
       "source": "TTS Pricing!A18:J38"
     },
     {
@@ -390,7 +390,7 @@
       "sku": "speech.tts.inworld",
       "label": "Inworld voice generation",
       "unit": "generated minute",
-      "creditsPerUnit": 2,
+      "creditsPerUnit": 3.38,
       "section": "speech",
       "rounding": "receipt",
       "notes": "UHQ configuration.",
