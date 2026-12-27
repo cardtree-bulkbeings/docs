@@ -370,10 +370,10 @@
       "sku": "speech.tts.soniox",
       "label": "Soniox voice generation",
       "unit": "generated minute",
-      "creditsPerUnit": 1.5166666666666666,
+      "creditsPerUnit": 2.63,
       "section": "speech",
       "rounding": "receipt",
-      "notes": "Recurring rate shown as approximately 1.517 in Admin; verify receipt precision.",
+      "notes": "Generated duration can differ from connected duration.",
       "source": "TTS Pricing!A18:J38"
     },
     {
@@ -390,7 +390,7 @@
       "sku": "speech.tts.inworld",
       "label": "Inworld voice generation",
       "unit": "generated minute",
-      "creditsPerUnit": 2,
+      "creditsPerUnit": 3.38,
       "section": "speech",
       "rounding": "receipt",
       "notes": "UHQ configuration.",
@@ -457,13 +457,23 @@
       "source": "Tools & Composio!A1:H64"
     },
     {
-      "sku": "tool.event",
-      "label": "Composio trigger",
+      "sku": "tool.event.managed",
+      "label": "Composio trigger, managed sign-in",
       "unit": "delivered event",
-      "creditsPerUnit": 0.25,
+      "creditsPerUnit": 1.13,
       "section": "tools",
       "rounding": "receipt",
-      "notes": "Per delivered event, not each poll.",
+      "notes": "Per delivered event, not each poll. Changed 27 December 2026.",
+      "source": "Tools & Composio!A1:H64"
+    },
+    {
+      "sku": "tool.event.other",
+      "label": "Composio trigger, your own OAuth app, API key or no sign-in",
+      "unit": "delivered event",
+      "creditsPerUnit": 0.68,
+      "section": "tools",
+      "rounding": "receipt",
+      "notes": "Per delivered event, not each poll. Changed 27 December 2026.",
       "source": "Tools & Composio!A1:H64"
     },
     {
