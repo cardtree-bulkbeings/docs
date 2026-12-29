@@ -457,23 +457,13 @@
       "source": "Tools & Composio!A1:H64"
     },
     {
-      "sku": "tool.event.managed",
-      "label": "Composio trigger, managed sign-in",
+      "sku": "tool.event",
+      "label": "Composio trigger",
       "unit": "delivered event",
-      "creditsPerUnit": 1.13,
+      "creditsPerUnit": 0.25,
       "section": "tools",
       "rounding": "receipt",
-      "notes": "Per delivered event, not each poll. Changed 27 December 2026.",
-      "source": "Tools & Composio!A1:H64"
-    },
-    {
-      "sku": "tool.event.other",
-      "label": "Composio trigger, your own OAuth app, API key or no sign-in",
-      "unit": "delivered event",
-      "creditsPerUnit": 0.68,
-      "section": "tools",
-      "rounding": "receipt",
-      "notes": "Per delivered event, not each poll. Changed 27 December 2026.",
+      "notes": "Per delivered event, not each poll.",
       "source": "Tools & Composio!A1:H64"
     },
     {
