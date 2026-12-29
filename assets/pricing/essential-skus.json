@@ -490,30 +490,30 @@
       "sku": "knowledge.website",
       "label": "Website",
       "unit": "page",
-      "creditsPerUnit": 0.51,
+      "creditsPerUnit": 0.86,
       "section": "knowledge",
       "rounding": "receipt",
-      "notes": "Import estimate determines billable quantity.",
+      "notes": "Import estimate determines billable quantity. Changed 30 December 2026.",
       "source": "KB Rates!A6:L39"
     },
     {
       "sku": "knowledge.pdf",
       "label": "PDF",
       "unit": "page",
-      "creditsPerUnit": 0.61,
+      "creditsPerUnit": 1.02,
       "section": "knowledge",
       "rounding": "receipt",
-      "notes": "Per page, not per file.",
+      "notes": "Per page, not per file. Changed 30 December 2026.",
       "source": "KB Rates!A6:L39"
     },
     {
       "sku": "knowledge.image",
       "label": "Image processing",
       "unit": "page",
-      "creditsPerUnit": 0.61,
+      "creditsPerUnit": 1.02,
       "section": "knowledge",
       "rounding": "receipt",
-      "notes": "Admin page unit. Do not assume one image always equals one page.",
+      "notes": "Admin page unit. Do not assume one image always equals one page. Changed 30 December 2026.",
       "source": "KB Rates!A6:L39"
     },
     {
