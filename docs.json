@@ -243,6 +243,7 @@
               "channels/website-agent",
               "channels/slack",
               "channels/instagram-messaging",
+              "channels/chrome-extension",
               "gmail-drafts",
               "channels/google-chat-and-whatsapp-overview",
               {
