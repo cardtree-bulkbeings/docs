@@ -1,0 +1,62 @@
+---
+title: "Connect ChatGPT, Claude or Gemini"
+description: "Copy your MCP URL from Double, add it in ChatGPT, Claude or Gemini, and start using your Double there."
+---
+
+Connect your Double once, then ask for it by name inside ChatGPT, Claude or Gemini.
+
+## Before you start
+
+- **Create your Double first.** The link is not available during setup.
+- Use a computer.
+- In Double, open [Settings → MCP](https://thedouble.ai/app/settings?setting=mcp) and choose **Copy URL**.
+
+## Add it to your AI app
+
+<Tabs>
+  <Tab title="ChatGPT">
+    1. On ChatGPT's home page, click **Plugins** in the left sidebar. Don't go through Settings.
+    2. Click **Add** at the top right, then **Add custom MCP server**.
+    3. Type `Double` as the name and paste your URL under **Connection**. Keep **Authentication** on **OAuth**.
+    4. Scroll down, tick **I understand and want to continue**, then click **Create as a plugin**.
+    5. Install the new Double plugin. Sign in to Double, choose your workspace and Double, then click **Allow**.
+    6. Start a new chat and ask your Double something. You can also type `@` and pick Double.
+  </Tab>
+  <Tab title="Claude">
+    1. In Claude's sidebar, click **Plugins**. On some work accounts it is **Customize**, then **Connectors**.
+    2. Click **Add** at the top right, then **Add custom connector**.
+    3. Paste your URL as the **Server URL** and click **Continue**. Check that the name says Double, then click **Add**.
+    4. Click **Connect** next to Double. Sign in, choose your workspace and Double, then click **Allow**.
+    5. Start a new chat. If Claude doesn't use your Double, click **+**, then **Connectors**, and switch Double on.
+  </Tab>
+  <Tab title="Gemini">
+    1. Click **Customize** in the left sidebar. If you don't see it, click **More** first.
+    2. At the top of the page, click **Connectors**.
+    3. Click **+ Custom**, next to the search box.
+    4. Paste your URL and click **Next**.
+    5. When Double opens, sign in, choose your workspace and Double, then click **Allow**.
+    6. In a chat, type `@`, pick Double and ask it something.
+  </Tab>
+</Tabs>
+
+These menu names were checked on 22 December 2026. The other apps sometimes move them.
+
+## Try it
+
+Start with something that only reads, for example: *"What did people ask my Double this week?"*
+
+## If it doesn't work
+
+| Problem | Fix |
+| --- | --- |
+| You can't find the link | Finish creating your Double, then open **Settings → MCP** |
+| The page says **Not available** | Refresh it. If it stays, [contact support](/contact-support) |
+| You can't add a custom server or connector | Your AI app's plan or your work account may not allow it. Ask the account's admin |
+| It connected to the wrong Double | Disconnect it under **Settings → MCP → Connected apps**, then connect again and choose the right one |
+
+## Good to know
+
+- This connection lets the AI app work with your Double. It does not put your Double on WhatsApp; [connect that channel](/channels/whatsapp/connecting-whatsapp-business) separately.
+- To give your Double more tools, add an MCP server under [Tools](/actions/tools/tools-overview) instead.
+
+**Related:** [MCP settings, approvals and tokens](/mcp/settings)

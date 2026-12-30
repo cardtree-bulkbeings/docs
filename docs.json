@@ -62,7 +62,8 @@
             "group": "Get started",
             "pages": [
               "index",
-              "what-is-ai-double"
+              "what-is-ai-double",
+              "common-questions"
             ]
           },
           {
@@ -70,6 +71,7 @@
             "pages": [
               "signup",
               "setting-up-your-first-double",
+              "onboarding/setup-problems",
               "a-real-person-vs-an-ai-employee",
               "onboarding/linkedin-import",
               "onboarding/resume-import",
@@ -81,7 +83,8 @@
           {
             "group": "Fix a problem",
             "pages": [
-              "troubleshooting"
+              "troubleshooting",
+              "contact-support"
             ]
           }
         ]
@@ -108,6 +111,7 @@
             "group": "Voice",
             "pages": [
               "voice/voice-overview",
+              "voice/supported-languages",
               "voice/choosing-a-preset-voice",
               "voice/cloning-your-voice",
               "voice/designing-a-voice",
@@ -354,6 +358,7 @@
             "group": "Connected AI and API",
             "pages": [
               "mcp/settings",
+              "mcp/connect-chatgpt-claude-gemini",
               "developer-api/console"
             ]
           }
