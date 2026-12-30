@@ -457,6 +457,16 @@
       "source": "Tools & Composio!A1:H64"
     },
     {
+      "sku": "tool.execute.own",
+      "label": "Connections run by The Double",
+      "unit": "executed call",
+      "creditsPerUnit": 0.05,
+      "section": "tools",
+      "rounding": "receipt",
+      "notes": "Gmail, Google Calendar, Drive, Sheets, Tasks, Contacts, Google Chat, Calendly, Salesforce and Zoho when connected directly. One request can use several calls. Confirmed failed calls are refunded. Model tokens separate.",
+      "source": "Tools & Composio!A2"
+    },
+    {
       "sku": "tool.event",
       "label": "Composio trigger",
       "unit": "delivered event",
