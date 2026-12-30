@@ -18,7 +18,7 @@ Do not count cached tokens again as uncached input. Only use a separate cached r
 
 ### Current model-rate reference
 
-The configured rates below were checked on **17 December 2026**. All three rate columns are **credits per one million tokens**. Use the model recorded on your receipt; an available rate does not mean every reply uses that model.
+The configured rates below were checked on **31 December 2026**. All three rate columns are **credits per one million tokens**. Use the model recorded on your receipt; an available rate does not mean every reply uses that model.
 
 | Model | Uncached input | Cached input | Output |
 | --- | ---: | ---: | ---: |
@@ -29,9 +29,9 @@ The configured rates below were checked on **17 December 2026**. All three rate 
 | Gemini 3.8 Flash | 112.5 | 11.25 | 562.5 |
 | Llama 3.1 8B Instant | 7.5 | 7.5 | 12 |
 | Llama 3.3 70B Versatile | 88.5 | 88.5 | 118.5 |
-| Together DeepSeek V4.1 Flash | 56.25 | 0.9 | 270 |
+| Together DeepSeek V4.1 Flash | 72.375 | 1.4475 | 289.5 |
 | Sarvam DeepSeek V4.1 Flash Standard | 27.9375 | 0.405 | 131.625 |
-| Sarvam DeepSeek V4.1 Flash Interactive | 49.875 | 0.795 | 251.325 |
+| Sarvam DeepSeek V4.1 Flash Interactive | 72.375 | 1.4475 | 289.5 |
 | Default model fallback | 75 | 75 | 150 |
 
 **DeepSeek V4 Flash** is listed at its peak rate. Outside DeepSeek's peak hours, all three of its rates are halved. Peak hours are 01:00–04:00 and 06:00–10:00 UTC, Monday to Friday (06:30–09:30 and 11:30–15:30 India time). The other models cost the same at any time.
@@ -50,7 +50,7 @@ Component rates checked against the audited sheet verified 17 December 2026; Son
 | speech.tts.soniox | Soniox voice generation | 2.63 per generated minute | Generated duration can differ from connected duration. |
 | speech.tts.gemini | Gemini voice generation | 1.2 per generated minute | Scheduled to change to 3.5 credits per generated minute on 1 January 2027. |
 | speech.tts.inworld | Inworld voice generation | 3.38 per generated minute | — |
-| voice.web.connection | Web/widget connection | 0 per connected minute | Fee disabled in configuration checked 17 Dec. |
+| voice.web.connection | Web/widget connection | 0.2 per connected minute | Website and web app voice calls only. Text chat, phone calls, meetings and the mobile app do not pay it. |
 
 Ten measured audio minutes at 0.50 credits per minute use 5 credits for Soniox conversation STT. Social-import audio is a separate 0.25-credit started-minute meter. The default STT fallback is configured at 2.184 credits per minute and may differ from a selected engine.
 
